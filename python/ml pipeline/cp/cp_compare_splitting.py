@@ -39,6 +39,10 @@ true uncertainty, and the cross-scheme p-values below are optimistic.
 They are reported as a descriptive guide, not as strict tests. The
 effect sizes and the figure carry the argument.
 
+Structure-aware results come from the own-chain structural groups
+(model_sweep_ownchains/); random results are the original run
+(model_sweep/<task>/randomprotein/), which does not depend on the groups.
+
 Outputs (to OUTPUT_DIR):
   fig_splitting_comparison.png   two-panel scatter, see above
   splitting_absolute.csv         per (task, model, tier) optimism
@@ -59,18 +63,21 @@ from scipy.stats import mannwhitneyu, ttest_ind
 # CONFIGURATION
 # =======================================================================
 CONFIG = {
-    # Root holding the per-task directories.
-    "SWEEP_ROOT": Path("./model_sweep"),
-
-    # <SWEEP_ROOT>/<dir>/<RESULTS_STRUCTURED>
-    # <SWEEP_ROOT>/<dir>/<RANDOM_SUBDIR>/<RESULTS_RANDOM>
+    # Structure-aware runs: the NEW sweep on the own-chain structural groups.
+    #   <STRUCTURED_ROOT>/<dir>/<RESULTS_STRUCTURED>
+    "STRUCTURED_ROOT":    Path("./model_sweep_ownchains"),
     "RESULTS_STRUCTURED": "sweep_results.csv",
-    "RESULTS_RANDOM":     "sweep_results_randomprotein.csv",
     "PREDS_STRUCTURED":   "predictions.csv",
-    "PREDS_RANDOM":       "predictions_randomprotein.csv",
-    "RANDOM_SUBDIR":      "randomprotein",
 
-    "OUTPUT_DIR": Path("./figs/paper"),
+    # Random runs: unchanged, still in the original sweep directory.
+    #   <RANDOM_ROOT>/<dir>/<RANDOM_SUBDIR>/<RESULTS_RANDOM>
+    "RANDOM_ROOT":        Path("./model_sweep"),
+    "RANDOM_SUBDIR":      "randomprotein",
+    "RESULTS_RANDOM":     "sweep_results_randomprotein.csv",
+    "PREDS_RANDOM":       "predictions_randomprotein.csv",
+
+    # New output folder, so the old figure and tables are not overwritten.
+    "OUTPUT_DIR": Path("./figs/paper_ownchains"),
 
     # Skip the prevalence check if the predictions files are large or
     # absent. Without it, class balance between schemes is unverified.
@@ -132,12 +139,14 @@ plt.rcParams.update({
 # LOADING
 # =======================================================================
 def _paths(task_key: str) -> dict:
-    d = CONFIG["SWEEP_ROOT"] / TASKS[task_key]["dir"]
+    d_struct = CONFIG["STRUCTURED_ROOT"] / TASKS[task_key]["dir"]
+    d_random = (CONFIG["RANDOM_ROOT"] / TASKS[task_key]["dir"]
+                / CONFIG["RANDOM_SUBDIR"])
     return {
-        "structured_results": d / CONFIG["RESULTS_STRUCTURED"],
-        "random_results":     d / CONFIG["RANDOM_SUBDIR"] / CONFIG["RESULTS_RANDOM"],
-        "structured_preds":   d / CONFIG["PREDS_STRUCTURED"],
-        "random_preds":       d / CONFIG["RANDOM_SUBDIR"] / CONFIG["PREDS_RANDOM"],
+        "structured_results": d_struct / CONFIG["RESULTS_STRUCTURED"],
+        "random_results":     d_random / CONFIG["RESULTS_RANDOM"],
+        "structured_preds":   d_struct / CONFIG["PREDS_STRUCTURED"],
+        "random_preds":       d_random / CONFIG["PREDS_RANDOM"],
     }
 
 
@@ -486,6 +495,10 @@ def main():
     print("=" * 70)
 
     print("\n1. Loading results")
+    for task in TASK_ORDER:
+        p = _paths(task)
+        print(f"   {task}: structured <- {p['structured_results']}")
+        print(f"   {task}: random     <- {p['random_results']}")
     frames = []
     for task in TASK_ORDER:
         p = _paths(task)

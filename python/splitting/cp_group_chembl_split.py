@@ -3,27 +3,21 @@ Repeated random structural-group-level splits -- ChEMBL drug-target labels.
 
 All logic lives in split_common.py; this file is configuration only.
 
-LABELS: single-protein ChEMBL targets only (primary analysis). Complex-level
-(PROTEIN COMPLEX) targets are NOT in this set, so no positive label is shared
-across the train/test boundary. To split the mixed set for the Supplementary,
-point 'label_file' at the _mixed CSV and change the output paths.
-
-NOTE: cp_drug_targets_chembl.py currently writes to the rotations/gesine
-repository with a _single / _mixed suffix. 'label_file' below must point at
-whichever file that script actually produced -- an earlier run of this splitter
-silently consumed a stale pre-fix label file and produced 50 splits built on
-207 positives (6.1%) rather than the corrected set.
+LABELS: single-protein ChEMBL targets only (primary analysis): 207 positives
+(6.1% of 3,388). The mixed set (single + PROTEIN COMPLEX, 378 positives,
+11.1%) is Supplementary only; to split it, point 'label_file' at the _mixed
+CSV and change the output paths.
 """
 
 from split_common import run_splits
 
-BASE = '/Users/anitaapplegarth/github/dphil/protein_complexes/data/lookup_tables'
+BASE = '/home/reub0580/github/protein_complexes/data/lookup_tables'
 
 CONFIG = {
     'task_description': 'Drug Target Labels (ChEMBL, single-protein targets only)',
 
     # ---- Input files -------------------------------------------------------
-    'group_mapping':      f'{BASE}/cp/mapping_struct.csv',
+    'group_mapping':      f'{BASE}/cp/mapping_struct_ownchains.csv',
     'complex_membership': f'{BASE}/cp/stoich_protein.csv',
     'label_file':         f'{BASE}/cp_drug_target_chembl_single.csv',
 
@@ -46,10 +40,10 @@ CONFIG = {
     },
 
     # ---- Output files ------------------------------------------------------
-    'output_all_splits':   f'{BASE}/cp/chembl_protein_splits.csv',
-    'output_balance':      f'{BASE}/cp/chembl_split_balance.csv',
-    'output_summary':      f'{BASE}/cp/chembl_split_summary.txt',
-    'output_rate_by_size': f'{BASE}/cp/avg_chembl_by_group_size.csv',
+    'output_all_splits':   f'{BASE}/cp/chembl_protein_splits_ownchains.csv',
+    'output_balance':      f'{BASE}/cp/chembl_split_balance_ownchains.csv',
+    'output_summary':      f'{BASE}/cp/chembl_split_summary_ownchains.txt',
+    'output_rate_by_size': f'{BASE}/cp/avg_chembl_by_group_size_ownchains.csv',
 
     # ---- Split parameters --------------------------------------------------
     'n_splits':    50,

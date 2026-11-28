@@ -1,0 +1,93 @@
+\begin{table*}[ht]
+\centering
+\small
+\caption{\textbf{Optimism from random splitting, CP database.} Each
+value is the mean PR-AUC under random splitting minus the mean under
+structure-aware (group-atomic) splitting, across 50 splits of each kind.
+Positive values indicate that random splitting inflates performance.
+The two sets of splits are different partitions, so these differences
+are unpaired; the 50 splits within a scheme also share a protein set and
+have overlapping training sets, so associated standard errors understate
+the true uncertainty.}
+\label{tab:splitting-absolute}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+& Model & Pairwise & Hypergraph & Hb-graph \\
+\multicolumn{5}{l}{\textit{Gene essentiality}} \\
+  & LightGBM & +0.034 & +0.024 & +0.024 \\
+  & LogisticRegression & -0.008 & +0.004 & +0.009 \\
+  & MLP & -0.001 & +0.001 & +0.011 \\
+  & RBF-SVM & -0.013 & -0.021 & +0.013 \\
+  & RandomForest & +0.025 & +0.021 & +0.033 \\
+  & TabPFN & +0.046 & +0.035 & +0.044 \\
+  & XGBoost & +0.029 & +0.031 & +0.037 \\
+\midrule
+\multicolumn{5}{l}{\textit{Drug target (ChEMBL)}} \\
+  & LightGBM & +0.022 & +0.014 & +0.016 \\
+  & LogisticRegression & +0.004 & +0.005 & -0.005 \\
+  & MLP & +0.001 & +0.008 & +0.004 \\
+  & RBF-SVM & +0.003 & -0.007 & -0.012 \\
+  & RandomForest & +0.031 & -0.001 & -0.000 \\
+  & TabPFN & +0.023 & +0.015 & +0.018 \\
+  & XGBoost & +0.027 & -0.002 & +0.018 \\
+\midrule
+\multicolumn{5}{l}{\textit{Drug target (HPA)}} \\
+  & LightGBM & +0.057 & +0.011 & +0.021 \\
+  & LogisticRegression & -0.006 & -0.005 & -0.003 \\
+  & MLP & -0.009 & +0.022 & +0.020 \\
+  & RBF-SVM & -0.000 & +0.006 & +0.005 \\
+  & RandomForest & +0.051 & +0.030 & +0.011 \\
+  & TabPFN & +0.064 & +0.079 & +0.095 \\
+  & XGBoost & +0.054 & +0.026 & +0.026 \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\begin{table*}[ht]
+\centering
+\small
+\caption{\textbf{Effect of each representation step under both splitting
+schemes, CP database.} $\Delta$ is the mean paired PR-AUC difference
+across the 50 splits of the scheme concerned; the tiers are paired within
+a split, so each $\Delta$ is a within-split quantity. The two schemes are
+not paired with one another, so $p$ is a two-sided Mann-Whitney test
+comparing the two sets of 50 differences. Because splits within a scheme
+are not independent, $p$ is optimistic and is given as a descriptive
+guide. Values close to each other indicate that the representation
+advantage is not an artefact of structural leakage.}
+\label{tab:splitting-steps}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}ll rrl rrl@{}}
+\toprule
+& & \multicolumn{3}{c}{Hypergraph $-$ Pairwise}
+  & \multicolumn{3}{c}{Hb-graph $-$ Hypergraph} \\
+\cmidrule(lr){3-5} \cmidrule(lr){6-8}
+& Model & Struct. & Random & $p$ & Struct. & Random & $p$ \\
+\multicolumn{8}{l}{\textit{Gene essentiality}} \\
+  & LightGBM & +0.022 & +0.013 & 0.178 & -0.002 & -0.002 & 0.402 \\
+  & LogisticRegression & +0.050 & +0.061 & 0.137 & +0.021 & +0.027 & 0.196 \\
+  & MLP & +0.065 & +0.068 & 0.647 & +0.005 & +0.015 & 0.379 \\
+  & RBF-SVM & +0.000 & -0.008 & 0.097 & +0.036 & +0.071 & $6.2\times10^{-6}$ \\
+  & RandomForest & +0.021 & +0.017 & 0.171 & +0.003 & +0.015 & 0.004 \\
+  & TabPFN & +0.034 & +0.023 & 0.049 & +0.013 & +0.021 & 0.002 \\
+  & XGBoost & +0.026 & +0.028 & 0.844 & +0.001 & +0.007 & 0.224 \\
+\midrule
+\multicolumn{8}{l}{\textit{Drug target (ChEMBL)}} \\
+  & LightGBM & +0.033 & +0.025 & 0.707 & +0.037 & +0.039 & 0.931 \\
+  & LogisticRegression & +0.076 & +0.077 & 0.807 & +0.062 & +0.052 & 0.211 \\
+  & MLP & +0.097 & +0.104 & 0.234 & +0.038 & +0.034 & 0.608 \\
+  & RBF-SVM & +0.077 & +0.067 & 0.194 & +0.009 & +0.004 & 0.476 \\
+  & RandomForest & +0.060 & +0.028 & 0.035 & +0.043 & +0.045 & 0.937 \\
+  & TabPFN & +0.076 & +0.069 & 0.728 & +0.031 & +0.034 & 0.617 \\
+  & XGBoost & +0.059 & +0.030 & 0.032 & +0.028 & +0.047 & 0.058 \\
+\midrule
+\multicolumn{8}{l}{\textit{Drug target (HPA)}} \\
+  & LightGBM & +0.098 & +0.052 & $2.5\times10^{-4}$ & +0.024 & +0.034 & 0.275 \\
+  & LogisticRegression & +0.063 & +0.064 & 0.770 & +0.019 & +0.022 & 0.598 \\
+  & MLP & +0.138 & +0.170 & 0.122 & -0.028 & -0.030 & 0.937 \\
+  & RBF-SVM & +0.051 & +0.058 & 0.926 & -0.004 & -0.004 & 0.807 \\
+  & RandomForest & +0.088 & +0.067 & 0.087 & +0.034 & +0.015 & $7.0\times10^{-4}$ \\
+  & TabPFN & +0.055 & +0.070 & 0.171 & +0.035 & +0.051 & 0.016 \\
+  & XGBoost & +0.097 & +0.069 & 0.020 & +0.019 & +0.019 & 0.743 \\
+\bottomrule
+\end{tabular*}
+\end{table*}

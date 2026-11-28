@@ -9,14 +9,13 @@ derivations; they are independent prediction tasks.
 """
 
 from split_common import run_splits
-
-BASE = '/Users/anitaapplegarth/github/dphil/protein_complexes/data/lookup_tables'
+BASE = '/home/reub0580/github/protein_complexes/data/lookup_tables'
 
 CONFIG = {
     'task_description': 'Drug Target Labels (HPA)',
 
     # ---- Input files -------------------------------------------------------
-    'group_mapping':      f'{BASE}/cp/mapping_struct.csv',
+    'group_mapping':      f'{BASE}/cp/mapping_struct_ownchains.csv',
     'complex_membership': f'{BASE}/cp/stoich_protein.csv',
     'label_file':         f'{BASE}/cp_drug_target_hpa.csv',
 
@@ -37,10 +36,10 @@ CONFIG = {
     },
 
     # ---- Output files ------------------------------------------------------
-    'output_all_splits':   f'{BASE}/cp/hpa_protein_splits.csv',
-    'output_balance':      f'{BASE}/cp/hpa_split_balance.csv',
-    'output_summary':      f'{BASE}/cp/hpa_split_summary.txt',
-    'output_rate_by_size': f'{BASE}/cp/avg_hpa_by_group_size.csv',
+    'output_all_splits':   f'{BASE}/cp/hpa_protein_splits_ownchains.csv',
+    'output_balance':      f'{BASE}/cp/hpa_split_balance_ownchains.csv',
+    'output_summary':      f'{BASE}/cp/hpa_split_summary_ownchains.txt',
+    'output_rate_by_size': f'{BASE}/cp/avg_hpa_by_group_size_ownchains.csv',
 
     # ---- Split parameters --------------------------------------------------
     'n_splits':    50,

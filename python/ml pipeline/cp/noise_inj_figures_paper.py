@@ -19,15 +19,15 @@ import matplotlib.patches as mpatches
 CONFIG = {
     # --- Inputs: one figure per entry -----------------------------------
     "TASKS": [
-        # {"key": "hpa",
-        #  "display": "Drug target prediction (HPA)",
-        #  "csv": Path("./randomforest_hpa_noise_injection/noise_injection_records.csv")},
-        # {"key": "ess",
-        #  "display": "Gene essentiality",
-        #  "csv": Path("./randomforest_ess_noise_injection/noise_injection_records.csv")},
+        {"key": "hpa",
+         "display": "Drug target prediction (HPA)",
+         "csv": Path("./ownchains_noise/randomforest_hpa_noise_injection/noise_injection_records.csv")},
+        {"key": "ess",
+         "display": "Gene essentiality",
+         "csv": Path("./ownchains_noise/randomforest_ess_noise_injection/noise_injection_records.csv")},
         {"key": "chembl",
          "display": "Drug target prediction (ChEMBL)",
-         "csv": Path("./randomforest_chembl_noise_injection/noise_injection_records.csv")},
+         "csv": Path("./ownchains_noise/randomforest_chembl_noise_injection/noise_injection_records.csv")},
     ],
 
     # --- Output ----------------------------------------------------------
@@ -53,8 +53,8 @@ CONFIG = {
     # --- Panels ----------------------------------------------------------
     # (column prefix in the CSV, panel title, box colour)
     "PANELS": [
-        ("pair",  "(a) Pairwise + noise",  "#4393c3"),
-        ("hyper", "(b) Hb-graph + noise",  "#d6604d"),
+        ("pair",  "(a) Pairwise + noise",  "#80ccff"),
+        ("hyper", "(b) Hb-graph + noise",  "#b24c66"),
     ],
     "NOISE_PREFIX":  "rand_",
     "NOISE_COLOUR":  "#cccccc",
@@ -63,7 +63,7 @@ CONFIG = {
     # --- Title -----------------------------------------------------------
     # A figure title duplicates the LaTeX caption; off by default for the
     # manuscript, on for slides or a quick look.
-    "SHOW_SUPTITLE": True,
+    "SHOW_SUPTITLE": False,
 
     # --- Feature name display --------------------------------------------
     # Underscores render awkwardly at 12 pt; replace them with thin spaces.
@@ -223,8 +223,7 @@ def replot_task(task: dict):
 
     if CONFIG["SHOW_SUPTITLE"]:
         n_noise = sum(e["is_noise"] for e in panels[0][3])
-        fig.suptitle(f'Seed-to-seed variability — {task["display"]}\n'
-                     f'({n_noise} noise features x {n_seeds} seeds)')
+        fig.suptitle(f'Seed-to-seed variability — {task["display"]}')
 
     fig.tight_layout(pad=0.4, h_pad=1.2)
 

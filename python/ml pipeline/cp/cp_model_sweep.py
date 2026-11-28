@@ -64,6 +64,11 @@ from sklearn.model_selection import RandomizedSearchCV, GridSearchCV, Stratified
 from sklearn.metrics import average_precision_score
 from scipy.stats import loguniform, uniform
 
+import warnings
+# Hide FutureWarnings, including those raised inside parallel search workers
+os.environ["PYTHONWARNINGS"] = "ignore::FutureWarning"
+warnings.filterwarnings("ignore", category=FutureWarning)
+
 # =======================================================
 # TASK SWITCH  — set this, everything else follows
 # =======================================================
@@ -71,20 +76,20 @@ TASK = "chembl"          # "ess" | "hpa" | "chembl"
 
 TASKS = {
     "ess": dict(
-        SPLITS_FILE="ess_protein_splits.csv",
+        SPLITS_FILE="ess_protein_splits_ownchains.csv",
         LABEL_MAP={'Essential': 1, 'Non-essential': 0},
-        OUTPUT_DIR=Path("./model_sweep/cp_ess"),
+        OUTPUT_DIR=Path("./model_sweep_ownchains/cp_ess"),
     ),
     "hpa": dict(
-        SPLITS_FILE="hpa_protein_splits.csv",
+        SPLITS_FILE="hpa_protein_splits_ownchains.csv",
         LABEL_MAP={'Drug_target': 1, 'Non_target': 0},
-        OUTPUT_DIR=Path("./model_sweep/cp_hpa"),
+        OUTPUT_DIR=Path("./model_sweep_ownchains/cp_hpa"),
     ),
     "chembl": dict(
-        SPLITS_FILE="chembl_protein_splits.csv",
+        SPLITS_FILE="chembl_protein_splits_ownchains.csv",
         LABEL_MAP={'Drug_target': 1, 'Non_target': 0},
-        OUTPUT_DIR=Path("./model_sweep/cp_chembl"),
-    ),
+        OUTPUT_DIR=Path("./model_sweep_ownchains/cp_chembl"),
+    ),  
 }
 
 # =======================================================
@@ -92,9 +97,9 @@ TASKS = {
 # =======================================================
 CONFIG = {
     # --- Paths (mirror cp_ess_second.py) ---
-    "DATA_DIR":    Path("../../../data/lookup_tables/cp/"),
-    "RESULTS_CSV":      "sweep_results_tabpfn.csv",       # long format, appended
-    "PREDICTIONS_CSV":  "predictions_tabpfn.csv",         # per-protein scores, appended
+    "DATA_DIR":    Path("/home/reub0580/github/protein_complexes/data/lookup_tables/cp/"),
+    "RESULTS_CSV":      "sweep_results.csv",       # long format, appended
+    "PREDICTIONS_CSV":  "predictions.csv",         # per-protein scores, appended
 
     "PROTEIN_FEATURES_FILE":  "hypergraph_features.csv",
     "PAIRWISE_FEATURES_FILE": "pairwise_features.csv",
@@ -106,15 +111,15 @@ CONFIG = {
     # Which models to run, in order. Comment out to skip.
     # Anything whose library is not installed is dropped with a warning.
     "MODELS_TO_RUN": [
-        # "LogisticRegression",
+        "LogisticRegression",
         # "EBM",  excluded: ~21 min/split (~17.5 h over 50 splits).
-        # "RBF-SVM",
+        "RBF-SVM",
         # "GaussianProcess",
-        # "MLP",
+        "MLP",
         # "MLP-lbfgs"
-        # "RandomForest",
-        # "XGBoost",
-        # "LightGBM",
+        "RandomForest",
+        "XGBoost",
+        "LightGBM",
         "TabPFN",   # slowest (~7.5 min/split); last so the rest land first
     ],
 
@@ -572,7 +577,7 @@ def main():
                 ['ProteinId', 'split', 'target', 'label_mask']]
             df = features_df.merge(info, on='ProteinId', how='inner')
             df = df[df['label_mask']]
-
+            
             train = df[df['split'] == 'train']
             test  = df[df['split'] == 'test']
             y_train = train['target'].astype(int)

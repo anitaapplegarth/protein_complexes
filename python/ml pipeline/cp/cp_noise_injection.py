@@ -44,9 +44,9 @@ plt.rcParams.update({
 # TASK METADATA
 # =======================================================
 TASK_META = {
-    "ess":    {"SPLITS_FILE": "ess_protein_splits.csv",    "DISPLAY_NAME": "Gene Essentiality"},
-    "chembl": {"SPLITS_FILE": "chembl_protein_splits.csv", "DISPLAY_NAME": "Drug Target Prediction (ChEMBL)"},
-    "hpa":    {"SPLITS_FILE": "hpa_protein_splits.csv",    "DISPLAY_NAME": "Drug Target Prediction (HPA)"},
+    "ess":    {"SPLITS_FILE": "ess_protein_splits_ownchains.csv",    "DISPLAY_NAME": "Gene Essentiality"},
+    "chembl": {"SPLITS_FILE": "chembl_protein_splits_ownchains.csv", "DISPLAY_NAME": "Drug Target Prediction (ChEMBL)"},
+    "hpa":    {"SPLITS_FILE": "hpa_protein_splits_ownchains.csv",    "DISPLAY_NAME": "Drug Target Prediction (HPA)"},
 }
 
 # =======================================================
@@ -54,11 +54,11 @@ TASK_META = {
 # =======================================================
 CONFIG = {
     # --- Task: "ess" | "chembl" | "hpa" ---
-    "TASK": "hpa",
+    "TASK": "chembl",
 
     # --- Paths ---
-    "DATA_DIR":        Path("/Users/anitaapplegarth/github/dphil/protein_complexes/data/lookup_tables/cp/"),
-    "BASE_OUTPUT_DIR": Path("."),
+    "DATA_DIR":        Path("/home/reub0580/github/protein_complexes/data/lookup_tables/cp/"),
+    "BASE_OUTPUT_DIR": Path("./ownchains_noise/"),
 
     # --- Feature files ---
     "PROTEIN_FEATURES_FILE":  "hypergraph_features.csv",

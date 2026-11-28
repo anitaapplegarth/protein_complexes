@@ -66,7 +66,7 @@ Proteins with no group assignment are allocated by stratified random sampling
 ANALYSIS POPULATION
 -------------------
 Proteins that are BOTH labelled (positive or negative) AND structured (present
-in mapping_struct.csv, i.e. have a group_id). All rates and deviations use this
+in the group mapping file, i.e. have a group_id). All rates and deviations use this
 population as the denominator. Proteins that are Unknown or have no structural
 group are carried through the split CSV for completeness but excluded from all
 rate calculations.
@@ -90,6 +90,7 @@ train_essential, ...) are gone.
 """
 
 import math
+import os
 from collections import defaultdict, Counter
 
 import numpy as np
@@ -755,6 +756,19 @@ def run_splits(config):
     scheme = C['label_scheme']
     noun   = scheme['noun']
 
+    # Never overwrite earlier results by accident: check before any work.
+    out_keys = ('output_all_splits', 'output_balance',
+                'output_summary', 'output_rate_by_size')
+    existing = [C[k] for k in out_keys if os.path.exists(C[k])]
+    if existing and not C.get('overwrite', False):
+        raise FileExistsError(
+            "Output file(s) already exist; nothing done. Change the output "
+            "paths or set 'overwrite': True.\n  " + "\n  ".join(existing))
+    out_dirs = {os.path.dirname(C[k]) for k in out_keys}
+    for d in out_dirs:
+        if d and not os.path.isdir(d):
+            raise FileNotFoundError(f"Output folder does not exist: {d}")
+
     print("=" * 70)
     print(f"Repeated Random group-Level Splitting -- "
           f"{'Size-Stratified' if C['stratify_by_bucket'] else 'UNSTRATIFIED'}, "
@@ -1031,6 +1045,9 @@ def build_summary(C, D, balance_records, splits_df, final_report,
     lines.append("SPLIT SUMMARY -- Size-stratified repeated random group-level splits")
     lines.append(C['task_description'])
     lines.append("=" * 90)
+    lines.append(f"Group mapping:                    {C['group_mapping']}")
+    lines.append(f"Label file:                       {C['label_file']}")
+    lines.append(f"Complex membership:               {C['complex_membership']}")
     lines.append(f"Total unique proteins:            {len(D['all_proteins'])}")
     lines.append(f"Total complexes:                  {D['n_complexes']}")
     lines.append(f"Total groups:                     {len(D['group_sizes'])}")
