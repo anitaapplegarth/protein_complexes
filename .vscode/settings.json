@@ -1,5 +1,15 @@
 {
-    "python-envs.defaultEnvManager": "ms-python.python:venv",
-    "python-envs.defaultPackageManager": "ms-python.python:pip",
-    "git.ignoreLimitWarning": true
+  "files.watcherExclude": {
+    "**/data/**": true,
+    "**/foldseek_work/**": true,
+    "**/model_sweep_*/**": true
+  },
+  "search.exclude": {
+    "**/data/**": true,
+    "**/foldseek_work/**": true
+  },
+  "python.analysis.exclude": [
+    "**/data/**",
+    "**/model_sweep_*/**"
+  ]
 }
