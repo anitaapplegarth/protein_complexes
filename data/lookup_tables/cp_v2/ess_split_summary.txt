@@ -3,17 +3,17 @@ SPLIT SUMMARY -- Size-stratified repeated random group-level splits
 Essentiality Labels (OGEE v3 + DepMap)
 ==========================================================================================
 Group mapping:                    /home/reub0580/github/protein_complexes/data/lookup_tables/cp_v2/mapping_struct.csv
-Label file:                       /home/reub0580/github/protein_complexes/data/lookup_tables/lu_essentiality_protein.csv
+Label file:                       /home/reub0580/github/protein_complexes/data/lookup_tables/cp/essentiality.csv
 Complex membership:               /home/reub0580/github/protein_complexes/data/lookup_tables/cp/stoich_protein.csv
 Total unique proteins:            3394
-Total complexes:                  2220
-Total groups:                     1108
-  Large      (>20, merged):       21
-  Medium     (6-20):              86
-  Small      (2-5):               291
-  Singleton  (1 protein):         710
-Analysis population:              3306  (labelled + structured; excludes 83 Unknown, 6 no-group)
-Global essential rate:                23.4%  (773 / 3306)
+Total complexes:                  2655
+Total groups:                     1004
+  Large      (>20, merged):       22
+  Medium     (6-20):              97
+  Small      (2-5):               280
+  Singleton  (1 protein):         605
+Analysis population:              3315  (labelled + structured; excludes 74 Unknown, 6 no-group)
+Global essential rate:                23.6%  (782 / 3315)
 Allocation mode:                  size-stratified
 Number of splits:                 50
 Train/test ratio:                 80% / 20%
@@ -26,67 +26,67 @@ Splits with balance warnings:     0 / 50
 Splits with leakage violations:   0 / 50
 Splits emitted without full accept: 0 / 50
 
-Test positive COUNT across splits: min 111, median 138, max 227. On an imbalanced task the per-split positive count drives PR-AUC variance more than the rate does.
+Test positive COUNT across splits: min 116, median 144, max 220. On an imbalanced task the per-split positive count drives PR-AUC variance more than the rate does.
 
 Denominators above are the number of splits actually emitted, not the requested n_splits.
 
  Split  Att   Train N  Train%  Train pos%   Test N  Test%  Test pos%  Test pos n   SzDev  LblDev  Flag
 ----------------------------------------------------------------------------------------------------
-     1    1      2733   80.5%       23.3%      661  19.5%      23.7%         147    0.5pp    0.3pp  
-     2    1      2793   82.3%       23.6%      601  17.7%      22.4%         130    2.3pp    1.0pp  
-     3    1      2609   76.9%       22.2%      785  23.1%      27.5%         209    3.1pp    4.1pp  
-     4    1      2755   81.2%       23.9%      639  18.8%      21.3%         130    1.2pp    2.1pp  
-     5    1      2575   75.9%       22.3%      819  24.1%      26.9%         216    4.1pp    3.5pp  
-     6    1      2751   81.0%       23.7%      643  18.9%      22.0%         137    1.1pp    1.4pp  
-     7    1      2572   75.8%       21.9%      822  24.2%      27.8%         226    4.2pp    4.5pp  
-     8    1      2742   80.8%       24.1%      652  19.2%      20.3%         127    0.8pp    3.1pp  
-     9    1      2562   75.5%       22.0%      832  24.5%      27.5%         226    4.5pp    4.2pp  
-    10    1      2563   75.5%       21.9%      831  24.5%      27.7%         227    4.5pp    4.3pp  
-    11    1      2773   81.7%       23.7%      621  18.3%      22.1%         134    1.7pp    1.2pp  
-    12    2      2772   81.7%       23.4%      622  18.3%      23.2%         142    1.7pp    0.1pp  
-    13    1      2577   75.9%       22.4%      817  24.1%      26.5%         212    4.1pp    3.1pp  
-    14    2      2789   82.2%       24.0%      605  17.8%      20.4%         121    2.2pp    3.0pp  
-    15    1      2781   81.9%       23.8%      613  18.1%      21.6%         130    1.9pp    1.8pp  
-    16    1      2702   79.6%       22.4%      692  20.4%      27.0%         184    0.4pp    3.6pp  
-    17    1      2784   82.0%       23.3%      610  18.0%      23.7%         141    2.0pp    0.3pp  
-    18    1      2597   76.5%       22.7%      797  23.5%      25.4%         201    3.5pp    2.0pp  
-    19    1      2681   79.0%       24.4%      713  21.0%      19.5%         132    1.0pp    3.9pp  
-    20    1      2738   80.7%       23.5%      656  19.3%      22.8%         145    0.7pp    0.6pp  
-    21    1      2747   80.9%       23.5%      647  19.1%      23.0%         144    0.9pp    0.4pp  
-    22    1      2792   82.3%       23.6%      602  17.7%      22.6%         132    2.3pp    0.8pp  
-    23    1      2809   82.8%       23.5%      585  17.2%      22.8%         131    2.8pp    0.6pp  
-    24    2      2720   80.1%       24.0%      674  19.9%      20.7%         135    0.1pp    2.7pp  
-    25    1      2761   81.3%       23.4%      633  18.6%      23.1%         139    1.4pp    0.3pp  
-    26    1      2736   80.6%       24.1%      658  19.4%      20.2%         129    0.6pp    3.1pp  
-    27    1      2758   81.3%       23.0%      636  18.7%      25.1%         156    1.3pp    1.7pp  
-    28    1      2802   82.6%       24.2%      592  17.4%      19.7%         114    2.6pp    3.7pp  
-    29    3      2682   79.0%       24.3%      712  21.0%      19.8%         134    1.0pp    3.6pp  
-    30    1      2761   81.3%       23.5%      633  18.6%      23.0%         143    1.4pp    0.4pp  
-    31    1      2732   80.5%       24.2%      662  19.5%      20.0%         126    0.5pp    3.4pp  
-    32    1      2742   80.8%       24.0%      652  19.2%      20.7%         132    0.8pp    2.7pp  
-    33    1      2815   82.9%       23.1%      579  17.1%      24.6%         138    2.9pp    1.3pp  
-    34    1      2749   81.0%       24.3%      645  19.0%      19.4%         122    1.0pp    4.0pp  
-    35    1      2781   81.9%       23.7%      613  18.1%      21.9%         133    1.9pp    1.4pp  
-    36    1      2594   76.4%       22.6%      800  23.6%      25.7%         202    3.6pp    2.4pp  
-    37    1      2809   82.8%       24.2%      585  17.2%      19.5%         111    2.8pp    3.8pp  
-    38    1      2835   83.5%       23.8%      559  16.5%      21.3%         117    3.5pp    2.1pp  
-    39    1      2701   79.6%       23.2%      693  20.4%      24.0%         159    0.4pp    0.6pp  
-    40    2      2755   81.2%       24.1%      639  18.8%      20.1%         125    1.2pp    3.3pp  
-    41    1      2745   80.9%       22.9%      649  19.1%      25.5%         163    0.9pp    2.1pp  
-    42    1      2817   83.0%       23.8%      577  17.0%      21.2%         120    3.0pp    2.2pp  
-    43    1      2751   81.0%       22.9%      643  18.9%      25.5%         162    1.1pp    2.1pp  
-    44    1      2741   80.8%       23.6%      653  19.2%      22.6%         143    0.8pp    0.8pp  
-    45    1      2586   76.2%       22.6%      808  23.8%      26.0%         207    3.8pp    2.6pp  
-    46    1      2778   81.8%       23.6%      616  18.1%      22.6%         136    1.9pp    0.8pp  
-    47    1      2768   81.6%       23.3%      626  18.4%      23.6%         145    1.6pp    0.2pp  
-    48    1      2818   83.0%       23.3%      576  17.0%      24.0%         135    3.0pp    0.6pp  
-    49    1      2760   81.3%       22.9%      634  18.7%      25.5%         159    1.3pp    2.1pp  
-    50    1      2653   78.2%       22.6%      741  21.8%      26.2%         185    1.8pp    2.8pp  
+     1    1      2801   82.5%       23.3%      593  17.5%      24.9%         145    2.5pp    1.3pp  
+     2    2      2772   81.7%       23.7%      622  18.3%      23.3%         143    1.7pp    0.3pp  
+     3    1      2553   75.2%       24.2%      841  24.8%      21.7%         179    4.8pp    1.9pp  
+     4    1      2813   82.9%       23.5%      581  17.1%      23.9%         135    2.9pp    0.3pp  
+     5    1      2780   81.9%       23.7%      614  18.1%      23.3%         141    1.9pp    0.3pp  
+     6    1      2803   82.6%       23.1%      591  17.4%      26.0%         147    2.6pp    2.4pp  
+     7    1      2815   82.9%       24.1%      579  17.1%      21.0%         119    2.9pp    2.6pp  
+     8    1      2783   82.0%       24.2%      611  18.0%      20.6%         124    2.0pp    3.0pp  
+     9    1      2569   75.7%       22.7%      825  24.3%      26.4%         210    4.3pp    2.8pp  
+    10    1      2630   77.5%       23.6%      764  22.5%      23.7%         175    2.5pp    0.1pp  
+    11    1      2794   82.3%       23.5%      600  17.7%      24.1%         142    2.3pp    0.5pp  
+    12    1      2561   75.5%       23.4%      833  24.5%      24.1%         198    4.5pp    0.5pp  
+    13    1      2600   76.6%       22.6%      794  23.4%      26.7%         207    3.4pp    3.1pp  
+    14    1      2589   76.3%       22.4%      805  23.7%      27.4%         217    3.7pp    3.8pp  
+    15    1      2722   80.2%       23.0%      672  19.8%      26.1%         172    0.2pp    2.5pp  
+    16    1      2783   82.0%       23.0%      611  18.0%      26.5%         154    2.0pp    2.9pp  
+    17    1      2764   81.4%       24.0%      630  18.6%      21.7%         134    1.4pp    1.9pp  
+    18    2      2806   82.7%       24.0%      588  17.3%      21.4%         124    2.7pp    2.1pp  
+    19    1      2739   80.7%       22.5%      655  19.3%      27.9%         181    0.7pp    4.3pp  
+    20    1      2777   81.8%       23.3%      617  18.2%      24.7%         150    1.8pp    1.1pp  
+    21    1      2786   82.1%       24.5%      608  17.9%      19.4%         116    2.1pp    4.2pp  
+    22    1      2800   82.5%       23.9%      594  17.5%      22.4%         129    2.5pp    1.2pp  
+    23    1      2724   80.3%       24.5%      670  19.7%      19.9%         130    0.3pp    3.7pp  
+    24    1      2818   83.0%       23.8%      576  17.0%      22.4%         125    3.0pp    1.2pp  
+    25    1      2813   82.9%       23.3%      581  17.1%      24.8%         142    2.9pp    1.2pp  
+    26    1      2763   81.4%       23.2%      631  18.6%      25.2%         151    1.4pp    1.6pp  
+    27    2      2760   81.3%       23.7%      634  18.7%      23.2%         143    1.3pp    0.3pp  
+    28    2      2789   82.2%       23.0%      605  17.8%      26.6%         154    2.2pp    3.0pp  
+    29    1      2753   81.1%       23.7%      641  18.9%      23.1%         146    1.1pp    0.5pp  
+    30    1      2556   75.3%       23.8%      838  24.7%      22.9%         186    4.7pp    0.7pp  
+    31    1      2748   81.0%       24.6%      646  19.0%      19.4%         123    1.0pp    4.2pp  
+    32    1      2777   81.8%       23.0%      617  18.2%      26.4%         159    1.8pp    2.8pp  
+    33    1      2570   75.7%       24.0%      824  24.3%      22.3%         181    4.3pp    1.3pp  
+    34    1      2752   81.1%       24.1%      642  18.9%      21.4%         135    1.1pp    2.2pp  
+    35    1      2817   83.0%       23.7%      577  17.0%      23.2%         132    3.0pp    0.4pp  
+    36    1      2575   75.9%       22.6%      819  24.1%      26.8%         216    4.1pp    3.2pp  
+    37    2      2794   82.3%       23.5%      600  17.7%      24.1%         138    2.3pp    0.5pp  
+    38    1      2781   81.9%       23.3%      613  18.1%      24.8%         151    1.9pp    1.2pp  
+    39    1      2798   82.4%       23.6%      596  17.6%      23.3%         136    2.4pp    0.3pp  
+    40    1      2595   76.5%       23.4%      799  23.5%      24.3%         192    3.5pp    0.7pp  
+    41    1      2768   81.6%       23.8%      626  18.4%      22.6%         139    1.6pp    0.9pp  
+    42    1      2558   75.4%       22.5%      836  24.6%      26.8%         220    4.6pp    3.2pp  
+    43    1      2795   82.3%       24.0%      599  17.6%      21.6%         127    2.4pp    2.0pp  
+    44    1      2748   81.0%       24.4%      646  19.0%      20.2%         126    1.0pp    3.4pp  
+    45    1      2768   81.6%       23.5%      626  18.4%      23.8%         146    1.6pp    0.2pp  
+    46    1      2788   82.1%       23.9%      606  17.9%      22.1%         132    2.1pp    1.5pp  
+    47    1      2770   81.6%       24.2%      624  18.4%      20.6%         123    1.6pp    3.0pp  
+    48    1      2776   81.8%       23.6%      618  18.2%      23.7%         142    1.8pp    0.1pp  
+    49    1      2768   81.6%       23.4%      626  18.4%      24.3%         150    1.6pp    0.7pp  
+    50    1      2777   81.8%       23.4%      617  18.2%      24.6%         150    1.8pp    1.0pp  
 ----------------------------------------------------------------------------------------------------
-  Mean                  80.3%       23.4%           19.7%      23.2%       151.9    1.9pp
-   Std                  2.29%       0.68%           2.29%      2.53%       33.13   1.23pp
-   Min                  75.5%       21.9%           16.5%      19.4%         111    0.1pp
-   Max                  83.5%       24.4%           24.5%      27.8%         227    4.5pp
+  Mean                  80.6%       23.6%           19.4%      23.6%       152.7    2.4pp
+   Std                  2.58%       0.55%           2.58%      2.18%       28.33   1.15pp
+   Min                  75.2%       22.4%           17.0%      19.4%         116    0.2pp
+   Max                  83.0%       24.6%           24.8%      27.9%         220    4.8pp
 
 Leakage guarantee: all structural groups are atomic -- no group spans train and test. Complexes are NOT atomic by design; see the split_common module docstring.
 Flag key: Sz = size out of range, Lb = label imbalance, Lk = leakage, Vd = failed validation
@@ -94,69 +94,69 @@ Flag key: Sz = size out of range, Lb = label imbalance, Lk = leakage, Vd = faile
 Bucket distribution (final split):
 group-size bucket distribution after split (groups counted):
 BUCKET           TRAIN   TEST  TOTAL TEST_FRAC
-large               17      4     21     0.190
-medium              69     17     86     0.198
-singleton          568    142    710     0.200
-small              233     58    291     0.199
+large               18      4     22     0.182
+medium              78     19     97     0.196
+singleton          484    121    605     0.200
+small              224     56    280     0.200
 
 ==========================================================================================
 TEST SET BREAKDOWN BY STRUCTURAL GROUP SIZE BUCKET (proteins in test)
 ==========================================================================================
  Split   Large N    L%   Pos%   Medium N    M%   Pos%   Small N    S%   Pos%   Singleton N   Sg%   Pos%
 ------------------------------------------------------------------------------------------
-     1       182 18.4%  10.6%        164 18.4%  41.8%       172 21.4%  14.3%           142 20.0%  29.9%
-     2       133 13.5%  21.2%        165 18.6%  17.5%       160 20.0%  23.1%           142 20.0%  28.1%
-     3       324 32.8%  29.5%        163 18.3%  27.8%       155 19.3%  16.3%           142 20.0%  35.1%
-     4       194 19.7%  17.1%        149 16.8%  21.5%       153 19.1%  15.3%           142 20.0%  32.8%
-     5       329 33.3%  34.8%        201 22.6%  21.3%       146 18.2%  19.2%           142 20.0%  24.3%
-     6       169 17.1%  17.6%        166 18.7%  15.4%       165 20.6%  23.1%           142 20.0%  33.8%
-     7       332 33.6%  33.0%        184 20.7%  18.5%       163 20.3%  23.6%           142 20.0%  32.8%
-     8       172 17.4%   6.6%        169 19.0%  16.1%       168 20.9%  31.1%           142 20.0%  27.5%
-     9       354 35.9%  34.0%        168 18.9%  17.7%       167 20.8%  22.6%           142 20.0%  28.6%
-    10       338 34.2%  24.9%        192 21.6%  30.9%       158 19.7%  26.6%           142 20.0%  31.6%
-    11       146 14.8%  16.0%        172 19.3%  24.0%       160 20.0%  20.1%           142 20.0%  28.7%
-    12       145 14.7%  16.1%        158 17.8%  29.2%       176 21.9%  19.5%           142 20.0%  28.6%
-    13       341 34.5%  33.7%        173 19.5%  16.5%       160 20.0%  21.4%           142 20.0%  26.8%
-    14       134 13.6%  20.6%        172 19.3%  12.4%       156 19.5%  22.4%           142 20.0%  27.7%
-    15       121 12.3%  21.8%        182 20.5%  25.3%       167 20.8%  11.7%           142 20.0%  28.5%
-    16       207 21.0%  27.3%        182 20.5%  25.6%       160 20.0%  20.1%           142 20.0%  36.5%
-    17       137 13.9%  25.2%        173 19.5%  19.0%       157 19.6%  20.9%           142 20.0%  30.7%
-    18       319 32.3%  28.7%        170 19.1%  18.2%       165 20.6%  22.8%           142 20.0%  29.6%
-    19       233 23.6%   8.6%        181 20.4%  23.4%       156 19.5%  15.0%           142 20.0%  35.7%
-    20       154 15.6%  13.5%        201 22.6%  25.5%       158 19.7%  20.4%           142 20.0%  31.2%
-    21       147 14.9%  22.2%        186 20.9%  15.5%       171 21.3%  23.2%           142 20.0%  33.6%
-    22       115 11.7%   8.9%        169 19.0%  22.2%       175 21.8%  22.4%           142 20.0%  34.3%
-    23       115 11.7%  28.7%        173 19.5%  12.9%       154 19.2%  22.0%           142 20.0%  30.9%
-    24       179 18.1%  14.4%        198 22.3%  18.0%       154 19.2%  23.8%           142 20.0%  29.0%
-    25       124 12.6%  11.8%        202 22.7%  21.1%       164 20.4%  27.4%           142 20.0%  31.1%
-    26       188 19.0%  18.8%        170 19.1%  14.4%       157 19.6%  23.8%           142 20.0%  25.0%
-    27       152 15.4%  19.5%        174 19.6%  25.6%       167 20.8%  26.8%           142 20.0%  28.7%
-    28       134 13.6%   6.1%        150 16.9%  16.1%       165 20.6%  19.9%           142 20.0%  36.0%
-    29       226 22.9%  13.2%        173 19.5%  20.2%       170 21.2%  20.7%           142 20.0%  27.9%
-    30       135 13.7%  16.4%        204 22.9%  19.6%       151 18.8%  24.0%           142 20.0%  33.1%
-    31       199 20.2%  16.4%        160 18.0%  17.0%       160 20.0%  20.4%           142 20.0%  27.5%
-    32       144 14.6%   7.9%        198 22.3%  22.7%       167 20.8%  20.6%           142 20.0%  30.7%
-    33       127 12.9%  16.4%        166 18.7%  25.8%       143 17.8%  22.7%           142 20.0%  32.6%
-    34       174 17.6%  11.1%        175 19.7%  23.3%       153 19.1%  19.7%           142 20.0%  24.6%
-    35       124 12.6%  26.8%        178 20.0%  14.1%       168 20.9%  19.9%           142 20.0%  30.0%
-    36       317 32.1%  29.8%        178 20.0%  19.1%       162 20.2%  24.8%           142 20.0%  25.7%
-    37       131 13.3%  13.4%        151 17.0%  15.9%       160 20.0%  20.8%           142 20.0%  27.9%
-    38        94  9.5%  13.8%        164 18.4%  13.6%       158 19.7%  23.9%           142 20.0%  32.4%
-    39       208 21.1%  16.6%        191 21.5%  21.6%       151 18.8%  27.5%           142 20.0%  33.6%
-    40       159 16.1%  17.3%        180 20.2%  12.3%       157 19.6%  19.1%           142 20.0%  34.8%
-    41       152 15.4%  30.9%        199 22.4%  17.2%       155 19.3%  20.0%           142 20.0%  37.4%
-    42       120 12.2%  14.3%        159 17.9%  15.3%       155 19.3%  22.1%           142 20.0%  33.1%
-    43       171 17.3%  28.2%        167 18.8%  21.1%       162 20.2%  19.9%           142 20.0%  34.1%
-    44       159 16.1%  19.4%        189 21.3%  17.0%       162 20.2%  23.1%           142 20.0%  33.6%
-    45       338 34.2%  32.1%        173 19.5%  13.1%       154 19.2%  23.0%           142 20.0%  30.0%
-    46       142 14.4%  27.0%        173 19.5%  15.9%       158 19.7%  15.9%           142 20.0%  33.6%
-    47       137 13.9%  17.6%        178 20.0%  25.1%       168 20.9%  23.0%           142 20.0%  28.3%
-    48        99 10.0%  19.6%        169 19.0%  16.8%       165 20.6%  27.2%           142 20.0%  32.1%
-    49       175 17.7%  24.1%        155 17.4%  23.9%       161 20.1%  27.7%           142 20.0%  26.6%
-    50       248 25.1%  16.7%        189 21.3%  32.8%       161 20.1%  29.4%           142 20.0%  29.4%
+     1       146 14.4%  11.7%        165 16.9%  32.7%       160 20.2%  28.1%           121 20.0%  25.9%
+     2       139 13.7%  21.7%        199 20.3%  23.9%       162 20.5%  22.4%           121 20.0%  25.4%
+     3       314 31.0%  25.0%        231 23.6%  16.6%       174 22.0%  21.6%           121 20.0%  23.1%
+     4       142 14.0%  20.1%        169 17.3%  21.4%       148 18.7%  25.4%           121 20.0%  29.9%
+     5       143 14.1%  15.6%        189 19.3%  21.3%       160 20.2%  27.5%           121 20.0%  29.9%
+     6       149 14.7%  29.0%        172 17.6%  19.5%       148 18.7%  28.8%           121 20.0%  28.3%
+     7       149 14.7%  10.1%        157 16.0%  25.5%       151 19.1%  22.1%           121 20.0%  27.4%
+     8       164 16.2%  11.1%        178 18.2%  20.0%       147 18.6%  28.8%           121 20.0%  24.4%
+     9       325 32.1%  23.5%        210 21.5%  18.4%       168 21.2%  37.1%           121 20.0%  32.8%
+    10       326 32.2%  22.8%        170 17.4%  22.4%       146 18.5%  22.1%           121 20.0%  29.8%
+    11       128 12.6%  19.5%        185 18.9%  21.3%       165 20.9%  24.4%           121 20.0%  33.1%
+    12       366 36.1%  28.8%        192 19.6%  10.5%       153 19.3%  21.9%           121 20.0%  34.8%
+    13       336 33.2%  22.5%        184 18.8%  30.8%       152 19.2%  27.8%           121 20.0%  30.8%
+    14       341 33.7%  28.8%        181 18.5%  29.4%       161 20.4%  22.2%           121 20.0%  26.7%
+    15       183 18.1%  22.7%        201 20.5%  26.5%       166 21.0%  24.5%           121 20.0%  33.1%
+    16       134 13.2%  27.6%        204 20.8%  21.4%       151 19.1%  26.5%           121 20.0%  34.2%
+    17       164 16.2%  13.0%        193 19.7%  21.2%       151 19.1%  23.5%           121 20.0%  31.9%
+    18       137 13.5%  22.2%        169 17.3%  20.0%       160 20.2%  19.6%           121 20.0%  25.0%
+    19       143 14.1%  33.1%        222 22.7%  22.3%       168 21.2%  26.2%           121 20.0%  34.5%
+    20       132 13.0%  34.4%        199 20.3%  21.7%       164 20.7%  15.5%           121 20.0%  31.6%
+    21       132 13.0%  15.3%        208 21.2%   9.8%       146 18.5%  26.2%           121 20.0%  32.5%
+    22       126 12.4%   9.6%        195 19.9%  19.4%       151 19.1%  32.0%           121 20.0%  28.8%
+    23       210 20.7%  11.2%        180 18.4%  21.9%       158 20.0%  24.2%           121 20.0%  26.5%
+    24       128 12.6%  11.9%        176 18.0%  20.7%       150 19.0%  26.6%           121 20.0%  31.0%
+    25       105 10.4%  28.6%        202 20.6%  24.1%       152 19.2%  16.6%           121 20.0%  33.1%
+    26       168 16.6%  29.3%        194 19.8%  15.8%       147 18.6%  24.6%           121 20.0%  35.6%
+    27       137 13.5%  24.1%        207 21.1%  15.7%       168 21.2%  23.3%           121 20.0%  35.7%
+    28       143 14.1%  34.4%        188 19.2%  18.3%       152 19.2%  29.6%           121 20.0%  27.4%
+    29       141 13.9%  18.0%        215 22.0%  19.4%       163 20.6%  29.6%           121 20.0%  26.4%
+    30       362 35.7%  21.6%        170 17.4%  19.4%       184 23.3%  25.8%           121 20.0%  27.4%
+    31       169 16.7%  16.9%        189 19.3%  14.4%       166 21.0%  26.1%           121 20.0%  21.6%
+    32       152 15.0%  19.5%        175 17.9%  26.0%       168 21.2%  25.3%           121 20.0%  37.4%
+    33       347 34.3%  23.2%        197 20.1%  20.0%       158 20.0%  17.8%           121 20.0%  29.4%
+    34       180 17.8%  21.5%        186 19.0%  19.7%       154 19.5%  19.6%           121 20.0%  26.3%
+    35       109 10.8%   8.3%        180 18.4%  25.1%       166 21.0%  19.0%           121 20.0%  39.5%
+    36       335 33.1%  28.8%        196 20.0%  23.0%       166 21.0%  27.9%           121 20.0%  25.4%
+    37       133 13.1%  20.7%        187 19.1%  22.8%       158 20.0%  22.9%           121 20.0%  31.3%
+    38       153 15.1%  13.9%        181 18.5%  30.0%       157 19.8%  26.8%           121 20.0%  28.3%
+    39       122 12.0%  18.3%        203 20.7%  21.5%       149 18.8%  26.5%           121 20.0%  27.6%
+    40       333 32.9%  24.5%        182 18.6%  22.2%       162 20.5%  24.8%           121 20.0%  26.1%
+    41       164 16.2%  11.2%        176 18.0%  27.3%       164 20.7%  24.8%           121 20.0%  28.2%
+    42       343 33.9%  29.6%        213 21.8%  22.7%       158 20.0%  26.3%           121 20.0%  26.3%
+    43       145 14.3%  13.3%        182 18.6%  17.8%       150 19.0%  25.2%           121 20.0%  32.8%
+    44       155 15.3%  17.6%        206 21.0%  14.9%       163 20.6%  27.5%           121 20.0%  23.1%
+    45       137 13.5%  28.7%        196 20.0%  12.9%       171 21.6%  25.3%           121 20.0%  34.2%
+    46       156 15.4%  28.2%        173 17.7%  21.1%       155 19.6%  15.0%           121 20.0%  24.8%
+    47       172 17.0%  11.8%        166 17.0%  21.7%       164 20.7%  17.2%           121 20.0%  35.7%
+    48       143 14.1%  20.7%        186 19.0%  22.0%       167 21.1%  24.7%           121 20.0%  28.6%
+    49       126 12.4%  31.5%        218 22.3%  21.2%       160 20.2%  23.8%           121 20.0%  23.1%
+    50       153 15.1%  31.4%        200 20.4%  15.7%       142 18.0%  19.9%           121 20.0%  36.1%
 ------------------------------------------------------------------------------------------
-  Mean     187.9 19.0%  20.0%      175.5 19.7%  20.3%     160.6 20.0%  21.9%         142.0 20.0%  30.7%
-   Std      75.8 7.67%  7.87%       14.2 1.60%  5.85%       6.9 0.86%  3.85%           0.0 0.00%  3.26%
+  Mean     188.8 18.6%  21.3%      189.9 19.4%  21.1%     158.5 20.0%  24.4%         121.0 20.0%  29.7%
+   Std      82.8 8.19%  7.31%       16.2 1.65%  4.69%       8.6 1.08%  4.20%           0.0 0.00%  4.25%
 
   N% = % of that bucket's proteins going to test.
   Pos% = essential rate among analysis-population test proteins in that bucket.
@@ -167,289 +167,292 @@ LARGE-BUCKET PROFILE ANALYSIS
 
 1. Which large groups are in TEST per split?
 ------------------------------------------------------------
-  Split  1: grp_0405, grp_0719, grp_0841, grp_1094
-  Split  2: grp_0239, grp_0312, grp_0378, grp_0541
-  Split  3: grp_0387, grp_0405, grp_1039, grp_1094
-  Split  4: grp_0307, grp_0405, grp_0541, grp_0719
-  Split  5: grp_0387, grp_0541, grp_1050, grp_1094
-  Split  6: grp_0312, grp_0315, grp_1039, grp_1094
-  Split  7: grp_0315, grp_0387, grp_0581, grp_1050
-  Split  8: grp_0239, grp_0405, grp_0581, grp_0719
-  Split  9: grp_0315, grp_0385, grp_0387, grp_0541
-  Split 10: grp_0387, grp_0590, grp_0841, grp_1039
-  Split 11: grp_0385, grp_0541, grp_0590, grp_0973
-  Split 12: grp_0315, grp_0385, grp_0581, grp_1039
-  Split 13: grp_0315, grp_0387, grp_0405, grp_1094
-  Split 14: grp_0239, grp_0378, grp_0541, grp_1039
-  Split 15: grp_0241, grp_0378, grp_0841, grp_1094
-  Split 16: grp_0102, grp_0277, grp_0312, grp_0315
-  Split 17: grp_0102, grp_0307, grp_0841, grp_1039
-  Split 18: grp_0312, grp_0387, grp_0405, grp_0529
-  Split 19: grp_0277, grp_0590, grp_0719, grp_1050
-  Split 20: grp_0277, grp_0529, grp_1039, grp_1050
-  Split 21: grp_0102, grp_0239, grp_0529, grp_0590
-  Split 22: grp_0581, grp_0841, grp_1039, grp_1050
-  Split 23: grp_0307, grp_0378, grp_0541, grp_0841
-  Split 24: grp_0241, grp_0277, grp_0590, grp_1094
-  Split 25: grp_0385, grp_0973, grp_1039, grp_1094
-  Split 26: grp_0241, grp_0277, grp_0312, grp_0541
-  Split 27: grp_0315, grp_0385, grp_1039, grp_1050
-  Split 28: grp_0307, grp_0590, grp_0841, grp_1039
-  Split 29: grp_0315, grp_0405, grp_0719, grp_1039
-  Split 30: grp_0239, grp_0312, grp_0385, grp_0541
-  Split 31: grp_0239, grp_0541, grp_0719, grp_1094
-  Split 32: grp_0590, grp_0973, grp_1039, grp_1050
-  Split 33: grp_0405, grp_1039, grp_1050, grp_1094
-  Split 34: grp_0241, grp_0277, grp_0385, grp_0590
-  Split 35: grp_0102, grp_0581, grp_0841, grp_0973
-  Split 36: grp_0241, grp_0387, grp_0581, grp_0973
-  Split 37: grp_0405, grp_0529, grp_0590, grp_1094
-  Split 38: grp_0378, grp_0385, grp_0581, grp_0841
-  Split 39: grp_0315, grp_0581, grp_0719, grp_1094
-  Split 40: grp_0102, grp_0581, grp_0590, grp_1039
-  Split 41: grp_0315, grp_0378, grp_0541, grp_0841
-  Split 42: grp_0239, grp_0241, grp_0385, grp_0405
-  Split 43: grp_0102, grp_0405, grp_0541, grp_0590
-  Split 44: grp_0239, grp_0315, grp_0590, grp_1094
-  Split 45: grp_0239, grp_0241, grp_0387, grp_0541
-  Split 46: grp_0102, grp_0239, grp_0241, grp_0841
-  Split 47: grp_0312, grp_0529, grp_0541, grp_0841
-  Split 48: grp_0378, grp_0581, grp_0841, grp_1094
-  Split 49: grp_0277, grp_0315, grp_0973, grp_1094
-  Split 50: grp_0102, grp_0277, grp_0312, grp_0719
+  Split  1: grp_0432, grp_0680, grp_0757, grp_0975
+  Split  2: grp_0633, grp_0640, grp_0680, grp_0975
+  Split  3: grp_0003, grp_0385, grp_0889, grp_0955
+  Split  4: grp_0142, grp_0221, grp_0633, grp_0955
+  Split  5: grp_0003, grp_0432, grp_0889, grp_0975
+  Split  6: grp_0065, grp_0162, grp_0221, grp_0780
+  Split  7: grp_0221, grp_0451, grp_0680, grp_0955
+  Split  8: grp_0022, grp_0432, grp_0451, grp_0633
+  Split  9: grp_0162, grp_0385, grp_0466, grp_0633
+  Split 10: grp_0162, grp_0385, grp_0757, grp_0889
+  Split 11: grp_0369, grp_0466, grp_0640, grp_0780
+  Split 12: grp_0099, grp_0142, grp_0385, grp_0466
+  Split 13: grp_0221, grp_0385, grp_0432, grp_0955
+  Split 14: grp_0022, grp_0099, grp_0385, grp_0680
+  Split 15: grp_0065, grp_0291, grp_0680, grp_0955
+  Split 16: grp_0003, grp_0099, grp_0162, grp_0221
+  Split 17: grp_0003, grp_0142, grp_0432, grp_0484
+  Split 18: grp_0221, grp_0640, grp_0889, grp_0975
+  Split 19: grp_0099, grp_0633, grp_0640, grp_0955
+  Split 20: grp_0099, grp_0780, grp_0889, grp_0955
+  Split 21: grp_0003, grp_0022, grp_0451, grp_0633
+  Split 22: grp_0680, grp_0757, grp_0889, grp_0955
+  Split 23: grp_0142, grp_0291, grp_0432, grp_0680
+  Split 24: grp_0221, grp_0451, grp_0633, grp_0757
+  Split 25: grp_0369, grp_0757, grp_0780, grp_0975
+  Split 26: grp_0065, grp_0162, grp_0889, grp_0975
+  Split 27: grp_0291, grp_0484, grp_0633, grp_0975
+  Split 28: grp_0099, grp_0162, grp_0221, grp_0975
+  Split 29: grp_0369, grp_0432, grp_0484, grp_0975
+  Split 30: grp_0162, grp_0291, grp_0385, grp_0680
+  Split 31: grp_0022, grp_0142, grp_0291, grp_0757
+  Split 32: grp_0142, grp_0633, grp_0889, grp_0955
+  Split 33: grp_0385, grp_0451, grp_0889, grp_0955
+  Split 34: grp_0065, grp_0221, grp_0291, grp_0680
+  Split 35: grp_0003, grp_0484, grp_0680, grp_0757
+  Split 36: grp_0065, grp_0385, grp_0484, grp_0757
+  Split 37: grp_0162, grp_0680, grp_0780, grp_0975
+  Split 38: grp_0291, grp_0369, grp_0680, grp_0955
+  Split 39: grp_0221, grp_0484, grp_0680, grp_0975
+  Split 40: grp_0221, grp_0385, grp_0640, grp_0889
+  Split 41: grp_0221, grp_0291, grp_0432, grp_0955
+  Split 42: grp_0022, grp_0065, grp_0385, grp_0484
+  Split 43: grp_0003, grp_0432, grp_0633, grp_0640
+  Split 44: grp_0221, grp_0432, grp_0640, grp_0975
+  Split 45: grp_0022, grp_0065, grp_0633, grp_0757
+  Split 46: grp_0003, grp_0022, grp_0065, grp_0640
+  Split 47: grp_0162, grp_0291, grp_0466, grp_0640
+  Split 48: grp_0291, grp_0466, grp_0633, grp_0975
+  Split 49: grp_0099, grp_0221, grp_0484, grp_0955
+  Split 50: grp_0003, grp_0099, grp_0451, grp_0975
 
 2. All large groups and their sizes (analysis population proteins)
 ------------------------------------------------------------
-  grp_0102:   50 proteins  |  in test for splits [16, 17, 21, 35, 40, 43, 46, 50]
-  grp_0239:   23 proteins  |  in test for splits [2, 8, 14, 21, 30, 31, 42, 44, 45, 46]
-  grp_0241:   43 proteins  |  in test for splits [15, 24, 26, 34, 36, 42, 45, 46]
-  grp_0277:   57 proteins  |  in test for splits [16, 19, 20, 24, 26, 34, 49, 50]
-  grp_0307:   21 proteins  |  in test for splits [4, 17, 23, 28]
-  grp_0312:   40 proteins  |  in test for splits [2, 6, 16, 18, 26, 30, 47, 50]
-  grp_0315:   58 proteins  |  in test for splits [6, 7, 9, 12, 13, 16, 27, 29, 39, 41, 44, 49]
-  grp_0378:   23 proteins  |  in test for splits [2, 14, 15, 23, 38, 41, 48]
-  grp_0385:   25 proteins  |  in test for splits [9, 11, 12, 25, 27, 30, 34, 38, 42]
-  grp_0387:  224 proteins  |  in test for splits [3, 5, 7, 9, 10, 13, 18, 36, 45]
-  grp_0405:   28 proteins  |  in test for splits [1, 3, 4, 8, 13, 18, 29, 33, 37, 42, 43]
-  grp_0529:   25 proteins  |  in test for splits [18, 20, 21, 37, 47]
-  grp_0541:   46 proteins  |  in test for splits [2, 4, 5, 9, 11, 14, 23, 26, 30, 31, 41, 43, 45, 47]
-  grp_0581:   21 proteins  |  in test for splits [7, 8, 12, 22, 35, 36, 38, 39, 40, 48]
-  grp_0590:   46 proteins  |  in test for splits [10, 11, 19, 21, 24, 28, 32, 34, 37, 40, 43, 44]
-  grp_0719:   80 proteins  |  in test for splits [1, 4, 8, 19, 29, 31, 39, 50]
-  grp_0841:   25 proteins  |  in test for splits [1, 10, 15, 17, 22, 23, 28, 35, 38, 41, 46, 47, 48]
-  grp_0973:   27 proteins  |  in test for splits [11, 25, 32, 35, 36, 49]
-  grp_1039:   39 proteins  |  in test for splits [3, 6, 10, 12, 14, 17, 20, 22, 25, 27, 28, 29, 32, 33, 40]
-  grp_1050:   27 proteins  |  in test for splits [5, 7, 19, 20, 22, 27, 32, 33]
-  grp_1094:   28 proteins  |  in test for splits [1, 3, 5, 6, 13, 15, 24, 25, 31, 33, 37, 39, 44, 48, 49]
+  grp_0003:   22 proteins  |  in test for splits [3, 5, 16, 17, 21, 35, 43, 46, 50]
+  grp_0022:   30 proteins  |  in test for splits [8, 14, 21, 31, 42, 45, 46]
+  grp_0065:   60 proteins  |  in test for splits [6, 15, 26, 34, 36, 42, 45, 46]
+  grp_0099:   45 proteins  |  in test for splits [12, 14, 16, 19, 20, 28, 49, 50]
+  grp_0142:   61 proteins  |  in test for splits [4, 12, 17, 23, 31, 32]
+  grp_0162:   24 proteins  |  in test for splits [6, 9, 10, 16, 26, 28, 30, 37, 47]
+  grp_0221:   25 proteins  |  in test for splits [4, 6, 7, 13, 16, 18, 24, 28, 34, 39, 40, 41, 44, 49]
+  grp_0291:   53 proteins  |  in test for splits [15, 23, 27, 30, 31, 34, 38, 41, 47, 48]
+  grp_0369:   30 proteins  |  in test for splits [11, 25, 29, 38]
+  grp_0385:  226 proteins  |  in test for splits [3, 9, 10, 12, 13, 14, 30, 33, 36, 40, 42]
+  grp_0432:   53 proteins  |  in test for splits [1, 5, 8, 13, 17, 23, 29, 41, 43, 44]
+  grp_0451:   55 proteins  |  in test for splits [7, 8, 21, 24, 33, 50]
+  grp_0466:   32 proteins  |  in test for splits [9, 11, 12, 47, 48]
+  grp_0484:   25 proteins  |  in test for splits [17, 27, 29, 35, 36, 39, 42, 49]
+  grp_0633:   24 proteins  |  in test for splits [2, 4, 8, 9, 19, 21, 24, 27, 32, 43, 45, 48]
+  grp_0640:   44 proteins  |  in test for splits [2, 11, 18, 19, 40, 43, 44, 46, 47]
+  grp_0680:   39 proteins  |  in test for splits [1, 2, 7, 14, 15, 22, 23, 30, 34, 35, 37, 38, 39]
+  grp_0757:   22 proteins  |  in test for splits [1, 10, 22, 24, 25, 31, 35, 36, 45]
+  grp_0780:   22 proteins  |  in test for splits [6, 11, 20, 25, 37]
+  grp_0889:   35 proteins  |  in test for splits [3, 5, 10, 18, 20, 22, 26, 32, 33, 40]
+  grp_0955:   29 proteins  |  in test for splits [3, 4, 7, 13, 15, 19, 20, 22, 32, 33, 38, 41, 49]
+  grp_0975:   31 proteins  |  in test for splits [1, 2, 5, 18, 25, 26, 27, 28, 29, 37, 39, 44, 48, 50]
 
 3. Large test set size per split (all proteins)
 ------------------------------------------------------------
-  Split  1:  182 proteins
-  Split  2:  133 proteins
-  Split  3:  324 proteins
-  Split  4:  194 proteins
-  Split  5:  329 proteins
-  Split  6:  169 proteins
-  Split  7:  332 proteins
-  Split  8:  172 proteins
-  Split  9:  354 proteins
-  Split 10:  338 proteins
-  Split 11:  146 proteins
-  Split 12:  145 proteins
-  Split 13:  341 proteins
-  Split 14:  134 proteins
-  Split 15:  121 proteins
-  Split 16:  207 proteins
-  Split 17:  137 proteins
-  Split 18:  319 proteins
-  Split 19:  233 proteins
-  Split 20:  154 proteins
-  Split 21:  147 proteins
-  Split 22:  115 proteins
-  Split 23:  115 proteins
-  Split 24:  179 proteins
-  Split 25:  124 proteins
-  Split 26:  188 proteins
-  Split 27:  152 proteins
-  Split 28:  134 proteins
-  Split 29:  226 proteins
-  Split 30:  135 proteins
-  Split 31:  199 proteins
-  Split 32:  144 proteins
-  Split 33:  127 proteins
-  Split 34:  174 proteins
-  Split 35:  124 proteins
-  Split 36:  317 proteins
-  Split 37:  131 proteins
-  Split 38:   94 proteins
-  Split 39:  208 proteins
-  Split 40:  159 proteins
-  Split 41:  152 proteins
-  Split 42:  120 proteins
-  Split 43:  171 proteins
-  Split 44:  159 proteins
-  Split 45:  338 proteins
-  Split 46:  142 proteins
-  Split 47:  137 proteins
-  Split 48:   99 proteins
-  Split 49:  175 proteins
-  Split 50:  248 proteins
+  Split  1:  146 proteins
+  Split  2:  139 proteins
+  Split  3:  314 proteins
+  Split  4:  142 proteins
+  Split  5:  143 proteins
+  Split  6:  149 proteins
+  Split  7:  149 proteins
+  Split  8:  164 proteins
+  Split  9:  325 proteins
+  Split 10:  326 proteins
+  Split 11:  128 proteins
+  Split 12:  366 proteins
+  Split 13:  336 proteins
+  Split 14:  341 proteins
+  Split 15:  183 proteins
+  Split 16:  134 proteins
+  Split 17:  164 proteins
+  Split 18:  137 proteins
+  Split 19:  143 proteins
+  Split 20:  132 proteins
+  Split 21:  132 proteins
+  Split 22:  126 proteins
+  Split 23:  210 proteins
+  Split 24:  128 proteins
+  Split 25:  105 proteins
+  Split 26:  168 proteins
+  Split 27:  137 proteins
+  Split 28:  143 proteins
+  Split 29:  141 proteins
+  Split 30:  362 proteins
+  Split 31:  169 proteins
+  Split 32:  152 proteins
+  Split 33:  347 proteins
+  Split 34:  180 proteins
+  Split 35:  109 proteins
+  Split 36:  335 proteins
+  Split 37:  133 proteins
+  Split 38:  153 proteins
+  Split 39:  122 proteins
+  Split 40:  333 proteins
+  Split 41:  164 proteins
+  Split 42:  343 proteins
+  Split 43:  145 proteins
+  Split 44:  155 proteins
+  Split 45:  137 proteins
+  Split 46:  156 proteins
+  Split 47:  172 proteins
+  Split 48:  143 proteins
+  Split 49:  126 proteins
+  Split 50:  153 proteins
 
 4. Overlap statistics across all splits
 ------------------------------------------------------------
   Intersection (in ALL test sets): 0
-  Union (in ANY test set):         987
+  Union (in ANY test set):         1013
   Jaccard similarity:              0.000
 
 5. Per-protein test frequency (how many splits each protein is in test)
 ------------------------------------------------------------
-  4 split(s): 21 proteins
-  5 split(s): 26 proteins
-  6 split(s): 28 proteins
-  7 split(s): 23 proteins
-  8 split(s): 319 proteins
-  9 split(s): 250 proteins
-  10 split(s): 45 proteins
-  11 split(s): 28 proteins
-  12 split(s): 105 proteins
-  13 split(s): 25 proteins
-  14 split(s): 46 proteins
-  15 split(s): 71 proteins
+  4 split(s): 30 proteins
+  5 split(s): 54 proteins
+  6 split(s): 117 proteins
+  7 split(s): 30 proteins
+  8 split(s): 131 proteins
+  9 split(s): 129 proteins
+  10 split(s): 145 proteins
+  11 split(s): 227 proteins
+  12 split(s): 25 proteins
+  13 split(s): 68 proteins
+  14 split(s): 57 proteins
 
 6. Per-group test frequency -- randomness check
 ------------------------------------------------------------
-  Total large groups:          21
-  Groups drawn to test/split:  4  (19.0%)
-  Expected test freq per group over 50 splits: 9.5
-  Binomial SD: 2.78   2 SD band: [4.0, 15.1]
+  Total large groups:          22
+  Groups drawn to test/split:  4  (18.2%)
+  Expected test freq per group over 50 splits: 9.1
+  Binomial SD: 2.73   2 SD band: [3.6, 14.5]
   With this many groups, roughly one falling outside the band by chance is expected.
 
   Group                           AP size  Test count  Note
-  grp_0102                             50           8  ok
-  grp_0239                             23          10  ok
-  grp_0241                             43           8  ok
-  grp_0277                             57           8  ok
-  grp_0307                             21           4  ok
-  grp_0312                             40           8  ok
-  grp_0315                             58          12  ok
-  grp_0378                             23           7  ok
-  grp_0385                             25           9  ok
-  grp_0387                            224           9  ok
-  grp_0405                             28          11  ok
-  grp_0529                             25           5  ok
-  grp_0541                             46          14  ok
-  grp_0581                             21          10  ok
-  grp_0590                             46          12  ok
-  grp_0719                             80           8  ok
-  grp_0841                             25          13  ok
-  grp_0973                             27           6  ok
-  grp_1039                             39          15  ok
-  grp_1050                             27           8  ok
-  grp_1094                             28          15  ok
+  grp_0003                             22           9  ok
+  grp_0022                             30           7  ok
+  grp_0065                             60           8  ok
+  grp_0099                             45           8  ok
+  grp_0142                             61           6  ok
+  grp_0162                             24           9  ok
+  grp_0221                             25          14  ok
+  grp_0291                             53          10  ok
+  grp_0369                             30           4  ok
+  grp_0385                            226          11  ok
+  grp_0432                             53          10  ok
+  grp_0451                             55           6  ok
+  grp_0466                             32           5  ok
+  grp_0484                             25           8  ok
+  grp_0633                             24          12  ok
+  grp_0640                             44           9  ok
+  grp_0680                             39          13  ok
+  grp_0757                             22           9  ok
+  grp_0780                             22           5  ok
+  grp_0889                             35          10  ok
+  grp_0955                             29          13  ok
+  grp_0975                             31          14  ok
 
-  Min test count: 4  Max: 15  Mean: 9.52  Std: 3.02
-  Groups outside the 2 SD band: 0 / 21  (~1 expected by chance)
-  Observed SD vs binomial SD: 3.02 vs 2.78  -- wider than a fair draw would give.
+  Min test count: 4  Max: 14  Mean: 9.09  Std: 2.86
+  Groups outside the 2 SD band: 0 / 22  (~1 expected by chance)
+  Observed SD vs binomial SD: 2.86 vs 2.73  -- wider than a fair draw would give.
 
 ==========================================================================================
 7. Essential rate per group size  (analysis population only)
 ==========================================================================================
   Analysis population = labelled (Essential/Non-essential) + structured
-  Global essential rate: 23.4%
-  n = 3306
+  Global essential rate: 23.6%
+  n = 3315
 
     group_size   n_groups    n_proteins    n_positive      pos_rate
   --------------------------------------------------------------------
-             1        691           691           213         30.8%
-             2        153           306            72         23.5%
-             3         75           225            41         18.2%
-             4         39           156            33         21.2%
-             5         24           120            24         20.0%
-             6         14            84            16         19.0%
-             7          8            56            19         33.9%
-             8         10            80            25         31.2%
-             9          6            54             4          7.4%
-            10          6            60             7         11.7%
-            11          8            88            10         11.4%
-            12          3            36             9         25.0%
-            13          8           104            22         21.2%
-            14          5            70             6          8.6%
-            15          4            60            16         26.7%
-            16          3            48             7         14.6%
-            18          3            54             2          3.7%
-            19          2            38            32         84.2%
-            20          1            20             2         10.0%
-            21          2            42             7         16.7%
-            23          2            46            10         21.7%
-            25          3            75             8         10.7%
-            27          2            54            11         20.4%
-            28          2            56            13         23.2%
-            39          1            39             0          0.0%
-            40          1            40             1          2.5%
-            43          1            43             8         18.6%
-            46          2            92            17         18.5%
-            50          1            50            26         52.0%
-            57          1            57             9         15.8%
-            58          1            58            20         34.5%
-            80          1            80             2          2.5%
-           224          1           224            81         36.2%
+             1        588           588           179         30.4%
+             2        144           288            71         24.7%
+             3         63           189            38         20.1%
+             4         44           176            44         25.0%
+             5         25           125            32         25.6%
+             6         17           102            18         17.6%
+             7         14            98            26         26.5%
+             8         14           112            31         27.7%
+             9         10            90            14         15.6%
+            10          9            90             8          8.9%
+            11          2            22             1          4.5%
+            12          3            36            13         36.1%
+            13          5            65            20         30.8%
+            14          6            84            12         14.3%
+            15          6            90            12         13.3%
+            16          1            16            11         68.8%
+            17          6           102            21         20.6%
+            18          2            36             0          0.0%
+            19          1            19            14         73.7%
+            22          3            66            13         19.7%
+            24          2            48             6         12.5%
+            25          2            50             7         14.0%
+            29          1            29             6         20.7%
+            30          2            60            12         20.0%
+            31          1            31            14         45.2%
+            32          1            32             1          3.1%
+            35          1            35             4         11.4%
+            39          1            39             1          2.6%
+            44          1            44             9         20.5%
+            45          1            45            26         57.8%
+            53          2           106             9          8.5%
+            55          1            55             5          9.1%
+            60          1            60            26         43.3%
+            61          1            61            13         21.3%
+           226          1           226            65         28.8%
 
   Saved: /home/reub0580/github/protein_complexes/data/lookup_tables/cp_v2/avg_essentiality_by_group_size.csv
 
 ==========================================================================================
 8. Large-bucket test essential rate by split
 ==========================================================================================
-  Global essential rate: 23.4%
+  Global essential rate: 23.6%
 
   Split   Groups in test   Test proteins  Bucket rate
   ------------------------------------------------------
-      1                4             182        10.6%
-      2                4             133        21.2%
-      3                4             324        29.5%
-      4                4             194        17.1%
-      5                4             329        34.8%
-      6                4             169        17.6%
-      7                4             332        33.0%
-      8                4             172         6.6%
-      9                4             354        34.0%
-     10                4             338        24.9%
-     11                4             146        16.0%
-     12                4             145        16.1%
-     13                4             341        33.7%
-     14                4             134        20.6%
-     15                4             121        21.8%
-     16                4             207        27.3%
-     17                4             137        25.2%
-     18                4             319        28.7%
-     19                4             233         8.6%
-     20                4             154        13.5%
-     21                4             147        22.2%
-     22                4             115         8.9%
-     23                4             115        28.7%
-     24                4             179        14.4%
-     25                4             124        11.8%
-     26                4             188        18.8%
-     27                4             152        19.5%
-     28                4             134         6.1%
-     29                4             226        13.2%
-     30                4             135        16.4%
-     31                4             199        16.4%
-     32                4             144         7.9%
-     33                4             127        16.4%
-     34                4             174        11.1%
-     35                4             124        26.8%
-     36                4             317        29.8%
-     37                4             131        13.4%
-     38                4              94        13.8%
-     39                4             208        16.6%
-     40                4             159        17.3%
-     41                4             152        30.9%
-     42                4             120        14.3%
-     43                4             171        28.2%
-     44                4             159        19.4%
-     45                4             338        32.1%
-     46                4             142        27.0%
-     47                4             137        17.6%
-     48                4              99        19.6%
-     49                4             175        24.1%
-     50                4             248        16.7%
+      1                4             146        11.7%
+      2                4             139        21.7%
+      3                4             314        25.0%
+      4                4             142        20.1%
+      5                4             143        15.6%
+      6                4             149        29.0%
+      7                4             149        10.1%
+      8                4             164        11.1%
+      9                4             325        23.5%
+     10                4             326        22.8%
+     11                4             128        19.5%
+     12                4             366        28.8%
+     13                4             336        22.5%
+     14                4             341        28.8%
+     15                4             183        22.7%
+     16                4             134        27.6%
+     17                4             164        13.0%
+     18                4             137        22.2%
+     19                4             143        33.1%
+     20                4             132        34.4%
+     21                4             132        15.3%
+     22                4             126         9.6%
+     23                4             210        11.2%
+     24                4             128        11.9%
+     25                4             105        28.6%
+     26                4             168        29.3%
+     27                4             137        24.1%
+     28                4             143        34.4%
+     29                4             141        18.0%
+     30                4             362        21.6%
+     31                4             169        16.9%
+     32                4             152        19.5%
+     33                4             347        23.2%
+     34                4             180        21.5%
+     35                4             109         8.3%
+     36                4             335        28.8%
+     37                4             133        20.7%
+     38                4             153        13.9%
+     39                4             122        18.3%
+     40                4             333        24.5%
+     41                4             164        11.2%
+     42                4             343        29.6%
+     43                4             145        13.3%
+     44                4             155        17.6%
+     45                4             137        28.7%
+     46                4             156        28.2%
+     47                4             172        11.8%
+     48                4             143        20.7%
+     49                4             126        31.5%
+     50                4             153        31.4%

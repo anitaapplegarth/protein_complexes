@@ -1,0 +1,2675 @@
+data_8WFS
+_entry.id 8WFS
+
+_pdbx_database_status.entry_id 8WFS
+_pdbx_database_status.recvd_initial_deposition_date 2023-09-20
+
+loop_
+_audit_author.pdbx_ordinal
+_audit_author.name
+1 'Shu, Z.M.'
+2 'Duan, J.S.'
+3 'Zhou, A.W.'
+
+_cell.entry_id 8WFS
+_cell.length_a 1
+_cell.length_b 1
+_cell.length_c 1
+_cell.angle_alpha 90
+_cell.angle_beta 90
+_cell.angle_gamma 90
+
+_symmetry.entry_id 8WFS
+_symmetry.space_group_name_H-M 'P 1'
+
+loop_
+_entity.id
+_entity.type
+1 polymer
+2 polymer
+3 polymer
+4 branched
+5 branched
+
+loop_
+_entity_poly.entity_id
+_entity_poly.type
+_entity_poly.pdbx_strand_id
+_entity_poly.pdbx_seq_one_letter_code
+1 polypeptide(L) B CPAPCSCAGTLVDCGRRGLTWASLPTAFPVDTTELVLTGNNLTALPPGLLDALPALRTAHLGANPWRCDCRLVPLRAWLAGRPERAPYRDLRCVAPPALRGRLLPYLAEDELRAACAPGPLCWGALAAQLALLGLGLLHALLLVLLLSRLRRLRARARARAAARLSLTDPLVAERAGTDESGSGDYKDDDDK
+2 polypeptide(L) ? TKDCPSPCTCRALETMGLWVDCRGHGLTALPALPARTRHLLLANNSLQSVPPGAFDHLPQLQTLDVTQNPWHCDCSLTYLRLWLEDRTPEALLQVRCASPSLAAHGPLGRLTGYQLGSCGWQLQASWVRPGVLWDVALVAVAALGLALLAGLLSATTEALDSAWSHPQFEKGGGSGGGSGGSAWSHPQFEK
+3 polypeptide(L) ? PDFCCLLPLGFYVLGLFWLLFASVVLILLLSWVGHVKPQALDSGQGAALTTATQTTHLELQRGRQVTVPRAWLLFLRGELPTFRSSLFLWVRPNGRVGPLVAGRRPSALSQGRGQDLLSTVSIRYSGHELGGHHHHHHHH
+
+loop_
+_struct_ref.id
+_struct_ref.entity_id
+_struct_ref.db_name
+_struct_ref.db_code
+_struct_ref.pdbx_db_accession
+_struct_ref.pdbx_db_isoform
+1 1 UNP 'GP1BB_HUMAN' P13224 ?
+2 2 UNP 'GPIX_HUMAN' P14770 ?
+3 3 UNP 'GP1BA_HUMAN' P07359 ?
+
+loop_
+_struct_ref_seq.align_id
+_struct_ref_seq.ref_id
+_struct_ref_seq.pdbx_strand_id
+_struct_ref_seq.pdbx_PDB_id_code
+_struct_ref_seq.seq_align_beg
+_struct_ref_seq.seq_align_end
+_struct_ref_seq.pdbx_db_accession
+_struct_ref_seq.db_align_beg
+_struct_ref_seq.db_align_end
+_struct_ref_seq.pdbx_auth_seq_align_beg
+_struct_ref_seq.pdbx_seq_align_beg_ins_code
+_struct_ref_seq.pdbx_auth_seq_align_end
+_struct_ref_seq.pdbx_seq_align_end_ins_code
+1 1 B 8WFS 1 181 P13224 26 206 1 ? 181 ?
+
+loop_
+_chem_comp.id
+_chem_comp.type
+ALA .
+ARG .
+ASN .
+ASP .
+CYS .
+GLN .
+GLU .
+GLY .
+HIS .
+ILE .
+LEU .
+LYS .
+MET .
+PHE .
+PRO .
+SER .
+THR .
+TRP .
+TYR .
+VAL .
+
+loop_
+_exptl.entry_id
+_exptl.method
+_exptl.crystals_number
+8WFS 'ELECTRON MICROSCOPY' ?
+
+loop_
+_reflns.entry_id
+_reflns.pdbx_ordinal
+_reflns.pdbx_diffrn_id
+_reflns.number_obs
+_reflns.d_resolution_high
+_reflns.d_resolution_low
+_reflns.percent_possible_obs
+_reflns.pdbx_redundancy
+_reflns.pdbx_Rmerge_I_obs
+_reflns.pdbx_Rsym_value
+_reflns.pdbx_netI_over_sigmaI
+8WFS 1 . ? ? ? ? ? ? ? ?
+
+loop_
+_refine.entry_id
+_refine.pdbx_refine_id
+_refine.ls_d_res_high
+_refine.ls_d_res_low
+_refine.ls_percent_reflns_obs
+_refine.ls_number_reflns_obs
+_refine.ls_number_reflns_R_work
+8WFS 'ELECTRON MICROSCOPY' . . . . ?
+
+
+
+
+_struct.entry_id 8WFS
+_struct.title 'Cryo-EM structure of GPIb-IX Complex'
+
+_struct_keywords.entry_id 8WFS
+_struct_keywords.pdbx_keywords 'BLOOD CLOTTING'
+_struct_keywords.text 'GPIb-IX Complex, platelet, BLOOD CLOTTING'
+
+loop_
+_struct_asym.id
+_struct_asym.entity_id
+D 1
+
+loop_
+_struct_conf.conf_type_id
+_struct_conf.id
+_struct_conf.beg_auth_asym_id
+_struct_conf.beg_label_asym_id
+_struct_conf.beg_label_comp_id
+_struct_conf.beg_label_seq_id
+_struct_conf.beg_auth_seq_id
+_struct_conf.pdbx_beg_PDB_ins_code
+_struct_conf.end_auth_asym_id
+_struct_conf.end_label_asym_id
+_struct_conf.end_label_comp_id
+_struct_conf.end_label_seq_id
+_struct_conf.end_auth_seq_id
+_struct_conf.pdbx_end_PDB_ins_code
+_struct_conf.pdbx_PDB_helix_class
+_struct_conf.pdbx_PDB_helix_length
+HELX_P H1 B D ASP 69 69 ? B D ARG 71 71 ? 5 3
+HELX_P H2 B D LEU 72 72 ? B D ALA 80 80 ? 1 9
+HELX_P H3 B D ARG 85 85 ? B D ARG 89 89 ? 5 5
+HELX_P H4 B D PRO 96 96 ? B D ARG 100 100 ? 5 5
+HELX_P H5 B D LEU 103 103 ? B D LEU 107 107 ? 5 5
+HELX_P H6 B D ALA 108 108 ? B D ALA 117 117 ? 1 10
+HELX_P H7 B D ALA 125 125 ? B D ALA 140 140 ? 1 16
+
+_struct_conf_type.id HELX_P
+
+loop_
+_struct_sheet.id
+_struct_sheet.number_strands
+AA1 4
+AA2 2
+AA3 3
+AA4 2
+AA5 4
+AA6 2
+AA7 4
+AA8 4
+AA9 2
+AB1 4
+AB2 2
+
+loop_
+_struct_sheet_order.sheet_id
+_struct_sheet_order.range_id_1
+_struct_sheet_order.range_id_2
+_struct_sheet_order.sense
+AA1 1 2 anti-parallel
+AA1 2 3 parallel
+AA1 3 4 parallel
+AA2 1 2 parallel
+AA3 1 2 anti-parallel
+AA3 2 3 parallel
+AA4 1 2 parallel
+AA5 1 2 anti-parallel
+AA5 2 3 parallel
+AA5 3 4 parallel
+AA6 1 2 parallel
+AA7 1 2 anti-parallel
+AA7 2 3 parallel
+AA7 3 4 parallel
+AA8 1 2 anti-parallel
+AA8 2 3 parallel
+AA8 3 4 parallel
+AA9 1 2 parallel
+AB1 1 2 anti-parallel
+AB1 2 3 parallel
+AB1 3 4 parallel
+AB2 1 2 parallel
+
+loop_
+_struct_sheet_range.sheet_id
+_struct_sheet_range.id
+_struct_sheet_range.beg_auth_asym_id
+_struct_sheet_range.beg_label_asym_id
+_struct_sheet_range.beg_label_comp_id
+_struct_sheet_range.beg_label_seq_id
+_struct_sheet_range.beg_auth_seq_id
+_struct_sheet_range.pdbx_beg_PDB_ins_code
+_struct_sheet_range.end_auth_asym_id
+_struct_sheet_range.end_label_asym_id
+_struct_sheet_range.end_label_comp_id
+_struct_sheet_range.end_label_seq_id
+_struct_sheet_range.end_auth_seq_id
+_struct_sheet_range.pdbx_end_PDB_ins_code
+AA7 1 B D SER 6 6 ? B D ALA 8 8 ?
+AA7 2 B D LEU 11 11 ? B D ASP 13 13 ?
+AA7 3 B D GLU 34 34 ? B D VAL 36 36 ?
+AA7 4 B D THR 58 58 ? B D HIS 60 60 ?
+
+loop_
+_pdbx_struct_sheet_hbond.sheet_id
+_pdbx_struct_sheet_hbond.range_id_1
+_pdbx_struct_sheet_hbond.range_id_2
+_pdbx_struct_sheet_hbond.range_1_auth_asym_id
+_pdbx_struct_sheet_hbond.range_1_label_asym_id
+_pdbx_struct_sheet_hbond.range_1_label_comp_id
+_pdbx_struct_sheet_hbond.range_1_label_seq_id
+_pdbx_struct_sheet_hbond.range_1_auth_seq_id
+_pdbx_struct_sheet_hbond.range_1_PDB_ins_code
+_pdbx_struct_sheet_hbond.range_1_label_atom_id
+_pdbx_struct_sheet_hbond.range_2_auth_asym_id
+_pdbx_struct_sheet_hbond.range_2_label_asym_id
+_pdbx_struct_sheet_hbond.range_2_label_comp_id
+_pdbx_struct_sheet_hbond.range_2_label_seq_id
+_pdbx_struct_sheet_hbond.range_2_auth_seq_id
+_pdbx_struct_sheet_hbond.range_2_PDB_ins_code
+_pdbx_struct_sheet_hbond.range_2_label_atom_id
+AA7 1 2 B D SER 6 6 ? N B D ASP 13 13 ? O
+AA7 2 3 B D VAL 12 12 ? N B D GLU 34 34 ? O
+AA7 3 4 B D LEU 35 35 ? N B D HIS 60 60 ? O
+
+loop_
+_pdbx_struct_assembly.id
+_pdbx_struct_assembly.details
+_pdbx_struct_assembly.method_details
+_pdbx_struct_assembly.oligomeric_details
+_pdbx_struct_assembly.oligomeric_count
+1 author_defined_assembly ? heptameric 7
+
+
+loop_
+_pdbx_struct_assembly_gen.assembly_id
+_pdbx_struct_assembly_gen.oper_expression
+_pdbx_struct_assembly_gen.asym_id_list
+1 1 A,B,C,D,E,F,G,H,I,J,K,L,M
+
+loop_
+_pdbx_struct_oper_list.id
+_pdbx_struct_oper_list.type
+_pdbx_struct_oper_list.matrix[1][1]
+_pdbx_struct_oper_list.matrix[1][2]
+_pdbx_struct_oper_list.matrix[1][3]
+_pdbx_struct_oper_list.vector[1]
+_pdbx_struct_oper_list.matrix[2][1]
+_pdbx_struct_oper_list.matrix[2][2]
+_pdbx_struct_oper_list.matrix[2][3]
+_pdbx_struct_oper_list.vector[2]
+_pdbx_struct_oper_list.matrix[3][1]
+_pdbx_struct_oper_list.matrix[3][2]
+_pdbx_struct_oper_list.matrix[3][3]
+_pdbx_struct_oper_list.vector[3]
+1 'identity operation' 1 0 0 0 0 1 0 0 0 0 1 0
+
+loop_
+_struct_conn.id
+_struct_conn.conn_type_id
+_struct_conn.ptnr1_label_asym_id
+_struct_conn.ptnr1_label_comp_id
+_struct_conn.ptnr1_label_seq_id
+_struct_conn.ptnr1_label_atom_id
+_struct_conn.pdbx_ptnr1_label_alt_id
+_struct_conn.ptnr1_auth_asym_id
+_struct_conn.ptnr1_auth_seq_id
+_struct_conn.pdbx_ptnr1_PDB_ins_code
+_struct_conn.ptnr1_symmetry
+_struct_conn.ptnr2_label_asym_id
+_struct_conn.ptnr2_label_comp_id
+_struct_conn.ptnr2_label_seq_id
+_struct_conn.ptnr2_label_atom_id
+_struct_conn.pdbx_ptnr2_label_alt_id
+_struct_conn.ptnr2_auth_asym_id
+_struct_conn.ptnr2_auth_seq_id
+_struct_conn.pdbx_ptnr2_PDB_ins_code
+_struct_conn.ptnr2_symmetry
+_struct_conn.details
+_struct_conn.pdbx_dist_value
+disulf13 disulf D CYS 1 SG ? B 1 ? 1_555 D CYS 7 SG ? B 7 ? 1_555 ? 2.0317
+disulf14 disulf D CYS 5 SG ? B 5 ? 1_555 D CYS 14 SG ? B 14 ? 1_555 ? 2.0301
+disulf15 disulf D CYS 68 SG ? B 68 ? 1_555 D CYS 93 SG ? B 93 ? 1_555 ? 2.0335
+disulf16 disulf D CYS 70 SG ? B 70 ? 1_555 D CYS 116 SG ? B 116 ? 1_555 ? 2.0284
+
+loop_
+_struct_conn_type.id
+disulf
+
+loop_
+_struct_mon_prot_cis.pdbx_id
+_struct_mon_prot_cis.pdbx_PDB_model_num
+_struct_mon_prot_cis.label_asym_id
+_struct_mon_prot_cis.label_seq_id
+_struct_mon_prot_cis.label_comp_id
+_struct_mon_prot_cis.auth_asym_id
+_struct_mon_prot_cis.auth_seq_id
+_struct_mon_prot_cis.pdbx_PDB_ins_code
+_struct_mon_prot_cis.pdbx_label_asym_id_2
+_struct_mon_prot_cis.pdbx_label_seq_id_2
+_struct_mon_prot_cis.pdbx_label_comp_id_2
+_struct_mon_prot_cis.pdbx_auth_asym_id_2
+_struct_mon_prot_cis.pdbx_auth_seq_id_2
+_struct_mon_prot_cis.pdbx_PDB_ins_code_2
+_struct_mon_prot_cis.label_alt_id
+_struct_mon_prot_cis.pdbx_omega_angle
+1 1 D 95 ALA B 95 ? D 96 PRO B 96 ? . 2.27
+
+loop_
+_atom_type.symbol
+C
+N
+O
+S
+
+loop_
+_entity_poly_seq.entity_id
+_entity_poly_seq.num
+_entity_poly_seq.mon_id
+_entity_poly_seq.hetero
+1 1 CYS n
+1 2 PRO n
+1 3 ALA n
+1 4 PRO n
+1 5 CYS n
+1 6 SER n
+1 7 CYS n
+1 8 ALA n
+1 9 GLY n
+1 10 THR n
+1 11 LEU n
+1 12 VAL n
+1 13 ASP n
+1 14 CYS n
+1 15 GLY n
+1 16 ARG n
+1 17 ARG n
+1 18 GLY n
+1 19 LEU n
+1 20 THR n
+1 21 TRP n
+1 22 ALA n
+1 23 SER n
+1 24 LEU n
+1 25 PRO n
+1 26 THR n
+1 27 ALA n
+1 28 PHE n
+1 29 PRO n
+1 30 VAL n
+1 31 ASP n
+1 32 THR n
+1 33 THR n
+1 34 GLU n
+1 35 LEU n
+1 36 VAL n
+1 37 LEU n
+1 38 THR n
+1 39 GLY n
+1 40 ASN n
+1 41 ASN n
+1 42 LEU n
+1 43 THR n
+1 44 ALA n
+1 45 LEU n
+1 46 PRO n
+1 47 PRO n
+1 48 GLY n
+1 49 LEU n
+1 50 LEU n
+1 51 ASP n
+1 52 ALA n
+1 53 LEU n
+1 54 PRO n
+1 55 ALA n
+1 56 LEU n
+1 57 ARG n
+1 58 THR n
+1 59 ALA n
+1 60 HIS n
+1 61 LEU n
+1 62 GLY n
+1 63 ALA n
+1 64 ASN n
+1 65 PRO n
+1 66 TRP n
+1 67 ARG n
+1 68 CYS n
+1 69 ASP n
+1 70 CYS n
+1 71 ARG n
+1 72 LEU n
+1 73 VAL n
+1 74 PRO n
+1 75 LEU n
+1 76 ARG n
+1 77 ALA n
+1 78 TRP n
+1 79 LEU n
+1 80 ALA n
+1 81 GLY n
+1 82 ARG n
+1 83 PRO n
+1 84 GLU n
+1 85 ARG n
+1 86 ALA n
+1 87 PRO n
+1 88 TYR n
+1 89 ARG n
+1 90 ASP n
+1 91 LEU n
+1 92 ARG n
+1 93 CYS n
+1 94 VAL n
+1 95 ALA n
+1 96 PRO n
+1 97 PRO n
+1 98 ALA n
+1 99 LEU n
+1 100 ARG n
+1 101 GLY n
+1 102 ARG n
+1 103 LEU n
+1 104 LEU n
+1 105 PRO n
+1 106 TYR n
+1 107 LEU n
+1 108 ALA n
+1 109 GLU n
+1 110 ASP n
+1 111 GLU n
+1 112 LEU n
+1 113 ARG n
+1 114 ALA n
+1 115 ALA n
+1 116 CYS n
+1 117 ALA n
+1 118 PRO n
+1 119 GLY n
+1 120 PRO n
+1 121 LEU n
+1 122 CYS n
+1 123 TRP n
+1 124 GLY n
+1 125 ALA n
+1 126 LEU n
+1 127 ALA n
+1 128 ALA n
+1 129 GLN n
+1 130 LEU n
+1 131 ALA n
+1 132 LEU n
+1 133 LEU n
+1 134 GLY n
+1 135 LEU n
+1 136 GLY n
+1 137 LEU n
+1 138 LEU n
+1 139 HIS n
+1 140 ALA n
+1 141 LEU n
+1 142 LEU n
+1 143 LEU n
+1 144 VAL n
+1 145 LEU n
+1 146 LEU n
+1 147 LEU n
+1 148 SER n
+1 149 ARG n
+1 150 LEU n
+1 151 ARG n
+1 152 ARG n
+1 153 LEU n
+1 154 ARG n
+1 155 ALA n
+1 156 ARG n
+1 157 ALA n
+1 158 ARG n
+1 159 ALA n
+1 160 ARG n
+1 161 ALA n
+1 162 ALA n
+1 163 ALA n
+1 164 ARG n
+1 165 LEU n
+1 166 SER n
+1 167 LEU n
+1 168 THR n
+1 169 ASP n
+1 170 PRO n
+1 171 LEU n
+1 172 VAL n
+1 173 ALA n
+1 174 GLU n
+1 175 ARG n
+1 176 ALA n
+1 177 GLY n
+1 178 THR n
+1 179 ASP n
+1 180 GLU n
+1 181 SER n
+1 182 GLY n
+1 183 SER n
+1 184 GLY n
+1 185 ASP n
+1 186 TYR n
+1 187 LYS n
+1 188 ASP n
+1 189 ASP n
+1 190 ASP n
+1 191 ASP n
+1 192 LYS n
+2 1 THR n
+2 2 LYS n
+2 3 ASP n
+2 4 CYS n
+2 5 PRO n
+2 6 SER n
+2 7 PRO n
+2 8 CYS n
+2 9 THR n
+2 10 CYS n
+2 11 ARG n
+2 12 ALA n
+2 13 LEU n
+2 14 GLU n
+2 15 THR n
+2 16 MET n
+2 17 GLY n
+2 18 LEU n
+2 19 TRP n
+2 20 VAL n
+2 21 ASP n
+2 22 CYS n
+2 23 ARG n
+2 24 GLY n
+2 25 HIS n
+2 26 GLY n
+2 27 LEU n
+2 28 THR n
+2 29 ALA n
+2 30 LEU n
+2 31 PRO n
+2 32 ALA n
+2 33 LEU n
+2 34 PRO n
+2 35 ALA n
+2 36 ARG n
+2 37 THR n
+2 38 ARG n
+2 39 HIS n
+2 40 LEU n
+2 41 LEU n
+2 42 LEU n
+2 43 ALA n
+2 44 ASN n
+2 45 ASN n
+2 46 SER n
+2 47 LEU n
+2 48 GLN n
+2 49 SER n
+2 50 VAL n
+2 51 PRO n
+2 52 PRO n
+2 53 GLY n
+2 54 ALA n
+2 55 PHE n
+2 56 ASP n
+2 57 HIS n
+2 58 LEU n
+2 59 PRO n
+2 60 GLN n
+2 61 LEU n
+2 62 GLN n
+2 63 THR n
+2 64 LEU n
+2 65 ASP n
+2 66 VAL n
+2 67 THR n
+2 68 GLN n
+2 69 ASN n
+2 70 PRO n
+2 71 TRP n
+2 72 HIS n
+2 73 CYS n
+2 74 ASP n
+2 75 CYS n
+2 76 SER n
+2 77 LEU n
+2 78 THR n
+2 79 TYR n
+2 80 LEU n
+2 81 ARG n
+2 82 LEU n
+2 83 TRP n
+2 84 LEU n
+2 85 GLU n
+2 86 ASP n
+2 87 ARG n
+2 88 THR n
+2 89 PRO n
+2 90 GLU n
+2 91 ALA n
+2 92 LEU n
+2 93 LEU n
+2 94 GLN n
+2 95 VAL n
+2 96 ARG n
+2 97 CYS n
+2 98 ALA n
+2 99 SER n
+2 100 PRO n
+2 101 SER n
+2 102 LEU n
+2 103 ALA n
+2 104 ALA n
+2 105 HIS n
+2 106 GLY n
+2 107 PRO n
+2 108 LEU n
+2 109 GLY n
+2 110 ARG n
+2 111 LEU n
+2 112 THR n
+2 113 GLY n
+2 114 TYR n
+2 115 GLN n
+2 116 LEU n
+2 117 GLY n
+2 118 SER n
+2 119 CYS n
+2 120 GLY n
+2 121 TRP n
+2 122 GLN n
+2 123 LEU n
+2 124 GLN n
+2 125 ALA n
+2 126 SER n
+2 127 TRP n
+2 128 VAL n
+2 129 ARG n
+2 130 PRO n
+2 131 GLY n
+2 132 VAL n
+2 133 LEU n
+2 134 TRP n
+2 135 ASP n
+2 136 VAL n
+2 137 ALA n
+2 138 LEU n
+2 139 VAL n
+2 140 ALA n
+2 141 VAL n
+2 142 ALA n
+2 143 ALA n
+2 144 LEU n
+2 145 GLY n
+2 146 LEU n
+2 147 ALA n
+2 148 LEU n
+2 149 LEU n
+2 150 ALA n
+2 151 GLY n
+2 152 LEU n
+2 153 LEU n
+2 154 SER n
+2 155 ALA n
+2 156 THR n
+2 157 THR n
+2 158 GLU n
+2 159 ALA n
+2 160 LEU n
+2 161 ASP n
+2 162 SER n
+2 163 ALA n
+2 164 TRP n
+2 165 SER n
+2 166 HIS n
+2 167 PRO n
+2 168 GLN n
+2 169 PHE n
+2 170 GLU n
+2 171 LYS n
+2 172 GLY n
+2 173 GLY n
+2 174 GLY n
+2 175 SER n
+2 176 GLY n
+2 177 GLY n
+2 178 GLY n
+2 179 SER n
+2 180 GLY n
+2 181 GLY n
+2 182 SER n
+2 183 ALA n
+2 184 TRP n
+2 185 SER n
+2 186 HIS n
+2 187 PRO n
+2 188 GLN n
+2 189 PHE n
+2 190 GLU n
+2 191 LYS n
+3 1 PRO n
+3 2 ASP n
+3 3 PHE n
+3 4 CYS n
+3 5 CYS n
+3 6 LEU n
+3 7 LEU n
+3 8 PRO n
+3 9 LEU n
+3 10 GLY n
+3 11 PHE n
+3 12 TYR n
+3 13 VAL n
+3 14 LEU n
+3 15 GLY n
+3 16 LEU n
+3 17 PHE n
+3 18 TRP n
+3 19 LEU n
+3 20 LEU n
+3 21 PHE n
+3 22 ALA n
+3 23 SER n
+3 24 VAL n
+3 25 VAL n
+3 26 LEU n
+3 27 ILE n
+3 28 LEU n
+3 29 LEU n
+3 30 LEU n
+3 31 SER n
+3 32 TRP n
+3 33 VAL n
+3 34 GLY n
+3 35 HIS n
+3 36 VAL n
+3 37 LYS n
+3 38 PRO n
+3 39 GLN n
+3 40 ALA n
+3 41 LEU n
+3 42 ASP n
+3 43 SER n
+3 44 GLY n
+3 45 GLN n
+3 46 GLY n
+3 47 ALA n
+3 48 ALA n
+3 49 LEU n
+3 50 THR n
+3 51 THR n
+3 52 ALA n
+3 53 THR n
+3 54 GLN n
+3 55 THR n
+3 56 THR n
+3 57 HIS n
+3 58 LEU n
+3 59 GLU n
+3 60 LEU n
+3 61 GLN n
+3 62 ARG n
+3 63 GLY n
+3 64 ARG n
+3 65 GLN n
+3 66 VAL n
+3 67 THR n
+3 68 VAL n
+3 69 PRO n
+3 70 ARG n
+3 71 ALA n
+3 72 TRP n
+3 73 LEU n
+3 74 LEU n
+3 75 PHE n
+3 76 LEU n
+3 77 ARG n
+3 78 GLY n
+3 79 GLU n
+3 80 LEU n
+3 81 PRO n
+3 82 THR n
+3 83 PHE n
+3 84 ARG n
+3 85 SER n
+3 86 SER n
+3 87 LEU n
+3 88 PHE n
+3 89 LEU n
+3 90 TRP n
+3 91 VAL n
+3 92 ARG n
+3 93 PRO n
+3 94 ASN n
+3 95 GLY n
+3 96 ARG n
+3 97 VAL n
+3 98 GLY n
+3 99 PRO n
+3 100 LEU n
+3 101 VAL n
+3 102 ALA n
+3 103 GLY n
+3 104 ARG n
+3 105 ARG n
+3 106 PRO n
+3 107 SER n
+3 108 ALA n
+3 109 LEU n
+3 110 SER n
+3 111 GLN n
+3 112 GLY n
+3 113 ARG n
+3 114 GLY n
+3 115 GLN n
+3 116 ASP n
+3 117 LEU n
+3 118 LEU n
+3 119 SER n
+3 120 THR n
+3 121 VAL n
+3 122 SER n
+3 123 ILE n
+3 124 ARG n
+3 125 TYR n
+3 126 SER n
+3 127 GLY n
+3 128 HIS n
+3 129 GLU n
+3 130 LEU n
+3 131 GLY n
+3 132 GLY n
+3 133 HIS n
+3 134 HIS n
+3 135 HIS n
+3 136 HIS n
+3 137 HIS n
+3 138 HIS n
+3 139 HIS n
+3 140 HIS n
+
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_entity_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.B_iso_or_equiv
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+_atom_site.pdbx_PDB_model_num
+ATOM 1 N N . CYS D 1 1 ? 157.139 199.145 203.33 1 135.16 ? 1 B 1
+ATOM 2 C CA . CYS D 1 1 ? 158.08 200.253 203.443 1 135.16 ? 1 B 1
+ATOM 3 C C . CYS D 1 1 ? 157.534 201.338 204.368 1 135.16 ? 1 B 1
+ATOM 4 O O . CYS D 1 1 ? 156.329 201.589 204.392 1 135.16 ? 1 B 1
+ATOM 5 C CB . CYS D 1 1 ? 158.392 200.833 202.06 1 135.16 ? 1 B 1
+ATOM 6 S SG . CYS D 1 1 ? 156.975 201.558 201.204 1 135.16 ? 1 B 1
+ATOM 7 N N . PRO D 1 2 ? 158.418 201.978 205.129 1 120.67 ? 2 B 1
+ATOM 8 C CA . PRO D 1 2 ? 157.972 203.017 206.062 1 120.67 ? 2 B 1
+ATOM 9 C C . PRO D 1 2 ? 157.526 204.275 205.335 1 120.67 ? 2 B 1
+ATOM 10 O O . PRO D 1 2 ? 157.784 204.47 204.145 1 120.67 ? 2 B 1
+ATOM 11 C CB . PRO D 1 2 ? 159.216 203.283 206.913 1 120.67 ? 2 B 1
+ATOM 12 C CG . PRO D 1 2 ? 160.346 202.949 206.006 1 120.67 ? 2 B 1
+ATOM 13 C CD . PRO D 1 2 ? 159.876 201.785 205.178 1 120.67 ? 2 B 1
+ATOM 14 N N . ALA D 1 3 ? 156.833 205.134 206.081 1 114.57 ? 3 B 1
+ATOM 15 C CA . ALA D 1 3 ? 156.385 206.408 205.524 1 114.57 ? 3 B 1
+ATOM 16 C C . ALA D 1 3 ? 157.52 207.277 204.989 1 114.57 ? 3 B 1
+ATOM 17 O O . ALA D 1 3 ? 157.35 207.853 203.901 1 114.57 ? 3 B 1
+ATOM 18 C CB . ALA D 1 3 ? 155.566 207.172 206.573 1 114.57 ? 3 B 1
+ATOM 19 N N . PRO D 1 4 ? 158.661 207.438 205.671 1 109.84 ? 4 B 1
+ATOM 20 C CA . PRO D 1 4 ? 159.739 208.249 205.078 1 109.84 ? 4 B 1
+ATOM 21 C C . PRO D 1 4 ? 160.271 207.691 203.772 1 109.84 ? 4 B 1
+ATOM 22 O O . PRO D 1 4 ? 160.799 208.453 202.954 1 109.84 ? 4 B 1
+ATOM 23 C CB . PRO D 1 4 ? 160.818 208.256 206.171 1 109.84 ? 4 B 1
+ATOM 24 C CG . PRO D 1 4 ? 160.509 207.077 207.023 1 109.84 ? 4 B 1
+ATOM 25 C CD . PRO D 1 4 ? 159.021 206.983 207.026 1 109.84 ? 4 B 1
+ATOM 26 N N . CYS D 1 5 ? 160.155 206.387 203.552 1 119.33 ? 5 B 1
+ATOM 27 C CA . CYS D 1 5 ? 160.658 205.748 202.346 1 119.33 ? 5 B 1
+ATOM 28 C C . CYS D 1 5 ? 159.53 205.523 201.345 1 119.33 ? 5 B 1
+ATOM 29 O O . CYS D 1 5 ? 158.345 205.661 201.654 1 119.33 ? 5 B 1
+ATOM 30 C CB . CYS D 1 5 ? 161.338 204.419 202.687 1 119.33 ? 5 B 1
+ATOM 31 S SG . CYS D 1 5 ? 162.755 204.564 203.796 1 119.33 ? 5 B 1
+ATOM 32 N N . SER D 1 6 ? 159.922 205.173 200.122 1 101.99 ? 6 B 1
+ATOM 33 C CA . SER D 1 6 ? 158.986 204.834 199.057 1 101.99 ? 6 B 1
+ATOM 34 C C . SER D 1 6 ? 159.435 203.525 198.429 1 101.99 ? 6 B 1
+ATOM 35 O O . SER D 1 6 ? 160.573 203.419 197.96 1 101.99 ? 6 B 1
+ATOM 36 C CB . SER D 1 6 ? 158.916 205.943 198.006 1 101.99 ? 6 B 1
+ATOM 37 O OG . SER D 1 6 ? 160.186 206.54 197.813 1 101.99 ? 6 B 1
+ATOM 38 N N . CYS D 1 7 ? 158.55 202.535 198.419 1 103.97 ? 7 B 1
+ATOM 39 C CA . CYS D 1 7 ? 158.873 201.197 197.931 1 103.97 ? 7 B 1
+ATOM 40 C C . CYS D 1 7 ? 158.239 201.014 196.556 1 103.97 ? 7 B 1
+ATOM 41 O O . CYS D 1 7 ? 157.033 200.787 196.44 1 103.97 ? 7 B 1
+ATOM 42 C CB . CYS D 1 7 ? 158.397 200.137 198.918 1 103.97 ? 7 B 1
+ATOM 43 S SG . CYS D 1 7 ? 156.724 200.391 199.56 1 103.97 ? 7 B 1
+ATOM 44 N N . ALA D 1 8 ? 159.059 201.112 195.514 1 94.63 ? 8 B 1
+ATOM 45 C CA . ALA D 1 8 ? 158.616 200.905 194.141 1 94.63 ? 8 B 1
+ATOM 46 C C . ALA D 1 8 ? 159.108 199.536 193.686 1 94.63 ? 8 B 1
+ATOM 47 O O . ALA D 1 8 ? 160.307 199.343 193.457 1 94.63 ? 8 B 1
+ATOM 48 C CB . ALA D 1 8 ? 159.136 202.011 193.226 1 94.63 ? 8 B 1
+ATOM 49 N N . GLY D 1 9 ? 158.182 198.592 193.555 1 92.22 ? 9 B 1
+ATOM 50 C CA . GLY D 1 9 ? 158.568 197.237 193.201 1 92.22 ? 9 B 1
+ATOM 51 C C . GLY D 1 9 ? 159.461 196.642 194.27 1 92.22 ? 9 B 1
+ATOM 52 O O . GLY D 1 9 ? 159.116 196.612 195.456 1 92.22 ? 9 B 1
+ATOM 53 N N . THR D 1 10 ? 160.627 196.162 193.849 1 89.79 ? 10 B 1
+ATOM 54 C CA . THR D 1 10 ? 161.631 195.637 194.762 1 89.79 ? 10 B 1
+ATOM 55 C C . THR D 1 10 ? 162.683 196.67 195.14 1 89.79 ? 10 B 1
+ATOM 56 O O . THR D 1 10 ? 163.643 196.327 195.837 1 89.79 ? 10 B 1
+ATOM 57 C CB . THR D 1 10 ? 162.32 194.416 194.15 1 89.79 ? 10 B 1
+ATOM 58 O OG1 . THR D 1 10 ? 163.419 194.027 194.981 1 89.79 ? 10 B 1
+ATOM 59 C CG2 . THR D 1 10 ? 162.842 194.747 192.761 1 89.79 ? 10 B 1
+ATOM 60 N N . LEU D 1 11 ? 162.537 197.912 194.694 1 83.82 ? 11 B 1
+ATOM 61 C CA . LEU D 1 11 ? 163.466 198.98 195.025 1 83.82 ? 11 B 1
+ATOM 62 C C . LEU D 1 11 ? 162.873 199.853 196.122 1 83.82 ? 11 B 1
+ATOM 63 O O . LEU D 1 11 ? 161.66 200.061 196.187 1 83.82 ? 11 B 1
+ATOM 64 C CB . LEU D 1 11 ? 163.796 199.815 193.781 1 83.82 ? 11 B 1
+ATOM 65 C CG . LEU D 1 11 ? 164.553 201.15 193.811 1 83.82 ? 11 B 1
+ATOM 66 C CD1 . LEU D 1 11 ? 165.058 201.453 192.416 1 83.82 ? 11 B 1
+ATOM 67 C CD2 . LEU D 1 11 ? 163.693 202.321 194.282 1 83.82 ? 11 B 1
+ATOM 68 N N . VAL D 1 12 ? 163.739 200.355 196.997 1 81.68 ? 12 B 1
+ATOM 69 C CA . VAL D 1 12 ? 163.323 201.23 198.084 1 81.68 ? 12 B 1
+ATOM 70 C C . VAL D 1 12 ? 164.141 202.513 198.026 1 81.68 ? 12 B 1
+ATOM 71 O O . VAL D 1 12 ? 165.363 202.478 197.847 1 81.68 ? 12 B 1
+ATOM 72 C CB . VAL D 1 12 ? 163.456 200.543 199.461 1 81.68 ? 12 B 1
+ATOM 73 C CG1 . VAL D 1 12 ? 164.893 200.137 199.737 1 81.68 ? 12 B 1
+ATOM 74 C CG2 . VAL D 1 12 ? 162.925 201.446 200.562 1 81.68 ? 12 B 1
+ATOM 75 N N . ASP D 1 13 ? 163.457 203.647 198.146 1 87.94 ? 13 B 1
+ATOM 76 C CA . ASP D 1 13 ? 164.09 204.958 198.154 1 87.94 ? 13 B 1
+ATOM 77 C C . ASP D 1 13 ? 163.897 205.581 199.527 1 87.94 ? 13 B 1
+ATOM 78 O O . ASP D 1 13 ? 162.761 205.759 199.978 1 87.94 ? 13 B 1
+ATOM 79 C CB . ASP D 1 13 ? 163.502 205.859 197.067 1 87.94 ? 13 B 1
+ATOM 80 C CG . ASP D 1 13 ? 164.498 206.878 196.556 1 87.94 ? 13 B 1
+ATOM 81 O OD1 . ASP D 1 13 ? 165.017 207.666 197.374 1 87.94 ? 13 B 1
+ATOM 82 O OD2 . ASP D 1 13 ? 164.764 206.889 195.336 1 87.94 ? 13 B 1
+ATOM 83 N N . CYS D 1 14 ? 165.006 205.91 200.187 1 92.01 ? 14 B 1
+ATOM 84 C CA . CYS D 1 14 ? 164.973 206.541 201.5 1 92.01 ? 14 B 1
+ATOM 85 C C . CYS D 1 14 ? 165.897 207.749 201.555 1 92.01 ? 14 B 1
+ATOM 86 O O . CYS D 1 14 ? 166.352 208.127 202.64 1 92.01 ? 14 B 1
+ATOM 87 C CB . CYS D 1 14 ? 165.354 205.541 202.595 1 92.01 ? 14 B 1
+ATOM 88 S SG . CYS D 1 14 ? 164.339 204.052 202.634 1 92.01 ? 14 B 1
+ATOM 89 N N . GLY D 1 15 ? 166.189 208.36 200.405 1 77.68 ? 15 B 1
+ATOM 90 C CA . GLY D 1 15 ? 167.17 209.414 200.319 1 77.68 ? 15 B 1
+ATOM 91 C C . GLY D 1 15 ? 166.571 210.727 199.841 1 77.68 ? 15 B 1
+ATOM 92 O O . GLY D 1 15 ? 165.406 210.804 199.436 1 77.68 ? 15 B 1
+ATOM 93 N N . ARG D 1 16 ? 167.395 211.773 199.925 1 80.92 ? 16 B 1
+ATOM 94 C CA . ARG D 1 16 ? 167.079 213.116 199.452 1 80.92 ? 16 B 1
+ATOM 95 C C . ARG D 1 16 ? 166.005 213.786 200.302 1 80.92 ? 16 B 1
+ATOM 96 O O . ARG D 1 16 ? 165.676 214.955 200.078 1 80.92 ? 16 B 1
+ATOM 97 C CB . ARG D 1 16 ? 166.658 213.085 197.98 1 80.92 ? 16 B 1
+ATOM 98 C CG . ARG D 1 16 ? 166.865 214.397 197.244 1 80.92 ? 16 B 1
+ATOM 99 C CD . ARG D 1 16 ? 168.338 214.718 197.085 1 80.92 ? 16 B 1
+ATOM 100 N NE . ARG D 1 16 ? 169.033 213.706 196.301 1 80.92 ? 16 B 1
+ATOM 101 C CZ . ARG D 1 16 ? 170.058 213.956 195.499 1 80.92 ? 16 B 1
+ATOM 102 N NH1 . ARG D 1 16 ? 170.539 215.179 195.354 1 80.92 ? 16 B 1
+ATOM 103 N NH2 . ARG D 1 16 ? 170.614 212.953 194.825 1 80.92 ? 16 B 1
+ATOM 104 N N . ARG D 1 17 ? 165.456 213.073 201.285 1 78.7 ? 17 B 1
+ATOM 105 C CA . ARG D 1 17 ? 164.535 213.667 202.244 1 78.7 ? 17 B 1
+ATOM 106 C C . ARG D 1 17 ? 165.164 213.85 203.62 1 78.7 ? 17 B 1
+ATOM 107 O O . ARG D 1 17 ? 164.463 213.795 204.635 1 78.7 ? 17 B 1
+ATOM 108 C CB . ARG D 1 17 ? 163.24 212.86 202.341 1 78.7 ? 17 B 1
+ATOM 109 C CG . ARG D 1 17 ? 162.394 212.887 201.07 1 78.7 ? 17 B 1
+ATOM 110 C CD . ARG D 1 17 ? 161.547 211.634 200.879 1 78.7 ? 17 B 1
+ATOM 111 N NE . ARG D 1 17 ? 162.322 210.404 200.793 1 78.7 ? 17 B 1
+ATOM 112 C CZ . ARG D 1 17 ? 162.628 209.802 199.652 1 78.7 ? 17 B 1
+ATOM 113 N NH1 . ARG D 1 17 ? 162.227 210.284 198.487 1 78.7 ? 17 B 1
+ATOM 114 N NH2 . ARG D 1 17 ? 163.349 208.686 199.679 1 78.7 ? 17 B 1
+ATOM 115 N N . GLY D 1 18 ? 166.474 214.066 203.668 1 78.47 ? 18 B 1
+ATOM 116 C CA . GLY D 1 18 ? 167.127 214.556 204.872 1 78.47 ? 18 B 1
+ATOM 117 C C . GLY D 1 18 ? 166.928 213.702 206.103 1 78.47 ? 18 B 1
+ATOM 118 O O . GLY D 1 18 ? 166.738 214.238 207.202 1 78.47 ? 18 B 1
+ATOM 119 N N . LEU D 1 19 ? 166.962 212.384 205.947 1 79.92 ? 19 B 1
+ATOM 120 C CA . LEU D 1 19 ? 166.776 211.5 207.087 1 79.92 ? 19 B 1
+ATOM 121 C C . LEU D 1 19 ? 167.969 211.582 208.031 1 79.92 ? 19 B 1
+ATOM 122 O O . LEU D 1 19 ? 169.126 211.568 207.603 1 79.92 ? 19 B 1
+ATOM 123 C CB . LEU D 1 19 ? 166.577 210.061 206.613 1 79.92 ? 19 B 1
+ATOM 124 C CG . LEU D 1 19 ? 165.139 209.644 206.301 1 79.92 ? 19 B 1
+ATOM 125 C CD1 . LEU D 1 19 ? 165.093 208.201 205.825 1 79.92 ? 19 B 1
+ATOM 126 C CD2 . LEU D 1 19 ? 164.246 209.838 207.517 1 79.92 ? 19 B 1
+ATOM 127 N N . THR D 1 20 ? 167.681 211.67 209.32 1 70.26 ? 20 B 1
+ATOM 128 C CA . THR D 1 20 ? 168.692 211.64 210.361 1 70.26 ? 20 B 1
+ATOM 129 C C . THR D 1 20 ? 168.672 210.274 211.035 1 70.26 ? 20 B 1
+ATOM 130 O O . THR D 1 20 ? 167.872 209.398 210.693 1 70.26 ? 20 B 1
+ATOM 131 C CB . THR D 1 20 ? 168.461 212.762 211.374 1 70.26 ? 20 B 1
+ATOM 132 O OG1 . THR D 1 20 ? 169.396 212.637 212.452 1 70.26 ? 20 B 1
+ATOM 133 C CG2 . THR D 1 20 ? 167.045 212.693 211.926 1 70.26 ? 20 B 1
+ATOM 134 N N . TRP D 1 21 ? 169.573 210.09 212 1 49.79 ? 21 B 1
+ATOM 135 C CA . TRP D 1 21 ? 169.624 208.82 212.714 1 49.79 ? 21 B 1
+ATOM 136 C C . TRP D 1 21 ? 168.332 208.575 213.483 1 49.79 ? 21 B 1
+ATOM 137 O O . TRP D 1 21 ? 167.776 207.472 213.443 1 49.79 ? 21 B 1
+ATOM 138 C CB . TRP D 1 21 ? 170.824 208.8 213.659 1 49.79 ? 21 B 1
+ATOM 139 C CG . TRP D 1 21 ? 171.148 207.451 214.219 1 49.79 ? 21 B 1
+ATOM 140 C CD1 . TRP D 1 21 ? 170.376 206.332 214.167 1 49.79 ? 21 B 1
+ATOM 141 C CD2 . TRP D 1 21 ? 172.341 207.082 214.913 1 49.79 ? 21 B 1
+ATOM 142 N NE1 . TRP D 1 21 ? 171.012 205.288 214.788 1 49.79 ? 21 B 1
+ATOM 143 C CE2 . TRP D 1 21 ? 172.223 205.725 215.254 1 49.79 ? 21 B 1
+ATOM 144 C CE3 . TRP D 1 21 ? 173.498 207.769 215.28 1 49.79 ? 21 B 1
+ATOM 145 C CZ2 . TRP D 1 21 ? 173.216 205.042 215.942 1 49.79 ? 21 B 1
+ATOM 146 C CZ3 . TRP D 1 21 ? 174.48 207.09 215.959 1 49.79 ? 21 B 1
+ATOM 147 C CH2 . TRP D 1 21 ? 174.335 205.742 216.286 1 49.79 ? 21 B 1
+ATOM 148 N N . ALA D 1 22 ? 167.83 209.599 214.173 1 56.38 ? 22 B 1
+ATOM 149 C CA . ALA D 1 22 ? 166.634 209.425 214.987 1 56.38 ? 22 B 1
+ATOM 150 C C . ALA D 1 22 ? 165.431 209.035 214.139 1 56.38 ? 22 B 1
+ATOM 151 O O . ALA D 1 22 ? 164.654 208.154 214.525 1 56.38 ? 22 B 1
+ATOM 152 C CB . ALA D 1 22 ? 166.344 210.704 215.772 1 56.38 ? 22 B 1
+ATOM 153 N N . SER D 1 23 ? 165.261 209.669 212.984 1 62.28 ? 23 B 1
+ATOM 154 C CA . SER D 1 23 ? 164.107 209.421 212.132 1 62.28 ? 23 B 1
+ATOM 155 C C . SER D 1 23 ? 164.345 208.315 211.114 1 62.28 ? 23 B 1
+ATOM 156 O O . SER D 1 23 ? 163.458 208.045 210.3 1 62.28 ? 23 B 1
+ATOM 157 C CB . SER D 1 23 ? 163.7 210.706 211.407 1 62.28 ? 23 B 1
+ATOM 158 O OG . SER D 1 23 ? 162.303 210.735 211.174 1 62.28 ? 23 B 1
+ATOM 159 N N . LEU D 1 24 ? 165.51 207.681 211.134 1 70.31 ? 24 B 1
+ATOM 160 C CA . LEU D 1 24 ? 165.759 206.56 210.243 1 70.31 ? 24 B 1
+ATOM 161 C C . LEU D 1 24 ? 164.846 205.39 210.606 1 70.31 ? 24 B 1
+ATOM 162 O O . LEU D 1 24 ? 164.644 205.106 211.791 1 70.31 ? 24 B 1
+ATOM 163 C CB . LEU D 1 24 ? 167.22 206.128 210.331 1 70.31 ? 24 B 1
+ATOM 164 C CG . LEU D 1 24 ? 167.769 205.285 209.183 1 70.31 ? 24 B 1
+ATOM 165 C CD1 . LEU D 1 24 ? 167.675 206.05 207.874 1 70.31 ? 24 B 1
+ATOM 166 C CD2 . LEU D 1 24 ? 169.204 204.883 209.469 1 70.31 ? 24 B 1
+ATOM 167 N N . PRO D 1 25 ? 164.268 204.709 209.617 1 81.05 ? 25 B 1
+ATOM 168 C CA . PRO D 1 25 ? 163.423 203.546 209.922 1 81.05 ? 25 B 1
+ATOM 169 C C . PRO D 1 25 ? 164.209 202.466 210.651 1 81.05 ? 25 B 1
+ATOM 170 O O . PRO D 1 25 ? 165.386 202.232 210.374 1 81.05 ? 25 B 1
+ATOM 171 C CB . PRO D 1 25 ? 162.95 203.061 208.547 1 81.05 ? 25 B 1
+ATOM 172 C CG . PRO D 1 25 ? 163.47 204.015 207.543 1 81.05 ? 25 B 1
+ATOM 173 C CD . PRO D 1 25 ? 164.218 205.113 208.204 1 81.05 ? 25 B 1
+ATOM 174 N N . THR D 1 26 ? 163.538 201.805 211.595 1 78.99 ? 26 B 1
+ATOM 175 C CA . THR D 1 26 ? 164.21 200.807 212.42 1 78.99 ? 26 B 1
+ATOM 176 C C . THR D 1 26 ? 164.584 199.57 211.613 1 78.99 ? 26 B 1
+ATOM 177 O O . THR D 1 26 ? 165.643 198.974 211.84 1 78.99 ? 26 B 1
+ATOM 178 C CB . THR D 1 26 ? 163.324 200.422 213.603 1 78.99 ? 26 B 1
+ATOM 179 O OG1 . THR D 1 26 ? 162.041 200 213.124 1 78.99 ? 26 B 1
+ATOM 180 C CG2 . THR D 1 26 ? 163.143 201.607 214.539 1 78.99 ? 26 B 1
+ATOM 181 N N . ALA D 1 27 ? 163.732 199.165 210.674 1 75.45 ? 27 B 1
+ATOM 182 C CA . ALA D 1 27 ? 163.956 197.946 209.912 1 75.45 ? 27 B 1
+ATOM 183 C C . ALA D 1 27 ? 163.438 198.124 208.493 1 75.45 ? 27 B 1
+ATOM 184 O O . ALA D 1 27 ? 162.581 198.969 208.222 1 75.45 ? 27 B 1
+ATOM 185 C CB . ALA D 1 27 ? 163.285 196.737 210.574 1 75.45 ? 27 B 1
+ATOM 186 N N . PHE D 1 28 ? 163.968 197.304 207.588 1 83.79 ? 28 B 1
+ATOM 187 C CA . PHE D 1 28 ? 163.651 197.34 206.172 1 83.79 ? 28 B 1
+ATOM 188 C C . PHE D 1 28 ? 163.038 196.016 205.73 1 83.79 ? 28 B 1
+ATOM 189 O O . PHE D 1 28 ? 163.253 194.985 206.376 1 83.79 ? 28 B 1
+ATOM 190 C CB . PHE D 1 28 ? 164.905 197.623 205.336 1 83.79 ? 28 B 1
+ATOM 191 C CG . PHE D 1 28 ? 165.353 199.053 205.381 1 83.79 ? 28 B 1
+ATOM 192 C CD1 . PHE D 1 28 ? 164.723 200.012 204.61 1 83.79 ? 28 B 1
+ATOM 193 C CD2 . PHE D 1 28 ? 166.404 199.437 206.193 1 83.79 ? 28 B 1
+ATOM 194 C CE1 . PHE D 1 28 ? 165.134 201.327 204.649 1 83.79 ? 28 B 1
+ATOM 195 C CE2 . PHE D 1 28 ? 166.82 200.751 206.236 1 83.79 ? 28 B 1
+ATOM 196 C CZ . PHE D 1 28 ? 166.184 201.697 205.463 1 83.79 ? 28 B 1
+ATOM 197 N N . PRO D 1 29 ? 162.267 196.012 204.642 1 89.78 ? 29 B 1
+ATOM 198 C CA . PRO D 1 29 ? 161.657 194.759 204.179 1 89.78 ? 29 B 1
+ATOM 199 C C . PRO D 1 29 ? 162.704 193.743 203.748 1 89.78 ? 29 B 1
+ATOM 200 O O . PRO D 1 29 ? 163.839 194.086 203.41 1 89.78 ? 29 B 1
+ATOM 201 C CB . PRO D 1 29 ? 160.787 195.202 202.997 1 89.78 ? 29 B 1
+ATOM 202 C CG . PRO D 1 29 ? 160.518 196.643 203.248 1 89.78 ? 29 B 1
+ATOM 203 C CD . PRO D 1 29 ? 161.747 197.181 203.914 1 89.78 ? 29 B 1
+ATOM 204 N N . VAL D 1 30 ? 162.307 192.47 203.782 1 87.26 ? 30 B 1
+ATOM 205 C CA . VAL D 1 30 ? 163.241 191.386 203.497 1 87.26 ? 30 B 1
+ATOM 206 C C . VAL D 1 30 ? 163.612 191.357 202.017 1 87.26 ? 30 B 1
+ATOM 207 O O . VAL D 1 30 ? 164.774 191.128 201.66 1 87.26 ? 30 B 1
+ATOM 208 C CB . VAL D 1 30 ? 162.643 190.045 203.959 1 87.26 ? 30 B 1
+ATOM 209 C CG1 . VAL D 1 30 ? 163.52 188.882 203.517 1 87.26 ? 30 B 1
+ATOM 210 C CG2 . VAL D 1 30 ? 162.461 190.039 205.469 1 87.26 ? 30 B 1
+ATOM 211 N N . ASP D 1 31 ? 162.644 191.599 201.135 1 90.79 ? 31 B 1
+ATOM 212 C CA . ASP D 1 31 ? 162.82 191.331 199.711 1 90.79 ? 31 B 1
+ATOM 213 C C . ASP D 1 31 ? 163.486 192.466 198.941 1 90.79 ? 31 B 1
+ATOM 214 O O . ASP D 1 31 ? 163.655 192.337 197.724 1 90.79 ? 31 B 1
+ATOM 215 C CB . ASP D 1 31 ? 161.467 191.016 199.068 1 90.79 ? 31 B 1
+ATOM 216 C CG . ASP D 1 31 ? 160.549 192.224 199.014 1 90.79 ? 31 B 1
+ATOM 217 O OD1 . ASP D 1 31 ? 160.728 193.151 199.831 1 90.79 ? 31 B 1
+ATOM 218 O OD2 . ASP D 1 31 ? 159.647 192.245 198.151 1 90.79 ? 31 B 1
+ATOM 219 N N . THR D 1 32 ? 163.859 193.564 199.595 1 82.96 ? 32 B 1
+ATOM 220 C CA . THR D 1 32 ? 164.423 194.698 198.873 1 82.96 ? 32 B 1
+ATOM 221 C C . THR D 1 32 ? 165.759 194.336 198.239 1 82.96 ? 32 B 1
+ATOM 222 O O . THR D 1 32 ? 166.584 193.642 198.838 1 82.96 ? 32 B 1
+ATOM 223 C CB . THR D 1 32 ? 164.609 195.887 199.807 1 82.96 ? 32 B 1
+ATOM 224 O OG1 . THR D 1 32 ? 165.863 195.764 200.484 1 82.96 ? 32 B 1
+ATOM 225 C CG2 . THR D 1 32 ? 163.492 195.941 200.824 1 82.96 ? 32 B 1
+ATOM 226 N N . THR D 1 33 ? 165.973 194.821 197.016 1 75.48 ? 33 B 1
+ATOM 227 C CA . THR D 1 33 ? 167.201 194.557 196.273 1 75.48 ? 33 B 1
+ATOM 228 C C . THR D 1 33 ? 168.124 195.77 196.234 1 75.48 ? 33 B 1
+ATOM 229 O O . THR D 1 33 ? 169.314 195.656 196.539 1 75.48 ? 33 B 1
+ATOM 230 C CB . THR D 1 33 ? 166.872 194.095 194.848 1 75.48 ? 33 B 1
+ATOM 231 O OG1 . THR D 1 33 ? 165.946 195.008 194.248 1 75.48 ? 33 B 1
+ATOM 232 C CG2 . THR D 1 33 ? 166.276 192.698 194.864 1 75.48 ? 33 B 1
+ATOM 233 N N . GLU D 1 34 ? 167.602 196.931 195.855 1 80.9 ? 34 B 1
+ATOM 234 C CA . GLU D 1 34 ? 168.394 198.148 195.757 1 80.9 ? 34 B 1
+ATOM 235 C C . GLU D 1 34 ? 167.834 199.193 196.709 1 80.9 ? 34 B 1
+ATOM 236 O O . GLU D 1 34 ? 166.618 199.401 196.764 1 80.9 ? 34 B 1
+ATOM 237 C CB . GLU D 1 34 ? 168.409 198.684 194.323 1 80.9 ? 34 B 1
+ATOM 238 C CG . GLU D 1 34 ? 169.147 200.003 194.165 1 80.9 ? 34 B 1
+ATOM 239 C CD . GLU D 1 34 ? 169.383 200.369 192.714 1 80.9 ? 34 B 1
+ATOM 240 O OE1 . GLU D 1 34 ? 169.664 201.554 192.437 1 80.9 ? 34 B 1
+ATOM 241 O OE2 . GLU D 1 34 ? 169.289 199.472 191.85 1 80.9 ? 34 B 1
+ATOM 242 N N . LEU D 1 35 ? 168.723 199.845 197.456 1 70.26 ? 35 B 1
+ATOM 243 C CA . LEU D 1 35 ? 168.351 200.871 198.421 1 70.26 ? 35 B 1
+ATOM 244 C C . LEU D 1 35 ? 169.25 202.075 198.2 1 70.26 ? 35 B 1
+ATOM 245 O O . LEU D 1 35 ? 170.474 201.964 198.309 1 70.26 ? 35 B 1
+ATOM 246 C CB . LEU D 1 35 ? 168.486 200.351 199.855 1 70.26 ? 35 B 1
+ATOM 247 C CG . LEU D 1 35 ? 168.634 201.328 201.022 1 70.26 ? 35 B 1
+ATOM 248 C CD1 . LEU D 1 35 ? 167.553 202.406 201.01 1 70.26 ? 35 B 1
+ATOM 249 C CD2 . LEU D 1 35 ? 168.627 200.576 202.34 1 70.26 ? 35 B 1
+ATOM 250 N N . VAL D 1 36 ? 168.647 203.219 197.896 1 70.26 ? 36 B 1
+ATOM 251 C CA . VAL D 1 36 ? 169.374 204.465 197.689 1 70.26 ? 36 B 1
+ATOM 252 C C . VAL D 1 36 ? 169.117 205.363 198.892 1 70.26 ? 36 B 1
+ATOM 253 O O . VAL D 1 36 ? 167.965 205.684 199.208 1 70.26 ? 36 B 1
+ATOM 254 C CB . VAL D 1 36 ? 168.969 205.147 196.374 1 70.26 ? 36 B 1
+ATOM 255 C CG1 . VAL D 1 36 ? 169.575 204.407 195.194 1 70.26 ? 36 B 1
+ATOM 256 C CG2 . VAL D 1 36 ? 167.459 205.185 196.231 1 70.26 ? 36 B 1
+ATOM 257 N N . LEU D 1 37 ? 170.189 205.752 199.571 1 70.26 ? 37 B 1
+ATOM 258 C CA . LEU D 1 37 ? 170.124 206.579 200.767 1 70.26 ? 37 B 1
+ATOM 259 C C . LEU D 1 37 ? 170.945 207.847 200.586 1 70.26 ? 37 B 1
+ATOM 260 O O . LEU D 1 37 ? 171.697 208.258 201.472 1 70.26 ? 37 B 1
+ATOM 261 C CB . LEU D 1 37 ? 170.601 205.804 201.991 1 70.26 ? 37 B 1
+ATOM 262 C CG . LEU D 1 37 ? 169.532 205.049 202.774 1 70.26 ? 37 B 1
+ATOM 263 C CD1 . LEU D 1 37 ? 170.139 203.853 203.48 1 70.26 ? 37 B 1
+ATOM 264 C CD2 . LEU D 1 37 ? 168.852 205.97 203.768 1 70.26 ? 37 B 1
+ATOM 265 N N . THR D 1 38 ? 170.811 208.481 199.427 1 70.26 ? 38 B 1
+ATOM 266 C CA . THR D 1 38 ? 171.617 209.64 199.086 1 70.26 ? 38 B 1
+ATOM 267 C C . THR D 1 38 ? 170.952 210.929 199.551 1 70.26 ? 38 B 1
+ATOM 268 O O . THR D 1 38 ? 169.725 211.041 199.59 1 70.26 ? 38 B 1
+ATOM 269 C CB . THR D 1 38 ? 171.857 209.697 197.578 1 70.26 ? 38 B 1
+ATOM 270 O OG1 . THR D 1 38 ? 170.622 209.469 196.891 1 70.26 ? 38 B 1
+ATOM 271 C CG2 . THR D 1 38 ? 172.861 208.636 197.161 1 70.26 ? 38 B 1
+ATOM 272 N N . GLY D 1 39 ? 171.78 211.907 199.897 1 70.26 ? 39 B 1
+ATOM 273 C CA . GLY D 1 39 ? 171.291 213.229 200.245 1 70.26 ? 39 B 1
+ATOM 274 C C . GLY D 1 39 ? 170.488 213.33 201.523 1 70.26 ? 39 B 1
+ATOM 275 O O . GLY D 1 39 ? 169.458 214.015 201.549 1 70.26 ? 39 B 1
+ATOM 276 N N . ASN D 1 40 ? 170.931 212.674 202.585 1 70.26 ? 40 B 1
+ATOM 277 C CA . ASN D 1 40 ? 170.359 212.844 203.912 1 70.26 ? 40 B 1
+ATOM 278 C C . ASN D 1 40 ? 171.447 213.378 204.843 1 70.26 ? 40 B 1
+ATOM 279 O O . ASN D 1 40 ? 172.551 213.711 204.408 1 70.26 ? 40 B 1
+ATOM 280 C CB . ASN D 1 40 ? 169.764 211.53 204.413 1 70.26 ? 40 B 1
+ATOM 281 C CG . ASN D 1 40 ? 168.918 210.841 203.366 1 70.26 ? 40 B 1
+ATOM 282 O OD1 . ASN D 1 40 ? 169.226 209.73 202.934 1 70.26 ? 40 B 1
+ATOM 283 N ND2 . ASN D 1 40 ? 167.843 211.498 202.948 1 70.26 ? 40 B 1
+ATOM 284 N N . ASN D 1 41 ? 171.128 213.471 206.135 1 79.07 ? 41 B 1
+ATOM 285 C CA . ASN D 1 41 ? 172.093 213.876 207.15 1 79.07 ? 41 B 1
+ATOM 286 C C . ASN D 1 41 ? 172.604 212.693 207.966 1 79.07 ? 41 B 1
+ATOM 287 O O . ASN D 1 41 ? 172.838 212.828 209.171 1 79.07 ? 41 B 1
+ATOM 288 C CB . ASN D 1 41 ? 171.491 214.924 208.087 1 79.07 ? 41 B 1
+ATOM 289 C CG . ASN D 1 41 ? 170.653 215.958 207.363 1 79.07 ? 41 B 1
+ATOM 290 O OD1 . ASN D 1 41 ? 169.74 215.619 206.613 1 79.07 ? 41 B 1
+ATOM 291 N ND2 . ASN D 1 41 ? 170.949 217.233 207.602 1 79.07 ? 41 B 1
+ATOM 292 N N . LEU D 1 42 ? 172.779 211.535 207.336 1 70.26 ? 42 B 1
+ATOM 293 C CA . LEU D 1 42 ? 173.138 210.319 208.058 1 70.26 ? 42 B 1
+ATOM 294 C C . LEU D 1 42 ? 174.578 210.412 208.545 1 70.26 ? 42 B 1
+ATOM 295 O O . LEU D 1 42 ? 175.517 210.366 207.744 1 70.26 ? 42 B 1
+ATOM 296 C CB . LEU D 1 42 ? 172.947 209.104 207.157 1 70.26 ? 42 B 1
+ATOM 297 C CG . LEU D 1 42 ? 171.571 208.441 207.221 1 70.26 ? 42 B 1
+ATOM 298 C CD1 . LEU D 1 42 ? 171.556 207.156 206.408 1 70.26 ? 42 B 1
+ATOM 299 C CD2 . LEU D 1 42 ? 171.174 208.172 208.664 1 70.26 ? 42 B 1
+ATOM 300 N N . THR D 1 43 ? 174.758 210.544 209.861 1 70.26 ? 43 B 1
+ATOM 301 C CA . THR D 1 43 ? 176.107 210.6 210.415 1 70.26 ? 43 B 1
+ATOM 302 C C . THR D 1 43 ? 176.777 209.234 210.374 1 70.26 ? 43 B 1
+ATOM 303 O O . THR D 1 43 ? 177.948 209.12 209.995 1 70.26 ? 43 B 1
+ATOM 304 C CB . THR D 1 43 ? 176.069 211.129 211.846 1 70.26 ? 43 B 1
+ATOM 305 O OG1 . THR D 1 43 ? 175.742 210.06 212.742 1 70.26 ? 43 B 1
+ATOM 306 C CG2 . THR D 1 43 ? 175.028 212.23 211.978 1 70.26 ? 43 B 1
+ATOM 307 N N . ALA D 1 44 ? 176.051 208.189 210.76 1 70.26 ? 44 B 1
+ATOM 308 C CA . ALA D 1 44 ? 176.569 206.83 210.741 1 70.26 ? 44 B 1
+ATOM 309 C C . ALA D 1 44 ? 175.389 205.874 210.712 1 70.26 ? 44 B 1
+ATOM 310 O O . ALA D 1 44 ? 174.251 206.257 210.995 1 70.26 ? 44 B 1
+ATOM 311 C CB . ALA D 1 44 ? 177.468 206.549 211.948 1 60.8 ? 44 B 1
+ATOM 312 N N . LEU D 1 45 ? 175.668 204.647 210.378 1 70.26 ? 45 B 1
+ATOM 313 C CA . LEU D 1 45 ? 174.49 203.803 210.316 1 70.26 ? 45 B 1
+ATOM 314 C C . LEU D 1 45 ? 174.359 202.964 211.579 1 70.26 ? 45 B 1
+ATOM 315 O O . LEU D 1 45 ? 175.365 202.564 212.173 1 70.26 ? 45 B 1
+ATOM 316 C CB . LEU D 1 45 ? 174.55 202.882 209.096 1 52.4 ? 45 B 1
+ATOM 317 C CG . LEU D 1 45 ? 174.02 203.474 207.792 1 52.4 ? 45 B 1
+ATOM 318 C CD1 . LEU D 1 45 ? 174.133 202.467 206.664 1 52.4 ? 45 B 1
+ATOM 319 C CD2 . LEU D 1 45 ? 172.586 203.938 207.958 1 52.4 ? 45 B 1
+ATOM 320 N N . PRO D 1 46 ? 173.132 202.693 212.019 1 70.26 ? 46 B 1
+ATOM 321 C CA . PRO D 1 46 ? 172.954 201.853 213.193 1 70.26 ? 46 B 1
+ATOM 322 C C . PRO D 1 46 ? 173.448 200.446 212.917 1 70.26 ? 46 B 1
+ATOM 323 O O . PRO D 1 46 ? 173.361 199.954 211.777 1 70.26 ? 46 B 1
+ATOM 324 C CB . PRO D 1 46 ? 171.438 201.883 213.423 1 70.26 ? 46 B 1
+ATOM 325 C CG . PRO D 1 46 ? 170.868 202.187 212.09 1 70.26 ? 46 B 1
+ATOM 326 C CD . PRO D 1 46 ? 171.846 203.115 211.442 1 70.26 ? 46 B 1
+ATOM 327 N N . PRO D 1 47 ? 173.983 199.768 213.927 1 70.26 ? 47 B 1
+ATOM 328 C CA . PRO D 1 47 ? 174.505 198.418 213.703 1 70.26 ? 47 B 1
+ATOM 329 C C . PRO D 1 47 ? 173.401 197.46 213.289 1 70.26 ? 47 B 1
+ATOM 330 O O . PRO D 1 47 ? 172.272 197.532 213.777 1 70.26 ? 47 B 1
+ATOM 331 C CB . PRO D 1 47 ? 175.1 198.04 215.062 1 70.26 ? 47 B 1
+ATOM 332 C CG . PRO D 1 47 ? 174.34 198.853 216.036 1 70.26 ? 47 B 1
+ATOM 333 C CD . PRO D 1 47 ? 174.037 200.151 215.346 1 70.26 ? 47 B 1
+ATOM 334 N N . GLY D 1 48 ? 173.739 196.558 212.373 1 70.26 ? 48 B 1
+ATOM 335 C CA . GLY D 1 48 ? 172.801 195.537 211.961 1 70.26 ? 48 B 1
+ATOM 336 C C . GLY D 1 48 ? 171.641 196.017 211.123 1 70.26 ? 48 B 1
+ATOM 337 O O . GLY D 1 48 ? 170.602 195.354 211.091 1 70.26 ? 48 B 1
+ATOM 338 N N . LEU D 1 49 ? 171.779 197.148 210.436 1 70.26 ? 49 B 1
+ATOM 339 C CA . LEU D 1 49 ? 170.687 197.642 209.608 1 70.26 ? 49 B 1
+ATOM 340 C C . LEU D 1 49 ? 170.776 197.125 208.177 1 70.26 ? 49 B 1
+ATOM 341 O O . LEU D 1 49 ? 169.771 196.69 207.609 1 70.26 ? 49 B 1
+ATOM 342 C CB . LEU D 1 49 ? 170.665 199.172 209.61 1 66.55 ? 49 B 1
+ATOM 343 C CG . LEU D 1 49 ? 169.559 199.789 208.753 1 66.55 ? 49 B 1
+ATOM 344 C CD1 . LEU D 1 49 ? 168.194 199.363 209.265 1 66.55 ? 49 B 1
+ATOM 345 C CD2 . LEU D 1 49 ? 169.673 201.303 208.723 1 66.55 ? 49 B 1
+ATOM 346 N N . LEU D 1 50 ? 171.964 197.173 207.582 1 70.45 ? 50 B 1
+ATOM 347 C CA . LEU D 1 50 ? 172.168 196.705 206.219 1 70.45 ? 50 B 1
+ATOM 348 C C . LEU D 1 50 ? 172.621 195.252 206.148 1 70.45 ? 50 B 1
+ATOM 349 O O . LEU D 1 50 ? 172.745 194.713 205.044 1 70.45 ? 50 B 1
+ATOM 350 C CB . LEU D 1 50 ? 173.191 197.591 205.504 1 70.45 ? 50 B 1
+ATOM 351 C CG . LEU D 1 50 ? 172.695 198.954 205.026 1 70.45 ? 50 B 1
+ATOM 352 C CD1 . LEU D 1 50 ? 173.724 199.603 204.12 1 70.45 ? 50 B 1
+ATOM 353 C CD2 . LEU D 1 50 ? 171.362 198.817 204.316 1 70.45 ? 50 B 1
+ATOM 354 N N . ASP D 1 51 ? 172.875 194.61 207.284 1 72.24 ? 51 B 1
+ATOM 355 C CA . ASP D 1 51 ? 173.297 193.217 207.298 1 72.24 ? 51 B 1
+ATOM 356 C C . ASP D 1 51 ? 172.13 192.243 207.36 1 72.24 ? 51 B 1
+ATOM 357 O O . ASP D 1 51 ? 172.346 191.033 207.248 1 72.24 ? 51 B 1
+ATOM 358 C CB . ASP D 1 51 ? 174.248 192.963 208.475 1 72.24 ? 51 B 1
+ATOM 359 C CG . ASP D 1 51 ? 173.518 192.738 209.791 1 72.24 ? 51 B 1
+ATOM 360 O OD1 . ASP D 1 51 ? 172.385 193.237 209.958 1 72.24 ? 51 B 1
+ATOM 361 O OD2 . ASP D 1 51 ? 174.085 192.052 210.668 1 72.24 ? 51 B 1
+ATOM 362 N N . ALA D 1 52 ? 170.909 192.737 207.545 1 70.26 ? 52 B 1
+ATOM 363 C CA . ALA D 1 52 ? 169.733 191.892 207.68 1 70.26 ? 52 B 1
+ATOM 364 C C . ALA D 1 52 ? 168.897 191.842 206.411 1 70.26 ? 52 B 1
+ATOM 365 O O . ALA D 1 52 ? 167.764 191.352 206.448 1 70.26 ? 52 B 1
+ATOM 366 C CB . ALA D 1 52 ? 168.874 192.367 208.852 1 70.01 ? 52 B 1
+ATOM 367 N N . LEU D 1 53 ? 169.423 192.335 205.294 1 73.31 ? 53 B 1
+ATOM 368 C CA . LEU D 1 53 ? 168.679 192.366 204.039 1 73.31 ? 53 B 1
+ATOM 369 C C . LEU D 1 53 ? 169.21 191.283 203.11 1 73.31 ? 53 B 1
+ATOM 370 O O . LEU D 1 53 ? 170.316 191.421 202.564 1 73.31 ? 53 B 1
+ATOM 371 C CB . LEU D 1 53 ? 168.794 193.746 203.386 1 73.31 ? 53 B 1
+ATOM 372 C CG . LEU D 1 53 ? 168.089 194.901 204.104 1 73.31 ? 53 B 1
+ATOM 373 C CD1 . LEU D 1 53 ? 167.62 195.948 203.113 1 73.31 ? 53 B 1
+ATOM 374 C CD2 . LEU D 1 53 ? 166.916 194.404 204.94 1 73.31 ? 53 B 1
+ATOM 375 N N . PRO D 1 54 ? 168.471 190.192 202.899 1 70.26 ? 54 B 1
+ATOM 376 C CA . PRO D 1 54 ? 169.026 189.068 202.129 1 70.26 ? 54 B 1
+ATOM 377 C C . PRO D 1 54 ? 169.228 189.36 200.654 1 70.26 ? 54 B 1
+ATOM 378 O O . PRO D 1 54 ? 170.129 188.777 200.039 1 70.26 ? 54 B 1
+ATOM 379 C CB . PRO D 1 54 ? 167.989 187.955 202.343 1 70.26 ? 54 B 1
+ATOM 380 C CG . PRO D 1 54 ? 167.2 188.379 203.542 1 70.26 ? 54 B 1
+ATOM 381 C CD . PRO D 1 54 ? 167.161 189.867 203.479 1 70.26 ? 54 B 1
+ATOM 382 N N . ALA D 1 55 ? 168.424 190.238 200.062 1 71.65 ? 55 B 1
+ATOM 383 C CA . ALA D 1 55 ? 168.446 190.453 198.623 1 71.65 ? 55 B 1
+ATOM 384 C C . ALA D 1 55 ? 169.165 191.732 198.215 1 71.65 ? 55 B 1
+ATOM 385 O O . ALA D 1 55 ? 169.079 192.129 197.049 1 71.65 ? 55 B 1
+ATOM 386 C CB . ALA D 1 55 ? 167.019 190.462 198.073 1 71.65 ? 55 B 1
+ATOM 387 N N . LEU D 1 56 ? 169.878 192.378 199.132 1 70.26 ? 56 B 1
+ATOM 388 C CA . LEU D 1 56 ? 170.519 193.65 198.824 1 70.26 ? 56 B 1
+ATOM 389 C C . LEU D 1 56 ? 171.639 193.447 197.815 1 70.26 ? 56 B 1
+ATOM 390 O O . LEU D 1 56 ? 172.636 192.781 198.108 1 70.26 ? 56 B 1
+ATOM 391 C CB . LEU D 1 56 ? 171.061 194.29 200.097 1 70.26 ? 56 B 1
+ATOM 392 C CG . LEU D 1 56 ? 170.798 195.787 200.255 1 70.26 ? 56 B 1
+ATOM 393 C CD1 . LEU D 1 56 ? 169.386 196.14 199.812 1 70.26 ? 56 B 1
+ATOM 394 C CD2 . LEU D 1 56 ? 171.04 196.223 201.69 1 70.26 ? 56 B 1
+ATOM 395 N N . ARG D 1 57 ? 171.477 194.026 196.627 1 70.26 ? 57 B 1
+ATOM 396 C CA . ARG D 1 57 ? 172.505 193.947 195.596 1 70.26 ? 57 B 1
+ATOM 397 C C . ARG D 1 57 ? 173.439 195.15 195.656 1 70.26 ? 57 B 1
+ATOM 398 O O . ARG D 1 57 ? 174.644 195 195.879 1 70.26 ? 57 B 1
+ATOM 399 C CB . ARG D 1 57 ? 171.856 193.842 194.212 1 70.26 ? 57 B 1
+ATOM 400 C CG . ARG D 1 57 ? 170.538 193.092 194.198 1 70.26 ? 57 B 1
+ATOM 401 C CD . ARG D 1 57 ? 170.217 192.585 192.802 1 70.26 ? 57 B 1
+ATOM 402 N NE . ARG D 1 57 ? 171.355 191.902 192.198 1 70.26 ? 57 B 1
+ATOM 403 C CZ . ARG D 1 57 ? 171.573 190.597 192.276 1 70.26 ? 57 B 1
+ATOM 404 N NH1 . ARG D 1 57 ? 170.746 189.797 192.928 1 70.26 ? 57 B 1
+ATOM 405 N NH2 . ARG D 1 57 ? 172.646 190.082 191.684 1 70.26 ? 57 B 1
+ATOM 406 N N . THR D 1 58 ? 172.896 196.347 195.46 1 70.26 ? 58 B 1
+ATOM 407 C CA . THR D 1 58 ? 173.662 197.581 195.534 1 70.26 ? 58 B 1
+ATOM 408 C C . THR D 1 58 ? 172.947 198.56 196.45 1 70.26 ? 58 B 1
+ATOM 409 O O . THR D 1 58 ? 171.722 198.698 196.391 1 70.26 ? 58 B 1
+ATOM 410 C CB . THR D 1 58 ? 173.854 198.225 194.152 1 70.26 ? 58 B 1
+ATOM 411 O OG1 . THR D 1 58 ? 172.724 199.052 193.848 1 70.26 ? 58 B 1
+ATOM 412 C CG2 . THR D 1 58 ? 174.008 197.167 193.068 1 70.26 ? 58 B 1
+ATOM 413 N N . ALA D 1 59 ? 173.717 199.235 197.296 1 70.26 ? 59 B 1
+ATOM 414 C CA . ALA D 1 59 ? 173.203 200.278 198.169 1 70.26 ? 59 B 1
+ATOM 415 C C . ALA D 1 59 ? 173.96 201.565 197.889 1 70.26 ? 59 B 1
+ATOM 416 O O . ALA D 1 59 ? 175.195 201.571 197.875 1 70.26 ? 59 B 1
+ATOM 417 C CB . ALA D 1 59 ? 173.34 199.886 199.64 1 70.26 ? 59 B 1
+ATOM 418 N N . HIS D 1 60 ? 173.224 202.648 197.659 1 70.26 ? 60 B 1
+ATOM 419 C CA . HIS D 1 60 ? 173.816 203.948 197.375 1 70.26 ? 60 B 1
+ATOM 420 C C . HIS D 1 60 ? 173.857 204.758 198.663 1 70.26 ? 60 B 1
+ATOM 421 O O . HIS D 1 60 ? 172.816 204.993 199.287 1 70.26 ? 60 B 1
+ATOM 422 C CB . HIS D 1 60 ? 173.026 204.688 196.298 1 70.26 ? 60 B 1
+ATOM 423 C CG . HIS D 1 60 ? 173.083 204.036 194.953 1 70.26 ? 60 B 1
+ATOM 424 N ND1 . HIS D 1 60 ? 172.628 202.756 194.728 1 70.26 ? 60 B 1
+ATOM 425 C CD2 . HIS D 1 60 ? 173.547 204.485 193.764 1 70.26 ? 60 B 1
+ATOM 426 C CE1 . HIS D 1 60 ? 172.805 202.445 193.456 1 70.26 ? 60 B 1
+ATOM 427 N NE2 . HIS D 1 60 ? 173.361 203.477 192.849 1 70.26 ? 60 B 1
+ATOM 428 N N . LEU D 1 61 ? 175.057 205.186 199.056 1 70.26 ? 61 B 1
+ATOM 429 C CA . LEU D 1 61 ? 175.25 205.893 200.315 1 70.26 ? 61 B 1
+ATOM 430 C C . LEU D 1 61 ? 175.983 207.215 200.122 1 70.26 ? 61 B 1
+ATOM 431 O O . LEU D 1 61 ? 176.479 207.789 201.096 1 70.26 ? 61 B 1
+ATOM 432 C CB . LEU D 1 61 ? 176.01 205.012 201.308 1 70.26 ? 61 B 1
+ATOM 433 C CG . LEU D 1 61 ? 175.29 203.749 201.774 1 70.26 ? 61 B 1
+ATOM 434 C CD1 . LEU D 1 61 ? 176.063 203.081 202.898 1 70.26 ? 61 B 1
+ATOM 435 C CD2 . LEU D 1 61 ? 173.876 204.074 202.214 1 70.26 ? 61 B 1
+ATOM 436 N N . GLY D 1 62 ? 176.064 207.708 198.891 1 70.26 ? 62 B 1
+ATOM 437 C CA . GLY D 1 62 ? 176.789 208.93 198.627 1 70.26 ? 62 B 1
+ATOM 438 C C . GLY D 1 62 ? 176.02 210.173 199.02 1 70.26 ? 62 B 1
+ATOM 439 O O . GLY D 1 62 ? 174.851 210.123 199.399 1 70.26 ? 62 B 1
+ATOM 440 N N . ALA D 1 63 ? 176.712 211.308 198.924 1 70.26 ? 63 B 1
+ATOM 441 C CA . ALA D 1 63 ? 176.131 212.622 199.2 1 70.26 ? 63 B 1
+ATOM 442 C C . ALA D 1 63 ? 175.534 212.693 200.604 1 70.26 ? 63 B 1
+ATOM 443 O O . ALA D 1 63 ? 174.431 213.202 200.803 1 70.26 ? 63 B 1
+ATOM 444 C CB . ALA D 1 63 ? 175.086 212.996 198.147 1 70.26 ? 63 B 1
+ATOM 445 N N . ASN D 1 64 ? 176.268 212.183 201.584 1 70.26 ? 64 B 1
+ATOM 446 C CA . ASN D 1 64 ? 175.853 212.249 202.973 1 70.26 ? 64 B 1
+ATOM 447 C C . ASN D 1 64 ? 177.026 212.679 203.839 1 70.26 ? 64 B 1
+ATOM 448 O O . ASN D 1 64 ? 178.182 212.42 203.495 1 70.26 ? 64 B 1
+ATOM 449 C CB . ASN D 1 64 ? 175.323 210.892 203.457 1 70.26 ? 64 B 1
+ATOM 450 C CG . ASN D 1 64 ? 173.872 210.665 203.08 1 70.26 ? 64 B 1
+ATOM 451 O OD1 . ASN D 1 64 ? 173.529 210.594 201.9 1 70.26 ? 64 B 1
+ATOM 452 N ND2 . ASN D 1 64 ? 173.011 210.55 204.084 1 70.26 ? 64 B 1
+ATOM 453 N N . PRO D 1 65 ? 176.761 213.337 204.967 1 70.26 ? 65 B 1
+ATOM 454 C CA . PRO D 1 65 ? 177.858 213.759 205.859 1 70.26 ? 65 B 1
+ATOM 455 C C . PRO D 1 65 ? 178.299 212.636 206.788 1 70.26 ? 65 B 1
+ATOM 456 O O . PRO D 1 65 ? 178.107 212.667 208.006 1 70.26 ? 65 B 1
+ATOM 457 C CB . PRO D 1 65 ? 177.23 214.935 206.61 1 70.26 ? 65 B 1
+ATOM 458 C CG . PRO D 1 65 ? 175.795 214.574 206.702 1 70.26 ? 65 B 1
+ATOM 459 C CD . PRO D 1 65 ? 175.451 213.785 205.464 1 70.26 ? 65 B 1
+ATOM 460 N N . TRP D 1 66 ? 178.901 211.605 206.2 1 70.26 ? 66 B 1
+ATOM 461 C CA . TRP D 1 66 ? 179.353 210.463 206.98 1 70.26 ? 66 B 1
+ATOM 462 C C . TRP D 1 66 ? 180.439 210.886 207.956 1 70.26 ? 66 B 1
+ATOM 463 O O . TRP D 1 66 ? 181.428 211.514 207.57 1 70.26 ? 66 B 1
+ATOM 464 C CB . TRP D 1 66 ? 179.873 209.367 206.052 1 70.26 ? 66 B 1
+ATOM 465 C CG . TRP D 1 66 ? 178.805 208.707 205.255 1 70.26 ? 66 B 1
+ATOM 466 C CD1 . TRP D 1 66 ? 178.59 208.83 203.919 1 70.26 ? 66 B 1
+ATOM 467 C CD2 . TRP D 1 66 ? 177.802 207.814 205.743 1 70.26 ? 66 B 1
+ATOM 468 N NE1 . TRP D 1 66 ? 177.512 208.072 203.541 1 70.26 ? 66 B 1
+ATOM 469 C CE2 . TRP D 1 66 ? 177.01 207.437 204.645 1 70.26 ? 66 B 1
+ATOM 470 C CE3 . TRP D 1 66 ? 177.495 207.299 207.004 1 70.26 ? 66 B 1
+ATOM 471 C CZ2 . TRP D 1 66 ? 175.931 206.567 204.767 1 70.26 ? 66 B 1
+ATOM 472 C CZ3 . TRP D 1 66 ? 176.424 206.435 207.125 1 70.26 ? 66 B 1
+ATOM 473 C CH2 . TRP D 1 66 ? 175.655 206.077 206.013 1 70.26 ? 66 B 1
+ATOM 474 N N . ARG D 1 67 ? 180.253 210.543 209.225 1 70.26 ? 67 B 1
+ATOM 475 C CA . ARG D 1 67 ? 181.229 210.838 210.265 1 70.26 ? 67 B 1
+ATOM 476 C C . ARG D 1 67 ? 181.929 209.535 210.625 1 70.26 ? 67 B 1
+ATOM 477 O O . ARG D 1 67 ? 181.353 208.676 211.298 1 70.26 ? 67 B 1
+ATOM 478 C CB . ARG D 1 67 ? 180.564 211.475 211.485 1 70.26 ? 67 B 1
+ATOM 479 C CG . ARG D 1 67 ? 181.402 211.415 212.752 1 70.26 ? 67 B 1
+ATOM 480 C CD . ARG D 1 67 ? 181.361 212.723 213.522 1 70.26 ? 67 B 1
+ATOM 481 N NE . ARG D 1 67 ? 182.453 212.803 214.483 1 70.26 ? 67 B 1
+ATOM 482 C CZ . ARG D 1 67 ? 183.034 213.931 214.868 1 70.26 ? 67 B 1
+ATOM 483 N NH1 . ARG D 1 67 ? 182.645 215.104 214.397 1 70.26 ? 67 B 1
+ATOM 484 N NH2 . ARG D 1 67 ? 184.031 213.88 215.746 1 70.26 ? 67 B 1
+ATOM 485 N N . CYS D 1 68 ? 183.162 209.384 210.159 1 72.07 ? 68 B 1
+ATOM 486 C CA . CYS D 1 68 ? 183.928 208.168 210.405 1 72.07 ? 68 B 1
+ATOM 487 C C . CYS D 1 68 ? 184.575 208.218 211.781 1 72.07 ? 68 B 1
+ATOM 488 O O . CYS D 1 68 ? 185.555 208.936 211.998 1 72.07 ? 68 B 1
+ATOM 489 C CB . CYS D 1 68 ? 184.946 207.949 209.288 1 72.07 ? 68 B 1
+ATOM 490 S SG . CYS D 1 68 ? 185.718 209.421 208.599 1 72.07 ? 68 B 1
+ATOM 491 N N . ASP D 1 69 ? 184.023 207.438 212.701 1 70.26 ? 69 B 1
+ATOM 492 C CA . ASP D 1 69 ? 184.488 207.315 214.075 1 70.26 ? 69 B 1
+ATOM 493 C C . ASP D 1 69 ? 184.17 205.897 214.541 1 70.26 ? 69 B 1
+ATOM 494 O O . ASP D 1 69 ? 184.018 204.984 213.725 1 70.26 ? 69 B 1
+ATOM 495 C CB . ASP D 1 69 ? 183.854 208.398 214.963 1 70.26 ? 69 B 1
+ATOM 496 C CG . ASP D 1 69 ? 182.366 208.511 214.764 1 70.26 ? 69 B 1
+ATOM 497 O OD1 . ASP D 1 69 ? 181.806 207.727 213.972 1 70.26 ? 69 B 1
+ATOM 498 O OD2 . ASP D 1 69 ? 181.754 209.387 215.406 1 70.26 ? 69 B 1
+ATOM 499 N N . CYS D 1 70 ? 184.103 205.707 215.859 1 70.26 ? 70 B 1
+ATOM 500 C CA . CYS D 1 70 ? 183.773 204.401 216.42 1 70.26 ? 70 B 1
+ATOM 501 C C . CYS D 1 70 ? 182.426 203.911 215.906 1 70.26 ? 70 B 1
+ATOM 502 O O . CYS D 1 70 ? 182.293 202.764 215.465 1 70.26 ? 70 B 1
+ATOM 503 C CB . CYS D 1 70 ? 183.756 204.509 217.943 1 70.26 ? 70 B 1
+ATOM 504 S SG . CYS D 1 70 ? 184.345 203.117 218.898 1 70.26 ? 70 B 1
+ATOM 505 N N . ARG D 1 71 ? 181.421 204.786 215.916 1 70.26 ? 71 B 1
+ATOM 506 C CA . ARG D 1 71 ? 180.063 204.412 215.548 1 70.26 ? 71 B 1
+ATOM 507 C C . ARG D 1 71 ? 179.918 204.101 214.068 1 70.26 ? 71 B 1
+ATOM 508 O O . ARG D 1 71 ? 178.875 203.579 213.663 1 70.26 ? 71 B 1
+ATOM 509 C CB . ARG D 1 71 ? 179.107 205.533 215.949 1 55.7 ? 71 B 1
+ATOM 510 C CG . ARG D 1 71 ? 179.724 206.445 216.994 1 55.7 ? 71 B 1
+ATOM 511 C CD . ARG D 1 71 ? 178.791 207.53 217.5 1 55.7 ? 71 B 1
+ATOM 512 N NE . ARG D 1 71 ? 177.674 206.981 218.259 1 55.7 ? 71 B 1
+ATOM 513 C CZ . ARG D 1 71 ? 176.513 207.595 218.431 1 55.7 ? 71 B 1
+ATOM 514 N NH1 . ARG D 1 71 ? 176.288 208.797 217.928 1 55.7 ? 71 B 1
+ATOM 515 N NH2 . ARG D 1 71 ? 175.558 206.993 219.134 1 55.7 ? 71 B 1
+ATOM 516 N N . LEU D 1 72 ? 180.919 204.426 213.254 1 70.26 ? 72 B 1
+ATOM 517 C CA . LEU D 1 72 ? 180.913 204.071 211.843 1 70.26 ? 72 B 1
+ATOM 518 C C . LEU D 1 72 ? 181.628 202.754 211.569 1 70.26 ? 72 B 1
+ATOM 519 O O . LEU D 1 72 ? 181.604 202.28 210.428 1 70.26 ? 72 B 1
+ATOM 520 C CB . LEU D 1 72 ? 181.541 205.204 211.017 1 70.26 ? 72 B 1
+ATOM 521 C CG . LEU D 1 72 ? 181.537 205.15 209.487 1 70.26 ? 72 B 1
+ATOM 522 C CD1 . LEU D 1 72 ? 181.083 206.477 208.9 1 70.26 ? 72 B 1
+ATOM 523 C CD2 . LEU D 1 72 ? 182.919 204.788 208.973 1 70.26 ? 72 B 1
+ATOM 524 N N . VAL D 1 73 ? 182.241 202.141 212.579 1 70.26 ? 73 B 1
+ATOM 525 C CA . VAL D 1 73 ? 182.863 200.829 212.403 1 70.26 ? 73 B 1
+ATOM 526 C C . VAL D 1 73 ? 181.841 199.807 211.908 1 70.26 ? 73 B 1
+ATOM 527 O O . VAL D 1 73 ? 182.184 198.995 211.036 1 70.26 ? 73 B 1
+ATOM 528 C CB . VAL D 1 73 ? 183.553 200.348 213.691 1 51.96 ? 73 B 1
+ATOM 529 C CG1 . VAL D 1 73 ? 184.135 198.965 213.486 1 51.96 ? 73 B 1
+ATOM 530 C CG2 . VAL D 1 73 ? 184.655 201.314 214.097 1 51.96 ? 73 B 1
+ATOM 531 N N . PRO D 1 74 ? 180.596 199.781 212.413 1 70.26 ? 74 B 1
+ATOM 532 C CA . PRO D 1 74 ? 179.618 198.825 211.861 1 70.26 ? 74 B 1
+ATOM 533 C C . PRO D 1 74 ? 179.451 198.879 210.35 1 70.26 ? 74 B 1
+ATOM 534 O O . PRO D 1 74 ? 179.612 197.852 209.68 1 70.26 ? 74 B 1
+ATOM 535 C CB . PRO D 1 74 ? 178.329 199.214 212.585 1 46.02 ? 74 B 1
+ATOM 536 C CG . PRO D 1 74 ? 178.788 199.671 213.894 1 46.02 ? 74 B 1
+ATOM 537 C CD . PRO D 1 74 ? 180.078 200.4 213.648 1 46.02 ? 74 B 1
+ATOM 538 N N . LEU D 1 75 ? 179.142 200.051 209.792 1 70.26 ? 75 B 1
+ATOM 539 C CA . LEU D 1 75 ? 178.868 200.138 208.36 1 70.26 ? 75 B 1
+ATOM 540 C C . LEU D 1 75 ? 180.073 199.702 207.542 1 70.26 ? 75 B 1
+ATOM 541 O O . LEU D 1 75 ? 179.945 198.911 206.6 1 70.26 ? 75 B 1
+ATOM 542 C CB . LEU D 1 75 ? 178.455 201.56 207.986 1 70.26 ? 75 B 1
+ATOM 543 C CG . LEU D 1 75 ? 178.524 201.901 206.497 1 70.26 ? 75 B 1
+ATOM 544 C CD1 . LEU D 1 75 ? 177.502 201.096 205.716 1 70.26 ? 75 B 1
+ATOM 545 C CD2 . LEU D 1 75 ? 178.315 203.387 206.279 1 70.26 ? 75 B 1
+ATOM 546 N N . ARG D 1 76 ? 181.259 200.194 207.897 1 70.26 ? 76 B 1
+ATOM 547 C CA . ARG D 1 76 ? 182.464 199.751 207.21 1 70.26 ? 76 B 1
+ATOM 548 C C . ARG D 1 76 ? 182.667 198.253 207.371 1 70.26 ? 76 B 1
+ATOM 549 O O . ARG D 1 76 ? 183.133 197.585 206.44 1 70.26 ? 76 B 1
+ATOM 550 C CB . ARG D 1 76 ? 183.676 200.519 207.729 1 70.26 ? 76 B 1
+ATOM 551 C CG . ARG D 1 76 ? 184.994 199.801 207.544 1 70.26 ? 76 B 1
+ATOM 552 C CD . ARG D 1 76 ? 185.437 199.827 206.096 1 70.26 ? 76 B 1
+ATOM 553 N NE . ARG D 1 76 ? 186.774 199.272 205.936 1 70.26 ? 76 B 1
+ATOM 554 C CZ . ARG D 1 76 ? 187.231 198.728 204.817 1 70.26 ? 76 B 1
+ATOM 555 N NH1 . ARG D 1 76 ? 186.482 198.651 203.73 1 70.26 ? 76 B 1
+ATOM 556 N NH2 . ARG D 1 76 ? 188.471 198.249 204.788 1 70.26 ? 76 B 1
+ATOM 557 N N . ALA D 1 77 ? 182.295 197.704 208.531 1 70.26 ? 77 B 1
+ATOM 558 C CA . ALA D 1 77 ? 182.395 196.262 208.73 1 70.26 ? 77 B 1
+ATOM 559 C C . ALA D 1 77 ? 181.542 195.5 207.728 1 70.26 ? 77 B 1
+ATOM 560 O O . ALA D 1 77 ? 181.866 194.362 207.373 1 70.26 ? 77 B 1
+ATOM 561 C CB . ALA D 1 77 ? 181.989 195.897 210.158 1 64.14 ? 77 B 1
+ATOM 562 N N . TRP D 1 78 ? 180.455 196.108 207.262 1 70.26 ? 78 B 1
+ATOM 563 C CA . TRP D 1 78 ? 179.604 195.493 206.255 1 70.26 ? 78 B 1
+ATOM 564 C C . TRP D 1 78 ? 180.104 195.738 204.839 1 70.26 ? 78 B 1
+ATOM 565 O O . TRP D 1 78 ? 179.671 195.041 203.915 1 70.26 ? 78 B 1
+ATOM 566 C CB . TRP D 1 78 ? 178.173 196.011 206.442 1 70.26 ? 78 B 1
+ATOM 567 C CG . TRP D 1 78 ? 177.263 195.918 205.263 1 70.26 ? 78 B 1
+ATOM 568 C CD1 . TRP D 1 78 ? 176.301 194.982 205.051 1 70.26 ? 78 B 1
+ATOM 569 C CD2 . TRP D 1 78 ? 177.183 196.832 204.165 1 70.26 ? 78 B 1
+ATOM 570 N NE1 . TRP D 1 78 ? 175.646 195.235 203.874 1 70.26 ? 78 B 1
+ATOM 571 C CE2 . TRP D 1 78 ? 176.168 196.369 203.312 1 70.26 ? 78 B 1
+ATOM 572 C CE3 . TRP D 1 78 ? 177.881 197.99 203.815 1 70.26 ? 78 B 1
+ATOM 573 C CZ2 . TRP D 1 78 ? 175.834 197.019 202.132 1 70.26 ? 78 B 1
+ATOM 574 C CZ3 . TRP D 1 78 ? 177.548 198.633 202.643 1 70.26 ? 78 B 1
+ATOM 575 C CH2 . TRP D 1 78 ? 176.534 198.147 201.815 1 70.26 ? 78 B 1
+ATOM 576 N N . LEU D 1 79 ? 181.024 196.685 204.649 1 70.26 ? 79 B 1
+ATOM 577 C CA . LEU D 1 79 ? 181.485 197.026 203.31 1 70.26 ? 79 B 1
+ATOM 578 C C . LEU D 1 79 ? 182.455 195.996 202.75 1 70.26 ? 79 B 1
+ATOM 579 O O . LEU D 1 79 ? 182.468 195.763 201.536 1 70.26 ? 79 B 1
+ATOM 580 C CB . LEU D 1 79 ? 182.146 198.403 203.317 1 70.26 ? 79 B 1
+ATOM 581 C CG . LEU D 1 79 ? 181.267 199.585 202.917 1 70.26 ? 79 B 1
+ATOM 582 C CD1 . LEU D 1 79 ? 182.007 200.894 203.12 1 70.26 ? 79 B 1
+ATOM 583 C CD2 . LEU D 1 79 ? 180.821 199.441 201.476 1 70.26 ? 79 B 1
+ATOM 584 N N . ALA D 1 80 ? 183.273 195.381 203.605 1 70.26 ? 80 B 1
+ATOM 585 C CA . ALA D 1 80 ? 184.295 194.463 203.116 1 70.26 ? 80 B 1
+ATOM 586 C C . ALA D 1 80 ? 183.679 193.243 202.447 1 70.26 ? 80 B 1
+ATOM 587 O O . ALA D 1 80 ? 184.15 192.802 201.393 1 70.26 ? 80 B 1
+ATOM 588 C CB . ALA D 1 80 ? 185.211 194.041 204.262 1 63.36 ? 80 B 1
+ATOM 589 N N . GLY D 1 81 ? 182.628 192.685 203.038 1 70.26 ? 81 B 1
+ATOM 590 C CA . GLY D 1 81 ? 182.014 191.492 202.492 1 70.26 ? 81 B 1
+ATOM 591 C C . GLY D 1 81 ? 180.959 191.781 201.448 1 70.26 ? 81 B 1
+ATOM 592 O O . GLY D 1 81 ? 179.784 191.454 201.635 1 70.26 ? 81 B 1
+ATOM 593 N N . ARG D 1 82 ? 181.366 192.396 200.341 1 70.26 ? 82 B 1
+ATOM 594 C CA . ARG D 1 82 ? 180.457 192.702 199.251 1 70.26 ? 82 B 1
+ATOM 595 C C . ARG D 1 82 ? 181.131 192.346 197.932 1 70.26 ? 82 B 1
+ATOM 596 O O . ARG D 1 82 ? 182.275 192.768 197.688 1 70.26 ? 82 B 1
+ATOM 597 C CB . ARG D 1 82 ? 180.052 194.178 199.272 1 70.26 ? 82 B 1
+ATOM 598 C CG . ARG D 1 82 ? 178.733 194.43 199.965 1 70.26 ? 82 B 1
+ATOM 599 C CD . ARG D 1 82 ? 177.574 194.032 199.078 1 70.26 ? 82 B 1
+ATOM 600 N NE . ARG D 1 82 ? 176.289 194.432 199.636 1 70.26 ? 82 B 1
+ATOM 601 C CZ . ARG D 1 82 ? 175.709 193.85 200.676 1 70.26 ? 82 B 1
+ATOM 602 N NH1 . ARG D 1 82 ? 176.273 192.83 201.301 1 70.26 ? 82 B 1
+ATOM 603 N NH2 . ARG D 1 82 ? 174.529 194.298 201.095 1 70.26 ? 82 B 1
+ATOM 604 N N . PRO D 1 83 ? 180.475 191.576 197.065 1 70.26 ? 83 B 1
+ATOM 605 C CA . PRO D 1 83 ? 181.102 191.206 195.791 1 70.26 ? 83 B 1
+ATOM 606 C C . PRO D 1 83 ? 181.291 192.398 194.869 1 70.26 ? 83 B 1
+ATOM 607 O O . PRO D 1 83 ? 182.384 192.608 194.333 1 70.26 ? 83 B 1
+ATOM 608 C CB . PRO D 1 83 ? 180.121 190.186 195.201 1 70.26 ? 83 B 1
+ATOM 609 C CG . PRO D 1 83 ? 178.815 190.507 195.831 1 70.26 ? 83 B 1
+ATOM 610 C CD . PRO D 1 83 ? 179.12 191.02 197.205 1 70.26 ? 83 B 1
+ATOM 611 N N . GLU D 1 84 ? 180.237 193.184 194.677 1 70.26 ? 84 B 1
+ATOM 612 C CA . GLU D 1 84 ? 180.32 194.367 193.834 1 70.26 ? 84 B 1
+ATOM 613 C C . GLU D 1 84 ? 180.902 195.533 194.622 1 70.26 ? 84 B 1
+ATOM 614 O O . GLU D 1 84 ? 180.655 195.679 195.823 1 70.26 ? 84 B 1
+ATOM 615 C CB . GLU D 1 84 ? 178.941 194.724 193.276 1 70.26 ? 84 B 1
+ATOM 616 C CG . GLU D 1 84 ? 178.24 195.872 193.977 1 70.26 ? 84 B 1
+ATOM 617 C CD . GLU D 1 84 ? 177.591 195.447 195.274 1 70.26 ? 84 B 1
+ATOM 618 O OE1 . GLU D 1 84 ? 177.455 194.228 195.501 1 70.26 ? 84 B 1
+ATOM 619 O OE2 . GLU D 1 84 ? 177.213 196.331 196.069 1 70.26 ? 84 B 1
+ATOM 620 N N . ARG D 1 85 ? 181.712 196.345 193.943 1 70.26 ? 85 B 1
+ATOM 621 C CA . ARG D 1 85 ? 182.389 197.465 194.576 1 70.26 ? 85 B 1
+ATOM 622 C C . ARG D 1 85 ? 182.241 198.767 193.806 1 70.26 ? 85 B 1
+ATOM 623 O O . ARG D 1 85 ? 182.798 199.784 194.234 1 70.26 ? 85 B 1
+ATOM 624 C CB . ARG D 1 85 ? 183.883 197.156 194.758 1 70.26 ? 85 B 1
+ATOM 625 C CG . ARG D 1 85 ? 184.186 195.706 195.095 1 70.26 ? 85 B 1
+ATOM 626 C CD . ARG D 1 85 ? 185.389 195.589 196.01 1 70.26 ? 85 B 1
+ATOM 627 N NE . ARG D 1 85 ? 185.23 196.382 197.222 1 70.26 ? 85 B 1
+ATOM 628 C CZ . ARG D 1 85 ? 184.873 195.888 198.399 1 70.26 ? 85 B 1
+ATOM 629 N NH1 . ARG D 1 85 ? 184.626 194.599 198.561 1 70.26 ? 85 B 1
+ATOM 630 N NH2 . ARG D 1 85 ? 184.762 196.707 199.44 1 70.26 ? 85 B 1
+ATOM 631 N N . ALA D 1 86 ? 181.524 198.766 192.686 1 70.26 ? 86 B 1
+ATOM 632 C CA . ALA D 1 86 ? 181.36 199.989 191.904 1 70.26 ? 86 B 1
+ATOM 633 C C . ALA D 1 86 ? 180.635 201.1 192.656 1 70.26 ? 86 B 1
+ATOM 634 O O . ALA D 1 86 ? 181.149 202.232 192.676 1 70.26 ? 86 B 1
+ATOM 635 C CB . ALA D 1 86 ? 180.654 199.661 190.585 1 70.26 ? 86 B 1
+ATOM 636 N N . PRO D 1 87 ? 179.468 200.875 193.289 1 70.26 ? 87 B 1
+ATOM 637 C CA . PRO D 1 87 ? 178.73 202.015 193.85 1 70.26 ? 87 B 1
+ATOM 638 C C . PRO D 1 87 ? 179.236 202.459 195.213 1 70.26 ? 87 B 1
+ATOM 639 O O . PRO D 1 87 ? 178.554 203.211 195.914 1 70.26 ? 87 B 1
+ATOM 640 C CB . PRO D 1 87 ? 177.287 201.5 193.93 1 70.26 ? 87 B 1
+ATOM 641 C CG . PRO D 1 87 ? 177.36 200.018 193.797 1 70.26 ? 87 B 1
+ATOM 642 C CD . PRO D 1 87 ? 178.77 199.603 193.536 1 70.26 ? 87 B 1
+ATOM 643 N N . TYR D 1 88 ? 180.429 202.007 195.599 1 70.26 ? 88 B 1
+ATOM 644 C CA . TYR D 1 88 ? 181.071 202.451 196.831 1 70.26 ? 88 B 1
+ATOM 645 C C . TYR D 1 88 ? 182.458 203.024 196.572 1 70.26 ? 88 B 1
+ATOM 646 O O . TYR D 1 88 ? 183.275 203.104 197.493 1 70.26 ? 88 B 1
+ATOM 647 C CB . TYR D 1 88 ? 181.157 201.305 197.837 1 70.26 ? 88 B 1
+ATOM 648 C CG . TYR D 1 88 ? 179.847 200.601 198.075 1 70.26 ? 88 B 1
+ATOM 649 C CD1 . TYR D 1 88 ? 179.555 199.408 197.437 1 70.26 ? 88 B 1
+ATOM 650 C CD2 . TYR D 1 88 ? 178.908 201.122 198.946 1 70.26 ? 88 B 1
+ATOM 651 C CE1 . TYR D 1 88 ? 178.362 198.76 197.652 1 70.26 ? 88 B 1
+ATOM 652 C CE2 . TYR D 1 88 ? 177.713 200.479 199.17 1 70.26 ? 88 B 1
+ATOM 653 C CZ . TYR D 1 88 ? 177.444 199.299 198.519 1 70.26 ? 88 B 1
+ATOM 654 O OH . TYR D 1 88 ? 176.251 198.651 198.736 1 70.26 ? 88 B 1
+ATOM 655 N N . ARG D 1 89 ? 182.741 203.424 195.334 1 77.51 ? 89 B 1
+ATOM 656 C CA . ARG D 1 89 ? 184.074 203.901 194.99 1 77.51 ? 89 B 1
+ATOM 657 C C . ARG D 1 89 ? 184.351 205.301 195.518 1 77.51 ? 89 B 1
+ATOM 658 O O . ARG D 1 89 ? 185.514 205.653 195.733 1 77.51 ? 89 B 1
+ATOM 659 C CB . ARG D 1 89 ? 184.265 203.875 193.474 1 77.51 ? 89 B 1
+ATOM 660 C CG . ARG D 1 89 ? 185.712 203.972 193.03 1 77.51 ? 89 B 1
+ATOM 661 C CD . ARG D 1 89 ? 186.44 202.656 193.23 1 77.51 ? 89 B 1
+ATOM 662 N NE . ARG D 1 89 ? 185.84 201.578 192.454 1 77.51 ? 89 B 1
+ATOM 663 C CZ . ARG D 1 89 ? 185.946 201.45 191.138 1 77.51 ? 89 B 1
+ATOM 664 N NH1 . ARG D 1 89 ? 186.645 202.309 190.413 1 77.51 ? 89 B 1
+ATOM 665 N NH2 . ARG D 1 89 ? 185.342 200.431 190.534 1 77.51 ? 89 B 1
+ATOM 666 N N . ASP D 1 90 ? 183.318 206.112 195.726 1 86.04 ? 90 B 1
+ATOM 667 C CA . ASP D 1 90 ? 183.49 207.524 196.059 1 86.04 ? 90 B 1
+ATOM 668 C C . ASP D 1 90 ? 182.651 207.909 197.271 1 86.04 ? 90 B 1
+ATOM 669 O O . ASP D 1 90 ? 181.931 208.909 197.267 1 86.04 ? 90 B 1
+ATOM 670 C CB . ASP D 1 90 ? 183.145 208.406 194.864 1 86.04 ? 90 B 1
+ATOM 671 C CG . ASP D 1 90 ? 181.823 208.031 194.224 1 86.04 ? 90 B 1
+ATOM 672 O OD1 . ASP D 1 90 ? 181.149 207.116 194.74 1 86.04 ? 90 B 1
+ATOM 673 O OD2 . ASP D 1 90 ? 181.458 208.653 193.204 1 86.04 ? 90 B 1
+ATOM 674 N N . LEU D 1 91 ? 182.733 207.115 198.334 1 81.46 ? 91 B 1
+ATOM 675 C CA . LEU D 1 91 ? 182.129 207.473 199.61 1 81.46 ? 91 B 1
+ATOM 676 C C . LEU D 1 91 ? 183.142 208.256 200.436 1 81.46 ? 91 B 1
+ATOM 677 O O . LEU D 1 91 ? 184.267 207.791 200.648 1 81.46 ? 91 B 1
+ATOM 678 C CB . LEU D 1 91 ? 181.674 206.225 200.363 1 81.46 ? 91 B 1
+ATOM 679 C CG . LEU D 1 91 ? 180.482 205.477 199.771 1 81.46 ? 91 B 1
+ATOM 680 C CD1 . LEU D 1 91 ? 180.044 204.352 200.693 1 81.46 ? 91 B 1
+ATOM 681 C CD2 . LEU D 1 91 ? 179.338 206.434 199.511 1 81.46 ? 91 B 1
+ATOM 682 N N . ARG D 1 92 ? 182.744 209.435 200.903 1 79.5 ? 92 B 1
+ATOM 683 C CA . ARG D 1 92 ? 183.664 210.37 201.53 1 79.5 ? 92 B 1
+ATOM 684 C C . ARG D 1 92 ? 183.34 210.541 203.009 1 79.5 ? 92 B 1
+ATOM 685 O O . ARG D 1 92 ? 182.279 210.133 203.488 1 79.5 ? 92 B 1
+ATOM 686 C CB . ARG D 1 92 ? 183.621 211.73 200.821 1 79.5 ? 92 B 1
+ATOM 687 C CG . ARG D 1 92 ? 184.95 212.465 200.792 1 79.5 ? 92 B 1
+ATOM 688 C CD . ARG D 1 92 ? 185.989 211.686 199.997 1 79.5 ? 92 B 1
+ATOM 689 N NE . ARG D 1 92 ? 185.472 211.206 198.72 1 79.5 ? 92 B 1
+ATOM 690 C CZ . ARG D 1 92 ? 185.709 211.784 197.55 1 79.5 ? 92 B 1
+ATOM 691 N NH1 . ARG D 1 92 ? 186.453 212.874 197.456 1 79.5 ? 92 B 1
+ATOM 692 N NH2 . ARG D 1 92 ? 185.187 211.256 196.447 1 79.5 ? 92 B 1
+ATOM 693 N N . CYS D 1 93 ? 184.282 211.144 203.73 1 79.41 ? 93 B 1
+ATOM 694 C CA . CYS D 1 93 ? 184.132 211.481 205.138 1 79.41 ? 93 B 1
+ATOM 695 C C . CYS D 1 93 ? 184.055 212.993 205.299 1 79.41 ? 93 B 1
+ATOM 696 O O . CYS D 1 93 ? 184.602 213.748 204.49 1 79.41 ? 93 B 1
+ATOM 697 C CB . CYS D 1 93 ? 185.301 210.94 205.967 1 79.41 ? 93 B 1
+ATOM 698 S SG . CYS D 1 93 ? 184.988 209.336 206.703 1 79.41 ? 93 B 1
+ATOM 699 N N . VAL D 1 94 ? 183.375 213.434 206.354 1 73.92 ? 94 B 1
+ATOM 700 C CA . VAL D 1 94 ? 183.231 214.857 206.638 1 73.92 ? 94 B 1
+ATOM 701 C C . VAL D 1 94 ? 183.684 215.234 208.039 1 73.92 ? 94 B 1
+ATOM 702 O O . VAL D 1 94 ? 183.793 216.434 208.332 1 73.92 ? 94 B 1
+ATOM 703 C CB . VAL D 1 94 ? 181.78 215.335 206.414 1 73.92 ? 94 B 1
+ATOM 704 C CG1 . VAL D 1 94 ? 181.255 214.847 205.073 1 73.92 ? 94 B 1
+ATOM 705 C CG2 . VAL D 1 94 ? 180.888 214.871 207.555 1 73.92 ? 94 B 1
+ATOM 706 N N . ALA D 1 95 ? 183.941 214.267 208.914 1 71.93 ? 95 B 1
+ATOM 707 C CA . ALA D 1 95 ? 184.408 214.532 210.267 1 71.93 ? 95 B 1
+ATOM 708 C C . ALA D 1 95 ? 184.982 213.242 210.821 1 71.93 ? 95 B 1
+ATOM 709 O O . ALA D 1 95 ? 184.51 212.16 210.458 1 71.93 ? 95 B 1
+ATOM 710 C CB . ALA D 1 95 ? 183.268 215.042 211.158 1 71.93 ? 95 B 1
+ATOM 711 N N . PRO D 1 96 ? 185.995 213.311 211.696 1 72.94 ? 96 B 1
+ATOM 712 C CA . PRO D 1 96 ? 186.654 214.485 212.275 1 72.94 ? 96 B 1
+ATOM 713 C C . PRO D 1 96 ? 187.603 215.168 211.296 1 72.94 ? 96 B 1
+ATOM 714 O O . PRO D 1 96 ? 187.904 214.591 210.251 1 72.94 ? 96 B 1
+ATOM 715 C CB . PRO D 1 96 ? 187.427 213.904 213.472 1 72.94 ? 96 B 1
+ATOM 716 C CG . PRO D 1 96 ? 187.136 212.429 213.493 1 72.94 ? 96 B 1
+ATOM 717 C CD . PRO D 1 96 ? 186.629 212.066 212.148 1 72.94 ? 96 B 1
+ATOM 718 N N . PRO D 1 97 ? 188.057 216.381 211.624 1 71.45 ? 97 B 1
+ATOM 719 C CA . PRO D 1 97 ? 188.961 217.095 210.708 1 71.45 ? 97 B 1
+ATOM 720 C C . PRO D 1 97 ? 190.242 216.344 210.397 1 71.45 ? 97 B 1
+ATOM 721 O O . PRO D 1 97 ? 190.839 216.584 209.341 1 71.45 ? 97 B 1
+ATOM 722 C CB . PRO D 1 97 ? 189.249 218.411 211.448 1 71.45 ? 97 B 1
+ATOM 723 C CG . PRO D 1 97 ? 188.734 218.212 212.846 1 71.45 ? 97 B 1
+ATOM 724 C CD . PRO D 1 97 ? 187.615 217.243 212.73 1 71.45 ? 97 B 1
+ATOM 725 N N . ALA D 1 98 ? 190.689 215.447 211.276 1 70.26 ? 98 B 1
+ATOM 726 C CA . ALA D 1 98 ? 191.897 214.682 210.997 1 70.26 ? 98 B 1
+ATOM 727 C C . ALA D 1 98 ? 191.723 213.721 209.829 1 70.26 ? 98 B 1
+ATOM 728 O O . ALA D 1 98 ? 192.719 213.332 209.212 1 70.26 ? 98 B 1
+ATOM 729 C CB . ALA D 1 98 ? 192.33 213.908 212.242 1 70.26 ? 98 B 1
+ATOM 730 N N . LEU D 1 99 ? 190.492 213.331 209.512 1 74.03 ? 99 B 1
+ATOM 731 C CA . LEU D 1 99 ? 190.217 212.363 208.459 1 74.03 ? 99 B 1
+ATOM 732 C C . LEU D 1 99 ? 189.244 212.934 207.441 1 74.03 ? 99 B 1
+ATOM 733 O O . LEU D 1 99 ? 188.312 212.259 206.995 1 74.03 ? 99 B 1
+ATOM 734 C CB . LEU D 1 99 ? 189.681 211.06 209.044 1 74.03 ? 99 B 1
+ATOM 735 C CG . LEU D 1 99 ? 190.583 210.365 210.062 1 74.03 ? 99 B 1
+ATOM 736 C CD1 . LEU D 1 99 ? 189.955 209.066 210.535 1 74.03 ? 99 B 1
+ATOM 737 C CD2 . LEU D 1 99 ? 191.96 210.116 209.472 1 74.03 ? 99 B 1
+ATOM 738 N N . ARG D 1 100 ? 189.442 214.191 207.06 1 79.17 ? 100 B 1
+ATOM 739 C CA . ARG D 1 100 ? 188.599 214.806 206.046 1 79.17 ? 100 B 1
+ATOM 740 C C . ARG D 1 100 ? 188.868 214.193 204.68 1 79.17 ? 100 B 1
+ATOM 741 O O . ARG D 1 100 ? 190.018 213.949 204.305 1 79.17 ? 100 B 1
+ATOM 742 C CB . ARG D 1 100 ? 188.843 216.313 205.993 1 79.17 ? 100 B 1
+ATOM 743 C CG . ARG D 1 100 ? 188.206 217.083 207.129 1 79.17 ? 100 B 1
+ATOM 744 C CD . ARG D 1 100 ? 186.743 216.719 207.266 1 79.17 ? 100 B 1
+ATOM 745 N NE . ARG D 1 100 ? 185.92 217.395 206.272 1 79.17 ? 100 B 1
+ATOM 746 C CZ . ARG D 1 100 ? 185.437 218.622 206.411 1 79.17 ? 100 B 1
+ATOM 747 N NH1 . ARG D 1 100 ? 185.676 219.34 207.495 1 79.17 ? 100 B 1
+ATOM 748 N NH2 . ARG D 1 100 ? 184.694 219.14 205.437 1 79.17 ? 100 B 1
+ATOM 749 N N . GLY D 1 101 ? 187.796 213.948 203.935 1 77.32 ? 101 B 1
+ATOM 750 C CA . GLY D 1 101 ? 187.925 213.482 202.563 1 77.32 ? 101 B 1
+ATOM 751 C C . GLY D 1 101 ? 188.624 212.149 202.415 1 77.32 ? 101 B 1
+ATOM 752 O O . GLY D 1 101 ? 189.338 211.932 201.428 1 77.32 ? 101 B 1
+ATOM 753 N N . ARG D 1 102 ? 188.431 211.246 203.369 1 75.19 ? 102 B 1
+ATOM 754 C CA . ARG D 1 102 ? 189.009 209.913 203.307 1 75.19 ? 102 B 1
+ATOM 755 C C . ARG D 1 102 ? 187.991 208.961 202.701 1 75.19 ? 102 B 1
+ATOM 756 O O . ARG D 1 102 ? 186.835 208.922 203.134 1 75.19 ? 102 B 1
+ATOM 757 C CB . ARG D 1 102 ? 189.427 209.426 204.693 1 75.19 ? 102 B 1
+ATOM 758 C CG . ARG D 1 102 ? 190.674 210.093 205.236 1 75.19 ? 102 B 1
+ATOM 759 C CD . ARG D 1 102 ? 191.904 209.63 204.485 1 75.19 ? 102 B 1
+ATOM 760 N NE . ARG D 1 102 ? 191.992 208.176 204.436 1 75.19 ? 102 B 1
+ATOM 761 C CZ . ARG D 1 102 ? 192.492 207.422 205.404 1 75.19 ? 102 B 1
+ATOM 762 N NH1 . ARG D 1 102 ? 192.55 206.105 205.293 1 75.19 ? 102 B 1
+ATOM 763 N NH2 . ARG D 1 102 ? 192.944 208.003 206.511 1 75.19 ? 102 B 1
+ATOM 764 N N . LEU D 1 103 ? 188.42 208.206 201.697 1 76.01 ? 103 B 1
+ATOM 765 C CA . LEU D 1 103 ? 187.522 207.287 201.012 1 76.01 ? 103 B 1
+ATOM 766 C C . LEU D 1 103 ? 187.11 206.181 201.973 1 76.01 ? 103 B 1
+ATOM 767 O O . LEU D 1 103 ? 187.964 205.524 202.576 1 76.01 ? 103 B 1
+ATOM 768 C CB . LEU D 1 103 ? 188.2 206.711 199.774 1 76.01 ? 103 B 1
+ATOM 769 C CG . LEU D 1 103 ? 188.046 207.505 198.473 1 76.01 ? 103 B 1
+ATOM 770 C CD1 . LEU D 1 103 ? 186.602 207.492 198.014 1 76.01 ? 103 B 1
+ATOM 771 C CD2 . LEU D 1 103 ? 188.557 208.935 198.603 1 76.01 ? 103 B 1
+ATOM 772 N N . LEU D 1 104 ? 185.801 205.972 202.108 1 70.57 ? 104 B 1
+ATOM 773 C CA . LEU D 1 104 ? 185.286 205.109 203.171 1 70.57 ? 104 B 1
+ATOM 774 C C . LEU D 1 104 ? 185.786 203.672 203.096 1 70.57 ? 104 B 1
+ATOM 775 O O . LEU D 1 104 ? 186.212 203.141 204.135 1 70.57 ? 104 B 1
+ATOM 776 C CB . LEU D 1 104 ? 183.756 205.166 203.175 1 70.57 ? 104 B 1
+ATOM 777 C CG . LEU D 1 104 ? 183.079 205.154 204.544 1 70.57 ? 104 B 1
+ATOM 778 C CD1 . LEU D 1 104 ? 183.498 206.362 205.356 1 70.57 ? 104 B 1
+ATOM 779 C CD2 . LEU D 1 104 ? 181.573 205.116 204.383 1 70.57 ? 104 B 1
+ATOM 780 N N . PRO D 1 105 ? 185.771 202.985 201.944 1 70.26 ? 105 B 1
+ATOM 781 C CA . PRO D 1 105 ? 186.162 201.569 201.95 1 70.26 ? 105 B 1
+ATOM 782 C C . PRO D 1 105 ? 187.655 201.336 202.121 1 70.26 ? 105 B 1
+ATOM 783 O O . PRO D 1 105 ? 188.116 200.196 202.011 1 70.26 ? 105 B 1
+ATOM 784 C CB . PRO D 1 105 ? 185.683 201.07 200.58 1 70.26 ? 105 B 1
+ATOM 785 C CG . PRO D 1 105 ? 184.668 202.058 200.147 1 70.26 ? 105 B 1
+ATOM 786 C CD . PRO D 1 105 ? 185.184 203.359 200.648 1 70.26 ? 105 B 1
+ATOM 787 N N . TYR D 1 106 ? 188.42 202.389 202.389 1 72.55 ? 106 B 1
+ATOM 788 C CA . TYR D 1 106 ? 189.853 202.239 202.609 1 72.55 ? 106 B 1
+ATOM 789 C C . TYR D 1 106 ? 190.229 202.714 204.006 1 72.55 ? 106 B 1
+ATOM 790 O O . TYR D 1 106 ? 191.217 203.435 204.18 1 72.55 ? 106 B 1
+ATOM 791 C CB . TYR D 1 106 ? 190.647 203.006 201.549 1 72.55 ? 106 B 1
+ATOM 792 C CG . TYR D 1 106 ? 190.202 202.732 200.131 1 72.55 ? 106 B 1
+ATOM 793 C CD1 . TYR D 1 106 ? 189.938 201.44 199.703 1 72.55 ? 106 B 1
+ATOM 794 C CD2 . TYR D 1 106 ? 190.055 203.765 199.217 1 72.55 ? 106 B 1
+ATOM 795 C CE1 . TYR D 1 106 ? 189.531 201.185 198.408 1 72.55 ? 106 B 1
+ATOM 796 C CE2 . TYR D 1 106 ? 189.65 203.52 197.921 1 72.55 ? 106 B 1
+ATOM 797 C CZ . TYR D 1 106 ? 189.389 202.228 197.522 1 72.55 ? 106 B 1
+ATOM 798 O OH . TYR D 1 106 ? 188.987 201.978 196.232 1 72.55 ? 106 B 1
+ATOM 799 N N . LEU D 1 107 ? 189.448 202.315 205.005 1 72.19 ? 107 B 1
+ATOM 800 C CA . LEU D 1 107 ? 189.652 202.719 206.387 1 72.19 ? 107 B 1
+ATOM 801 C C . LEU D 1 107 ? 190.117 201.53 207.217 1 72.19 ? 107 B 1
+ATOM 802 O O . LEU D 1 107 ? 189.615 200.414 207.056 1 72.19 ? 107 B 1
+ATOM 803 C CB . LEU D 1 107 ? 188.363 203.292 206.982 1 72.19 ? 107 B 1
+ATOM 804 C CG . LEU D 1 107 ? 188.231 204.812 207.077 1 72.19 ? 107 B 1
+ATOM 805 C CD1 . LEU D 1 107 ? 188.325 205.444 205.706 1 72.19 ? 107 B 1
+ATOM 806 C CD2 . LEU D 1 107 ? 186.919 205.184 207.742 1 72.19 ? 107 B 1
+ATOM 807 N N . ALA D 1 108 ? 191.075 201.773 208.104 1 80.65 ? 108 B 1
+ATOM 808 C CA . ALA D 1 108 ? 191.577 200.756 209.014 1 80.65 ? 108 B 1
+ATOM 809 C C . ALA D 1 108 ? 190.879 200.859 210.366 1 80.65 ? 108 B 1
+ATOM 810 O O . ALA D 1 108 ? 190.185 201.833 210.665 1 80.65 ? 108 B 1
+ATOM 811 C CB . ALA D 1 108 ? 193.092 200.886 209.183 1 80.65 ? 108 B 1
+ATOM 812 N N . GLU D 1 109 ? 191.071 199.826 211.192 1 76.84 ? 109 B 1
+ATOM 813 C CA . GLU D 1 109 ? 190.458 199.822 212.517 1 76.84 ? 109 B 1
+ATOM 814 C C . GLU D 1 109 ? 191.071 200.881 213.421 1 76.84 ? 109 B 1
+ATOM 815 O O . GLU D 1 109 ? 190.35 201.635 214.081 1 76.84 ? 109 B 1
+ATOM 816 C CB . GLU D 1 109 ? 190.588 198.449 213.168 1 76.84 ? 109 B 1
+ATOM 817 C CG . GLU D 1 109 ? 189.511 197.469 212.789 1 76.84 ? 109 B 1
+ATOM 818 C CD . GLU D 1 109 ? 189.255 196.464 213.891 1 76.84 ? 109 B 1
+ATOM 819 O OE1 . GLU D 1 109 ? 188.153 195.878 213.919 1 76.84 ? 109 B 1
+ATOM 820 O OE2 . GLU D 1 109 ? 190.153 196.266 214.734 1 76.84 ? 109 B 1
+ATOM 821 N N . ASP D 1 110 ? 192.401 200.942 213.478 1 85.62 ? 110 B 1
+ATOM 822 C CA . ASP D 1 110 ? 193.057 201.866 214.396 1 85.62 ? 110 B 1
+ATOM 823 C C . ASP D 1 110 ? 192.7 203.311 214.077 1 85.62 ? 110 B 1
+ATOM 824 O O . ASP D 1 110 ? 192.524 204.13 214.986 1 85.62 ? 110 B 1
+ATOM 825 C CB . ASP D 1 110 ? 194.571 201.664 214.351 1 85.62 ? 110 B 1
+ATOM 826 C CG . ASP D 1 110 ? 194.985 200.259 214.747 1 85.62 ? 110 B 1
+ATOM 827 O OD1 . ASP D 1 110 ? 194.254 199.619 215.532 1 85.62 ? 110 B 1
+ATOM 828 O OD2 . ASP D 1 110 ? 196.043 199.796 214.272 1 85.62 ? 110 B 1
+ATOM 829 N N . GLU D 1 111 ? 192.598 203.645 212.79 1 87.94 ? 111 B 1
+ATOM 830 C CA . GLU D 1 111 ? 192.232 205.003 212.41 1 87.94 ? 111 B 1
+ATOM 831 C C . GLU D 1 111 ? 190.832 205.348 212.896 1 87.94 ? 111 B 1
+ATOM 832 O O . GLU D 1 111 ? 190.583 206.468 213.358 1 87.94 ? 111 B 1
+ATOM 833 C CB . GLU D 1 111 ? 192.332 205.17 210.896 1 87.94 ? 111 B 1
+ATOM 834 C CG . GLU D 1 111 ? 193.664 205.715 210.423 1 87.94 ? 111 B 1
+ATOM 835 C CD . GLU D 1 111 ? 194.821 204.797 210.762 1 87.94 ? 111 B 1
+ATOM 836 O OE1 . GLU D 1 111 ? 194.663 203.565 210.63 1 87.94 ? 111 B 1
+ATOM 837 O OE2 . GLU D 1 111 ? 195.889 205.306 211.163 1 87.94 ? 111 B 1
+ATOM 838 N N . LEU D 1 112 ? 189.904 204.396 212.803 1 73.12 ? 112 B 1
+ATOM 839 C CA . LEU D 1 112 ? 188.541 204.638 213.255 1 73.12 ? 112 B 1
+ATOM 840 C C . LEU D 1 112 ? 188.441 204.668 214.772 1 73.12 ? 112 B 1
+ATOM 841 O O . LEU D 1 112 ? 187.575 205.36 215.319 1 73.12 ? 112 B 1
+ATOM 842 C CB . LEU D 1 112 ? 187.611 203.568 212.689 1 73.12 ? 112 B 1
+ATOM 843 C CG . LEU D 1 112 ? 186.922 203.926 211.375 1 73.12 ? 112 B 1
+ATOM 844 C CD1 . LEU D 1 112 ? 185.726 203.026 211.122 1 73.12 ? 112 B 1
+ATOM 845 C CD2 . LEU D 1 112 ? 186.501 205.383 211.386 1 73.12 ? 112 B 1
+ATOM 846 N N . ARG D 1 113 ? 189.306 203.931 215.464 1 77.77 ? 113 B 1
+ATOM 847 C CA . ARG D 1 113 ? 189.269 203.86 216.918 1 77.77 ? 113 B 1
+ATOM 848 C C . ARG D 1 113 ? 190.008 205.009 217.585 1 77.77 ? 113 B 1
+ATOM 849 O O . ARG D 1 113 ? 189.755 205.296 218.76 1 77.77 ? 113 B 1
+ATOM 850 C CB . ARG D 1 113 ? 189.854 202.529 217.395 1 77.77 ? 113 B 1
+ATOM 851 C CG . ARG D 1 113 ? 189.043 201.319 216.972 1 77.77 ? 113 B 1
+ATOM 852 C CD . ARG D 1 113 ? 188.735 200.412 218.146 1 77.77 ? 113 B 1
+ATOM 853 N NE . ARG D 1 113 ? 187.446 199.75 217.991 1 77.77 ? 113 B 1
+ATOM 854 C CZ . ARG D 1 113 ? 187.231 198.709 217.199 1 77.77 ? 113 B 1
+ATOM 855 N NH1 . ARG D 1 113 ? 188.207 198.165 216.493 1 77.77 ? 113 B 1
+ATOM 856 N NH2 . ARG D 1 113 ? 186.006 198.2 217.115 1 77.77 ? 113 B 1
+ATOM 857 N N . ALA D 1 114 ? 190.926 205.662 216.871 1 85.32 ? 114 B 1
+ATOM 858 C CA . ALA D 1 114 ? 191.652 206.782 217.46 1 85.32 ? 114 B 1
+ATOM 859 C C . ALA D 1 114 ? 190.701 207.895 217.875 1 85.32 ? 114 B 1
+ATOM 860 O O . ALA D 1 114 ? 190.791 208.414 218.993 1 85.32 ? 114 B 1
+ATOM 861 C CB . ALA D 1 114 ? 192.698 207.304 216.477 1 85.32 ? 114 B 1
+ATOM 862 N N . ALA D 1 115 ? 189.775 208.268 216.992 1 94.31 ? 115 B 1
+ATOM 863 C CA . ALA D 1 115 ? 188.735 209.214 217.365 1 94.31 ? 115 B 1
+ATOM 864 C C . ALA D 1 115 ? 187.693 208.586 218.279 1 94.31 ? 115 B 1
+ATOM 865 O O . ALA D 1 115 ? 187.019 209.309 219.02 1 94.31 ? 115 B 1
+ATOM 866 C CB . ALA D 1 115 ? 188.064 209.777 216.114 1 94.31 ? 115 B 1
+ATOM 867 N N . CYS D 1 116 ? 187.55 207.26 218.243 1 108.22 ? 116 B 1
+ATOM 868 C CA . CYS D 1 116 ? 186.613 206.586 219.137 1 108.22 ? 116 B 1
+ATOM 869 C C . CYS D 1 116 ? 187.018 206.773 220.592 1 108.22 ? 116 B 1
+ATOM 870 O O . CYS D 1 116 ? 186.174 207.051 221.451 1 108.22 ? 116 B 1
+ATOM 871 C CB . CYS D 1 116 ? 186.543 205.101 218.776 1 108.22 ? 116 B 1
+ATOM 872 S SG . CYS D 1 116 ? 185.815 203.983 219.995 1 108.22 ? 116 B 1
+ATOM 873 N N . ALA D 1 117 ? 188.302 206.63 220.88 1 126.18 ? 117 B 1
+ATOM 874 C CA . ALA D 1 117 ? 188.816 206.832 222.226 1 126.18 ? 117 B 1
+ATOM 875 C C . ALA D 1 117 ? 189.112 208.31 222.451 1 126.18 ? 117 B 1
+ATOM 876 O O . ALA D 1 117 ? 189.816 208.922 221.643 1 126.18 ? 117 B 1
+ATOM 877 C CB . ALA D 1 117 ? 190.078 206.006 222.445 1 126.18 ? 117 B 1
+ATOM 878 N N . PRO D 1 118 ? 188.591 208.913 223.524 1 145.97 ? 118 B 1
+ATOM 879 C CA . PRO D 1 118 ? 188.898 210.327 223.803 1 145.97 ? 118 B 1
+ATOM 880 C C . PRO D 1 118 ? 190.372 210.596 224.072 1 145.97 ? 118 B 1
+ATOM 881 O O . PRO D 1 118 ? 190.737 211.757 224.298 1 145.97 ? 118 B 1
+ATOM 882 C CB . PRO D 1 118 ? 188.047 210.646 225.042 1 145.97 ? 118 B 1
+ATOM 883 C CG . PRO D 1 118 ? 187.122 209.507 225.24 1 145.97 ? 118 B 1
+ATOM 884 C CD . PRO D 1 118 ? 187.568 208.346 224.418 1 145.97 ? 118 B 1
+ATOM 885 N N . GLY D 1 119 ? 191.223 209.576 224.044 1 149.45 ? 119 B 1
+ATOM 886 C CA . GLY D 1 119 ? 192.614 209.723 224.391 1 149.45 ? 119 B 1
+ATOM 887 C C . GLY D 1 119 ? 193.237 208.657 225.287 1 149.45 ? 119 B 1
+ATOM 888 O O . GLY D 1 119 ? 194.428 208.75 225.597 1 149.45 ? 119 B 1
+ATOM 889 N N . PRO D 1 120 ? 192.482 207.614 225.733 1 155.33 ? 120 B 1
+ATOM 890 C CA . PRO D 1 120 ? 193.233 206.51 226.369 1 155.33 ? 120 B 1
+ATOM 891 C C . PRO D 1 120 ? 193.692 205.491 225.331 1 155.33 ? 120 B 1
+ATOM 892 O O . PRO D 1 120 ? 193.086 204.434 225.123 1 155.33 ? 120 B 1
+ATOM 893 C CB . PRO D 1 120 ? 192.216 205.945 227.364 1 155.33 ? 120 B 1
+ATOM 894 C CG . PRO D 1 120 ? 190.886 206.26 226.792 1 155.33 ? 120 B 1
+ATOM 895 C CD . PRO D 1 120 ? 191.034 207.33 225.749 1 155.33 ? 120 B 1
+ATOM 896 N N . LEU D 1 121 ? 194.777 205.832 224.641 1 156.41 ? 121 B 1
+ATOM 897 C CA . LEU D 1 121 ? 195.301 204.979 223.586 1 156.41 ? 121 B 1
+ATOM 898 C C . LEU D 1 121 ? 195.754 203.639 224.15 1 156.41 ? 121 B 1
+ATOM 899 O O . LEU D 1 121 ? 196.114 203.523 225.326 1 156.41 ? 121 B 1
+ATOM 900 C CB . LEU D 1 121 ? 196.47 205.667 222.877 1 156.41 ? 121 B 1
+ATOM 901 C CG . LEU D 1 121 ? 197.88 205.389 223.411 1 156.41 ? 121 B 1
+ATOM 902 C CD1 . LEU D 1 121 ? 198.932 205.822 222.402 1 156.41 ? 121 B 1
+ATOM 903 C CD2 . LEU D 1 121 ? 198.109 206.075 224.752 1 156.41 ? 121 B 1
+ATOM 904 N N . CYS D 1 122 ? 195.717 202.615 223.296 1 158.67 ? 122 B 1
+ATOM 905 C CA . CYS D 1 122 ? 196.276 201.306 223.625 1 158.67 ? 122 B 1
+ATOM 906 C C . CYS D 1 122 ? 195.602 200.724 224.867 1 158.67 ? 122 B 1
+ATOM 907 O O . CYS D 1 122 ? 196.253 200.18 225.761 1 158.67 ? 122 B 1
+ATOM 908 C CB . CYS D 1 122 ? 197.792 201.417 223.799 1 158.67 ? 122 B 1
+ATOM 909 S SG . CYS D 1 122 ? 198.738 199.911 224.032 1 158.67 ? 122 B 1
+ATOM 910 N N . TRP D 1 123 ? 194.276 200.848 224.919 1 152.27 ? 123 B 1
+ATOM 911 C CA . TRP D 1 123 ? 193.482 200.484 226.085 1 152.27 ? 123 B 1
+ATOM 912 C C . TRP D 1 123 ? 192.726 199.171 225.897 1 152.27 ? 123 B 1
+ATOM 913 O O . TRP D 1 123 ? 191.595 199.029 226.375 1 152.27 ? 123 B 1
+ATOM 914 C CB . TRP D 1 123 ? 192.53 201.631 226.444 1 152.27 ? 123 B 1
+ATOM 915 C CG . TRP D 1 123 ? 191.24 201.692 225.657 1 152.27 ? 123 B 1
+ATOM 916 C CD1 . TRP D 1 123 ? 189.977 201.501 226.143 1 152.27 ? 123 B 1
+ATOM 917 C CD2 . TRP D 1 123 ? 191.092 201.967 224.257 1 152.27 ? 123 B 1
+ATOM 918 N NE1 . TRP D 1 123 ? 189.056 201.636 225.134 1 152.27 ? 123 B 1
+ATOM 919 C CE2 . TRP D 1 123 ? 189.714 201.923 223.967 1 152.27 ? 123 B 1
+ATOM 920 C CE3 . TRP D 1 123 ? 191.99 202.244 223.222 1 152.27 ? 123 B 1
+ATOM 921 C CZ2 . TRP D 1 123 ? 189.213 202.146 222.686 1 152.27 ? 123 B 1
+ATOM 922 C CZ3 . TRP D 1 123 ? 191.491 202.465 221.951 1 152.27 ? 123 B 1
+ATOM 923 C CH2 . TRP D 1 123 ? 190.115 202.414 221.694 1 152.27 ? 123 B 1
+ATOM 924 N N . GLY D 1 124 ? 193.347 198.19 225.243 1 138.74 ? 124 B 1
+ATOM 925 C CA . GLY D 1 124 ? 192.706 196.909 225.008 1 138.74 ? 124 B 1
+ATOM 926 C C . GLY D 1 124 ? 192.141 196.279 226.266 1 138.74 ? 124 B 1
+ATOM 927 O O . GLY D 1 124 ? 191.159 195.532 226.207 1 138.74 ? 124 B 1
+ATOM 928 N N . ALA D 1 125 ? 192.757 196.57 227.411 1 138.47 ? 125 B 1
+ATOM 929 C CA . ALA D 1 125 ? 192.212 196.169 228.702 1 138.47 ? 125 B 1
+ATOM 930 C C . ALA D 1 125 ? 192.416 197.265 229.744 1 138.47 ? 125 B 1
+ATOM 931 O O . ALA D 1 125 ? 192.111 197.07 230.925 1 138.47 ? 125 B 1
+ATOM 932 C CB . ALA D 1 125 ? 192.853 194.862 229.165 1 138.47 ? 125 B 1
+ATOM 933 N N . LEU D 1 126 ? 192.93 198.42 229.315 1 147.15 ? 126 B 1
+ATOM 934 C CA . LEU D 1 126 ? 193.389 199.433 230.264 1 147.15 ? 126 B 1
+ATOM 935 C C . LEU D 1 126 ? 192.226 200.167 230.927 1 147.15 ? 126 B 1
+ATOM 936 O O . LEU D 1 126 ? 192.389 200.745 232.009 1 147.15 ? 126 B 1
+ATOM 937 C CB . LEU D 1 126 ? 194.32 200.421 229.553 1 147.15 ? 126 B 1
+ATOM 938 C CG . LEU D 1 126 ? 194.781 201.711 230.243 1 147.15 ? 126 B 1
+ATOM 939 C CD1 . LEU D 1 126 ? 196.235 201.998 229.901 1 147.15 ? 126 B 1
+ATOM 940 C CD2 . LEU D 1 126 ? 193.906 202.897 229.861 1 147.15 ? 126 B 1
+ATOM 941 N N . ALA D 1 127 ? 191.045 200.151 230.301 1 138.62 ? 127 B 1
+ATOM 942 C CA . ALA D 1 127 ? 189.961 201.032 230.733 1 138.62 ? 127 B 1
+ATOM 943 C C . ALA D 1 127 ? 189.568 200.775 232.184 1 138.62 ? 127 B 1
+ATOM 944 O O . ALA D 1 127 ? 189.549 201.699 233.006 1 138.62 ? 127 B 1
+ATOM 945 C CB . ALA D 1 127 ? 188.753 200.863 229.812 1 138.62 ? 127 B 1
+ATOM 946 N N . ALA D 1 128 ? 189.262 199.523 232.524 1 135.77 ? 128 B 1
+ATOM 947 C CA . ALA D 1 128 ? 188.887 199.214 233.9 1 135.77 ? 128 B 1
+ATOM 948 C C . ALA D 1 128 ? 190.116 199.092 234.791 1 135.77 ? 128 B 1
+ATOM 949 O O . ALA D 1 128 ? 190.01 199.155 236.022 1 135.77 ? 128 B 1
+ATOM 950 C CB . ALA D 1 128 ? 188.057 197.932 233.945 1 135.77 ? 128 B 1
+ATOM 951 N N . GLN D 1 129 ? 191.289 198.9 234.186 1 136.34 ? 129 B 1
+ATOM 952 C CA . GLN D 1 129 ? 192.509 198.704 234.961 1 136.34 ? 129 B 1
+ATOM 953 C C . GLN D 1 129 ? 192.884 199.962 235.737 1 136.34 ? 129 B 1
+ATOM 954 O O . GLN D 1 129 ? 193.252 199.892 236.915 1 136.34 ? 129 B 1
+ATOM 955 C CB . GLN D 1 129 ? 193.643 198.276 234.033 1 136.34 ? 129 B 1
+ATOM 956 C CG . GLN D 1 129 ? 194.536 197.217 234.628 1 136.34 ? 129 B 1
+ATOM 957 C CD . GLN D 1 129 ? 194.082 195.818 234.268 1 136.34 ? 129 B 1
+ATOM 958 O OE1 . GLN D 1 129 ? 193.542 195.584 233.187 1 136.34 ? 129 B 1
+ATOM 959 N NE2 . GLN D 1 129 ? 194.298 194.878 235.176 1 136.34 ? 129 B 1
+ATOM 960 N N . LEU D 1 130 ? 192.798 201.125 235.085 1 134.14 ? 130 B 1
+ATOM 961 C CA . LEU D 1 130 ? 193.093 202.382 235.767 1 134.14 ? 130 B 1
+ATOM 962 C C . LEU D 1 130 ? 192.149 202.6 236.941 1 134.14 ? 130 B 1
+ATOM 963 O O . LEU D 1 130 ? 192.583 202.954 238.048 1 134.14 ? 130 B 1
+ATOM 964 C CB . LEU D 1 130 ? 192.988 203.544 234.779 1 134.14 ? 130 B 1
+ATOM 965 C CG . LEU D 1 130 ? 194.102 203.682 233.739 1 134.14 ? 130 B 1
+ATOM 966 C CD1 . LEU D 1 130 ? 194.019 205.024 233.027 1 134.14 ? 130 B 1
+ATOM 967 C CD2 . LEU D 1 130 ? 195.455 203.508 234.395 1 134.14 ? 130 B 1
+ATOM 968 N N . ALA D 1 131 ? 190.853 202.373 236.719 1 124.55 ? 131 B 1
+ATOM 969 C CA . ALA D 1 131 ? 189.865 202.578 237.77 1 124.55 ? 131 B 1
+ATOM 970 C C . ALA D 1 131 ? 190.128 201.66 238.954 1 124.55 ? 131 B 1
+ATOM 971 O O . ALA D 1 131 ? 190.053 202.084 240.109 1 124.55 ? 131 B 1
+ATOM 972 C CB . ALA D 1 131 ? 188.457 202.354 237.215 1 124.55 ? 131 B 1
+ATOM 973 N N . LEU D 1 132 ? 190.464 200.399 238.688 1 119.8 ? 132 B 1
+ATOM 974 C CA . LEU D 1 132 ? 190.616 199.458 239.792 1 119.8 ? 132 B 1
+ATOM 975 C C . LEU D 1 132 ? 191.951 199.626 240.509 1 119.8 ? 132 B 1
+ATOM 976 O O . LEU D 1 132 ? 192.043 199.359 241.711 1 119.8 ? 132 B 1
+ATOM 977 C CB . LEU D 1 132 ? 190.43 198.024 239.307 1 119.8 ? 132 B 1
+ATOM 978 C CG . LEU D 1 132 ? 188.999 197.524 239.515 1 119.8 ? 132 B 1
+ATOM 979 C CD1 . LEU D 1 132 ? 188.816 197.129 240.972 1 119.8 ? 132 B 1
+ATOM 980 C CD2 . LEU D 1 132 ? 187.942 198.538 239.096 1 119.8 ? 132 B 1
+ATOM 981 N N . LEU D 1 133 ? 192.997 200.079 239.811 1 113.88 ? 133 B 1
+ATOM 982 C CA . LEU D 1 133 ? 194.233 200.389 240.528 1 113.88 ? 133 B 1
+ATOM 983 C C . LEU D 1 133 ? 194.05 201.619 241.412 1 113.88 ? 133 B 1
+ATOM 984 O O . LEU D 1 133 ? 194.516 201.646 242.56 1 113.88 ? 133 B 1
+ATOM 985 C CB . LEU D 1 133 ? 195.403 200.568 239.557 1 113.88 ? 133 B 1
+ATOM 986 C CG . LEU D 1 133 ? 195.448 201.697 238.531 1 113.88 ? 133 B 1
+ATOM 987 C CD1 . LEU D 1 133 ? 196.176 202.907 239.091 1 113.88 ? 133 B 1
+ATOM 988 C CD2 . LEU D 1 133 ? 196.126 201.212 237.265 1 113.88 ? 133 B 1
+ATOM 989 N N . GLY D 1 134 ? 193.341 202.634 240.91 1 112.14 ? 134 B 1
+ATOM 990 C CA . GLY D 1 134 ? 192.981 203.75 241.769 1 112.14 ? 134 B 1
+ATOM 991 C C . GLY D 1 134 ? 192.12 203.318 242.941 1 112.14 ? 134 B 1
+ATOM 992 O O . GLY D 1 134 ? 192.275 203.807 244.059 1 112.14 ? 134 B 1
+ATOM 993 N N . LEU D 1 135 ? 191.203 202.38 242.697 1 110.55 ? 135 B 1
+ATOM 994 C CA . LEU D 1 135 ? 190.318 201.893 243.749 1 110.55 ? 135 B 1
+ATOM 995 C C . LEU D 1 135 ? 191.095 201.133 244.817 1 110.55 ? 135 B 1
+ATOM 996 O O . LEU D 1 135 ? 190.822 201.269 246.017 1 110.55 ? 135 B 1
+ATOM 997 C CB . LEU D 1 135 ? 189.241 201.011 243.12 1 110.55 ? 135 B 1
+ATOM 998 C CG . LEU D 1 135 ? 188.096 200.484 243.972 1 110.55 ? 135 B 1
+ATOM 999 C CD1 . LEU D 1 135 ? 187.569 201.581 244.869 1 110.55 ? 135 B 1
+ATOM 1000 C CD2 . LEU D 1 135 ? 187.002 199.98 243.061 1 110.55 ? 135 B 1
+ATOM 1001 N N . GLY D 1 136 ? 192.064 200.318 244.395 1 119.86 ? 136 B 1
+ATOM 1002 C CA . GLY D 1 136 ? 192.905 199.617 245.35 1 119.86 ? 136 B 1
+ATOM 1003 C C . GLY D 1 136 ? 193.775 200.563 246.151 1 119.86 ? 136 B 1
+ATOM 1004 O O . GLY D 1 136 ? 194.045 200.331 247.332 1 119.86 ? 136 B 1
+ATOM 1005 N N . LEU D 1 137 ? 194.237 201.643 245.514 1 117.55 ? 137 B 1
+ATOM 1006 C CA . LEU D 1 137 ? 194.888 202.705 246.274 1 117.55 ? 137 B 1
+ATOM 1007 C C . LEU D 1 137 ? 193.919 203.333 247.268 1 117.55 ? 137 B 1
+ATOM 1008 O O . LEU D 1 137 ? 194.301 203.668 248.395 1 117.55 ? 137 B 1
+ATOM 1009 C CB . LEU D 1 137 ? 195.453 203.767 245.332 1 117.55 ? 137 B 1
+ATOM 1010 C CG . LEU D 1 137 ? 196.977 203.83 245.231 1 117.55 ? 137 B 1
+ATOM 1011 C CD1 . LEU D 1 137 ? 197.414 205.045 244.433 1 117.55 ? 137 B 1
+ATOM 1012 C CD2 . LEU D 1 137 ? 197.602 203.844 246.613 1 117.55 ? 137 B 1
+ATOM 1013 N N . LEU D 1 138 ? 192.659 203.5 246.861 1 105.21 ? 138 B 1
+ATOM 1014 C CA . LEU D 1 138 ? 191.654 204.099 247.732 1 105.21 ? 138 B 1
+ATOM 1015 C C . LEU D 1 138 ? 191.407 203.255 248.975 1 105.21 ? 138 B 1
+ATOM 1016 O O . LEU D 1 138 ? 191.246 203.803 250.072 1 105.21 ? 138 B 1
+ATOM 1017 C CB . LEU D 1 138 ? 190.347 204.303 246.962 1 105.21 ? 138 B 1
+ATOM 1018 C CG . LEU D 1 138 ? 189.088 204.547 247.795 1 105.21 ? 138 B 1
+ATOM 1019 C CD1 . LEU D 1 138 ? 189.181 205.874 248.526 1 105.21 ? 138 B 1
+ATOM 1020 C CD2 . LEU D 1 138 ? 187.848 204.506 246.925 1 105.21 ? 138 B 1
+ATOM 1021 N N . HIS D 1 139 ? 191.358 201.931 248.828 1 95.25 ? 139 B 1
+ATOM 1022 C CA . HIS D 1 139 ? 191.172 201.077 249.996 1 95.25 ? 139 B 1
+ATOM 1023 C C . HIS D 1 139 ? 192.329 201.243 250.972 1 95.25 ? 139 B 1
+ATOM 1024 O O . HIS D 1 139 ? 192.148 201.759 252.079 1 95.25 ? 139 B 1
+ATOM 1025 C CB . HIS D 1 139 ? 191.053 199.606 249.593 1 95.25 ? 139 B 1
+ATOM 1026 C CG . HIS D 1 139 ? 190.154 199.364 248.423 1 95.25 ? 139 B 1
+ATOM 1027 N ND1 . HIS D 1 139 ? 190.486 198.505 247.399 1 95.25 ? 139 B 1
+ATOM 1028 C CD2 . HIS D 1 139 ? 188.937 199.866 248.113 1 95.25 ? 139 B 1
+ATOM 1029 C CE1 . HIS D 1 139 ? 189.509 198.485 246.51 1 95.25 ? 139 B 1
+ATOM 1030 N NE2 . HIS D 1 139 ? 188.556 199.299 246.922 1 95.25 ? 139 B 1
+ATOM 1031 N N . ALA D 1 140 ? 193.524 200.84 250.547 1 103.47 ? 140 B 1
+ATOM 1032 C CA . ALA D 1 140 ? 194.722 200.89 251.379 1 103.47 ? 140 B 1
+ATOM 1033 C C . ALA D 1 140 ? 195.947 200.527 250.549 1 103.47 ? 140 B 1
+ATOM 1034 O O . ALA D 1 140 ? 195.844 199.803 249.559 1 103.47 ? 140 B 1
+ATOM 1035 C CB . ALA D 1 140 ? 194.594 199.952 252.573 1 103.47 ? 140 B 1
+
+loop_
+_atom_site_anisotrop.id
+_atom_site_anisotrop.type_symbol
+_atom_site_anisotrop.U[1][1]
+_atom_site_anisotrop.U[2][2]
+_atom_site_anisotrop.U[3][3]
+_atom_site_anisotrop.U[1][2]
+_atom_site_anisotrop.U[1][3]
+_atom_site_anisotrop.U[2][3]
+1 N 1.7118 1.7118 1.7118 0 0 0
+2 C 1.7118 1.7118 1.7118 0 0 0
+3 C 1.7118 1.7118 1.7118 0 0 0
+4 O 1.7118 1.7118 1.7118 0 0 0
+5 C 1.7118 1.7118 1.7118 0 0 0
+6 S 1.7118 1.7118 1.7118 0 0 0
+7 N 1.5283 1.5283 1.5283 0 0 0
+8 C 1.5283 1.5283 1.5283 0 0 0
+9 C 1.5283 1.5283 1.5283 0 0 0
+10 O 1.5283 1.5283 1.5283 0 0 0
+11 C 1.5283 1.5283 1.5283 0 0 0
+12 C 1.5283 1.5283 1.5283 0 0 0
+13 C 1.5283 1.5283 1.5283 0 0 0
+14 N 1.4511 1.4511 1.4511 0 0 0
+15 C 1.4511 1.4511 1.4511 0 0 0
+16 C 1.4511 1.4511 1.4511 0 0 0
+17 O 1.4511 1.4511 1.4511 0 0 0
+18 C 1.4511 1.4511 1.4511 0 0 0
+19 N 1.3912 1.3912 1.3912 0 0 0
+20 C 1.3912 1.3912 1.3912 0 0 0
+21 C 1.3912 1.3912 1.3912 0 0 0
+22 O 1.3912 1.3912 1.3912 0 0 0
+23 C 1.3912 1.3912 1.3912 0 0 0
+24 C 1.3912 1.3912 1.3912 0 0 0
+25 C 1.3912 1.3912 1.3912 0 0 0
+26 N 1.5114 1.5114 1.5114 0 0 0
+27 C 1.5114 1.5114 1.5114 0 0 0
+28 C 1.5114 1.5114 1.5114 0 0 0
+29 O 1.5114 1.5114 1.5114 0 0 0
+30 C 1.5114 1.5114 1.5114 0 0 0
+31 S 1.5114 1.5114 1.5114 0 0 0
+32 N 1.2917 1.2917 1.2917 0 0 0
+33 C 1.2917 1.2917 1.2917 0 0 0
+34 C 1.2917 1.2917 1.2917 0 0 0
+35 O 1.2917 1.2917 1.2917 0 0 0
+36 C 1.2917 1.2917 1.2917 0 0 0
+37 O 1.2917 1.2917 1.2917 0 0 0
+38 N 1.3168 1.3168 1.3168 0 0 0
+39 C 1.3168 1.3168 1.3168 0 0 0
+40 C 1.3168 1.3168 1.3168 0 0 0
+41 O 1.3168 1.3168 1.3168 0 0 0
+42 C 1.3168 1.3168 1.3168 0 0 0
+43 S 1.3168 1.3168 1.3168 0 0 0
+44 N 1.1985 1.1985 1.1985 0 0 0
+45 C 1.1985 1.1985 1.1985 0 0 0
+46 C 1.1985 1.1985 1.1985 0 0 0
+47 O 1.1985 1.1985 1.1985 0 0 0
+48 C 1.1985 1.1985 1.1985 0 0 0
+49 N 1.168 1.168 1.168 0 0 0
+50 C 1.168 1.168 1.168 0 0 0
+51 C 1.168 1.168 1.168 0 0 0
+52 O 1.168 1.168 1.168 0 0 0
+53 N 1.1372 1.1372 1.1372 0 0 0
+54 C 1.1372 1.1372 1.1372 0 0 0
+55 C 1.1372 1.1372 1.1372 0 0 0
+56 O 1.1372 1.1372 1.1372 0 0 0
+57 C 1.1372 1.1372 1.1372 0 0 0
+58 O 1.1372 1.1372 1.1372 0 0 0
+59 C 1.1372 1.1372 1.1372 0 0 0
+60 N 1.0616 1.0616 1.0616 0 0 0
+61 C 1.0616 1.0616 1.0616 0 0 0
+62 C 1.0616 1.0616 1.0616 0 0 0
+63 O 1.0616 1.0616 1.0616 0 0 0
+64 C 1.0616 1.0616 1.0616 0 0 0
+65 C 1.0616 1.0616 1.0616 0 0 0
+66 C 1.0616 1.0616 1.0616 0 0 0
+67 C 1.0616 1.0616 1.0616 0 0 0
+68 N 1.0344 1.0344 1.0344 0 0 0
+69 C 1.0344 1.0344 1.0344 0 0 0
+70 C 1.0344 1.0344 1.0344 0 0 0
+71 O 1.0344 1.0344 1.0344 0 0 0
+72 C 1.0344 1.0344 1.0344 0 0 0
+73 C 1.0344 1.0344 1.0344 0 0 0
+74 C 1.0344 1.0344 1.0344 0 0 0
+75 N 1.1138 1.1138 1.1138 0 0 0
+76 C 1.1138 1.1138 1.1138 0 0 0
+77 C 1.1138 1.1138 1.1138 0 0 0
+78 O 1.1138 1.1138 1.1138 0 0 0
+79 C 1.1138 1.1138 1.1138 0 0 0
+80 C 1.1138 1.1138 1.1138 0 0 0
+81 O 1.1138 1.1138 1.1138 0 0 0
+82 O 1.1138 1.1138 1.1138 0 0 0
+83 N 1.1653 1.1653 1.1653 0 0 0
+84 C 1.1653 1.1653 1.1653 0 0 0
+85 C 1.1653 1.1653 1.1653 0 0 0
+86 O 1.1653 1.1653 1.1653 0 0 0
+87 C 1.1653 1.1653 1.1653 0 0 0
+88 S 1.1653 1.1653 1.1653 0 0 0
+89 N 0.9838 0.9838 0.9838 0 0 0
+90 C 0.9838 0.9838 0.9838 0 0 0
+91 C 0.9838 0.9838 0.9838 0 0 0
+92 O 0.9838 0.9838 0.9838 0 0 0
+93 N 1.0248 1.0248 1.0248 0 0 0
+94 C 1.0248 1.0248 1.0248 0 0 0
+95 C 1.0248 1.0248 1.0248 0 0 0
+96 O 1.0248 1.0248 1.0248 0 0 0
+97 C 1.0248 1.0248 1.0248 0 0 0
+98 C 1.0248 1.0248 1.0248 0 0 0
+99 C 1.0248 1.0248 1.0248 0 0 0
+100 N 1.0248 1.0248 1.0248 0 0 0
+101 C 1.0248 1.0248 1.0248 0 0 0
+102 N 1.0248 1.0248 1.0248 0 0 0
+103 N 1.0248 1.0248 1.0248 0 0 0
+104 N 0.9968 0.9968 0.9968 0 0 0
+105 C 0.9968 0.9968 0.9968 0 0 0
+106 C 0.9968 0.9968 0.9968 0 0 0
+107 O 0.9968 0.9968 0.9968 0 0 0
+108 C 0.9968 0.9968 0.9968 0 0 0
+109 C 0.9968 0.9968 0.9968 0 0 0
+110 C 0.9968 0.9968 0.9968 0 0 0
+111 N 0.9968 0.9968 0.9968 0 0 0
+112 C 0.9968 0.9968 0.9968 0 0 0
+113 N 0.9968 0.9968 0.9968 0 0 0
+114 N 0.9968 0.9968 0.9968 0 0 0
+115 N 0.9939 0.9939 0.9939 0 0 0
+116 C 0.9939 0.9939 0.9939 0 0 0
+117 C 0.9939 0.9939 0.9939 0 0 0
+118 O 0.9939 0.9939 0.9939 0 0 0
+119 N 1.0122 1.0122 1.0122 0 0 0
+120 C 1.0122 1.0122 1.0122 0 0 0
+121 C 1.0122 1.0122 1.0122 0 0 0
+122 O 1.0122 1.0122 1.0122 0 0 0
+123 C 1.0122 1.0122 1.0122 0 0 0
+124 C 1.0122 1.0122 1.0122 0 0 0
+125 C 1.0122 1.0122 1.0122 0 0 0
+126 C 1.0122 1.0122 1.0122 0 0 0
+127 N 0.8899 0.8899 0.8899 0 0 0
+128 C 0.8899 0.8899 0.8899 0 0 0
+129 C 0.8899 0.8899 0.8899 0 0 0
+130 O 0.8899 0.8899 0.8899 0 0 0
+131 C 0.8899 0.8899 0.8899 0 0 0
+132 O 0.8899 0.8899 0.8899 0 0 0
+133 C 0.8899 0.8899 0.8899 0 0 0
+219 N 1.0507 1.0507 1.0507 0 0 0
+220 C 1.0507 1.0507 1.0507 0 0 0
+221 C 1.0507 1.0507 1.0507 0 0 0
+222 O 1.0507 1.0507 1.0507 0 0 0
+223 C 1.0507 1.0507 1.0507 0 0 0
+224 O 1.0507 1.0507 1.0507 0 0 0
+225 C 1.0507 1.0507 1.0507 0 0 0
+226 N 0.956 0.956 0.956 0 0 0
+227 C 0.956 0.956 0.956 0 0 0
+228 C 0.956 0.956 0.956 0 0 0
+229 O 0.956 0.956 0.956 0 0 0
+230 C 0.956 0.956 0.956 0 0 0
+231 O 0.956 0.956 0.956 0 0 0
+232 C 0.956 0.956 0.956 0 0 0
+233 N 1.0246 1.0246 1.0246 0 0 0
+234 C 1.0246 1.0246 1.0246 0 0 0
+235 C 1.0246 1.0246 1.0246 0 0 0
+236 O 1.0246 1.0246 1.0246 0 0 0
+237 C 1.0246 1.0246 1.0246 0 0 0
+238 C 1.0246 1.0246 1.0246 0 0 0
+239 C 1.0246 1.0246 1.0246 0 0 0
+240 O 1.0246 1.0246 1.0246 0 0 0
+241 O 1.0246 1.0246 1.0246 0 0 0
+242 N 0.8899 0.8899 0.8899 0 0 0
+243 C 0.8899 0.8899 0.8899 0 0 0
+244 C 0.8899 0.8899 0.8899 0 0 0
+245 O 0.8899 0.8899 0.8899 0 0 0
+246 C 0.8899 0.8899 0.8899 0 0 0
+247 C 0.8899 0.8899 0.8899 0 0 0
+248 C 0.8899 0.8899 0.8899 0 0 0
+249 C 0.8899 0.8899 0.8899 0 0 0
+250 N 0.8899 0.8899 0.8899 0 0 0
+251 C 0.8899 0.8899 0.8899 0 0 0
+252 C 0.8899 0.8899 0.8899 0 0 0
+253 O 0.8899 0.8899 0.8899 0 0 0
+254 C 0.8899 0.8899 0.8899 0 0 0
+255 C 0.8899 0.8899 0.8899 0 0 0
+256 C 0.8899 0.8899 0.8899 0 0 0
+257 N 0.8899 0.8899 0.8899 0 0 0
+258 C 0.8899 0.8899 0.8899 0 0 0
+259 C 0.8899 0.8899 0.8899 0 0 0
+260 O 0.8899 0.8899 0.8899 0 0 0
+261 C 0.8899 0.8899 0.8899 0 0 0
+262 C 0.8899 0.8899 0.8899 0 0 0
+263 C 0.8899 0.8899 0.8899 0 0 0
+264 C 0.8899 0.8899 0.8899 0 0 0
+265 N 0.8899 0.8899 0.8899 0 0 0
+266 C 0.8899 0.8899 0.8899 0 0 0
+267 C 0.8899 0.8899 0.8899 0 0 0
+268 O 0.8899 0.8899 0.8899 0 0 0
+269 C 0.8899 0.8899 0.8899 0 0 0
+270 O 0.8899 0.8899 0.8899 0 0 0
+271 C 0.8899 0.8899 0.8899 0 0 0
+272 N 0.8899 0.8899 0.8899 0 0 0
+273 C 0.8899 0.8899 0.8899 0 0 0
+274 C 0.8899 0.8899 0.8899 0 0 0
+275 O 0.8899 0.8899 0.8899 0 0 0
+276 N 0.8899 0.8899 0.8899 0 0 0
+277 C 0.8899 0.8899 0.8899 0 0 0
+278 C 0.8899 0.8899 0.8899 0 0 0
+279 O 0.8899 0.8899 0.8899 0 0 0
+280 C 0.8899 0.8899 0.8899 0 0 0
+281 C 0.8899 0.8899 0.8899 0 0 0
+282 O 0.8899 0.8899 0.8899 0 0 0
+283 N 0.8899 0.8899 0.8899 0 0 0
+284 N 1.0014 1.0014 1.0014 0 0 0
+285 C 1.0014 1.0014 1.0014 0 0 0
+286 C 1.0014 1.0014 1.0014 0 0 0
+287 O 1.0014 1.0014 1.0014 0 0 0
+288 C 1.0014 1.0014 1.0014 0 0 0
+289 C 1.0014 1.0014 1.0014 0 0 0
+290 O 1.0014 1.0014 1.0014 0 0 0
+291 N 1.0014 1.0014 1.0014 0 0 0
+292 N 0.8899 0.8899 0.8899 0 0 0
+293 C 0.8899 0.8899 0.8899 0 0 0
+294 C 0.8899 0.8899 0.8899 0 0 0
+295 O 0.8899 0.8899 0.8899 0 0 0
+296 C 0.8899 0.8899 0.8899 0 0 0
+297 C 0.8899 0.8899 0.8899 0 0 0
+298 C 0.8899 0.8899 0.8899 0 0 0
+299 C 0.8899 0.8899 0.8899 0 0 0
+300 N 0.8899 0.8899 0.8899 0 0 0
+301 C 0.8899 0.8899 0.8899 0 0 0
+302 C 0.8899 0.8899 0.8899 0 0 0
+303 O 0.8899 0.8899 0.8899 0 0 0
+304 C 0.8899 0.8899 0.8899 0 0 0
+305 O 0.8899 0.8899 0.8899 0 0 0
+306 C 0.8899 0.8899 0.8899 0 0 0
+307 N 0.8899 0.8899 0.8899 0 0 0
+308 C 0.8899 0.8899 0.8899 0 0 0
+309 C 0.8899 0.8899 0.8899 0 0 0
+310 O 0.8899 0.8899 0.8899 0 0 0
+312 N 0.8899 0.8899 0.8899 0 0 0
+313 C 0.8899 0.8899 0.8899 0 0 0
+314 C 0.8899 0.8899 0.8899 0 0 0
+315 O 0.8899 0.8899 0.8899 0 0 0
+320 N 0.8899 0.8899 0.8899 0 0 0
+321 C 0.8899 0.8899 0.8899 0 0 0
+322 C 0.8899 0.8899 0.8899 0 0 0
+323 O 0.8899 0.8899 0.8899 0 0 0
+324 C 0.8899 0.8899 0.8899 0 0 0
+325 C 0.8899 0.8899 0.8899 0 0 0
+326 C 0.8899 0.8899 0.8899 0 0 0
+327 N 0.8899 0.8899 0.8899 0 0 0
+328 C 0.8899 0.8899 0.8899 0 0 0
+329 C 0.8899 0.8899 0.8899 0 0 0
+330 O 0.8899 0.8899 0.8899 0 0 0
+331 C 0.8899 0.8899 0.8899 0 0 0
+332 C 0.8899 0.8899 0.8899 0 0 0
+333 C 0.8899 0.8899 0.8899 0 0 0
+334 N 0.8899 0.8899 0.8899 0 0 0
+335 C 0.8899 0.8899 0.8899 0 0 0
+336 C 0.8899 0.8899 0.8899 0 0 0
+337 O 0.8899 0.8899 0.8899 0 0 0
+338 N 0.8899 0.8899 0.8899 0 0 0
+339 C 0.8899 0.8899 0.8899 0 0 0
+340 C 0.8899 0.8899 0.8899 0 0 0
+341 O 0.8899 0.8899 0.8899 0 0 0
+346 N 0.8923 0.8923 0.8923 0 0 0
+347 C 0.8923 0.8923 0.8923 0 0 0
+348 C 0.8923 0.8923 0.8923 0 0 0
+349 O 0.8923 0.8923 0.8923 0 0 0
+354 N 0.915 0.915 0.915 0 0 0
+355 C 0.915 0.915 0.915 0 0 0
+356 C 0.915 0.915 0.915 0 0 0
+357 O 0.915 0.915 0.915 0 0 0
+358 C 0.915 0.915 0.915 0 0 0
+359 C 0.915 0.915 0.915 0 0 0
+360 O 0.915 0.915 0.915 0 0 0
+361 O 0.915 0.915 0.915 0 0 0
+362 N 0.8899 0.8899 0.8899 0 0 0
+363 C 0.8899 0.8899 0.8899 0 0 0
+364 C 0.8899 0.8899 0.8899 0 0 0
+365 O 0.8899 0.8899 0.8899 0 0 0
+367 N 0.9285 0.9285 0.9285 0 0 0
+368 C 0.9285 0.9285 0.9285 0 0 0
+369 C 0.9285 0.9285 0.9285 0 0 0
+370 O 0.9285 0.9285 0.9285 0 0 0
+371 C 0.9285 0.9285 0.9285 0 0 0
+372 C 0.9285 0.9285 0.9285 0 0 0
+373 C 0.9285 0.9285 0.9285 0 0 0
+374 C 0.9285 0.9285 0.9285 0 0 0
+375 N 0.8899 0.8899 0.8899 0 0 0
+376 C 0.8899 0.8899 0.8899 0 0 0
+377 C 0.8899 0.8899 0.8899 0 0 0
+378 O 0.8899 0.8899 0.8899 0 0 0
+379 C 0.8899 0.8899 0.8899 0 0 0
+380 C 0.8899 0.8899 0.8899 0 0 0
+381 C 0.8899 0.8899 0.8899 0 0 0
+382 N 0.9075 0.9075 0.9075 0 0 0
+383 C 0.9075 0.9075 0.9075 0 0 0
+384 C 0.9075 0.9075 0.9075 0 0 0
+385 O 0.9075 0.9075 0.9075 0 0 0
+387 N 0.8899 0.8899 0.8899 0 0 0
+388 C 0.8899 0.8899 0.8899 0 0 0
+389 C 0.8899 0.8899 0.8899 0 0 0
+390 O 0.8899 0.8899 0.8899 0 0 0
+391 C 0.8899 0.8899 0.8899 0 0 0
+392 C 0.8899 0.8899 0.8899 0 0 0
+393 C 0.8899 0.8899 0.8899 0 0 0
+394 C 0.8899 0.8899 0.8899 0 0 0
+395 N 0.8899 0.8899 0.8899 0 0 0
+396 C 0.8899 0.8899 0.8899 0 0 0
+397 C 0.8899 0.8899 0.8899 0 0 0
+398 O 0.8899 0.8899 0.8899 0 0 0
+399 C 0.8899 0.8899 0.8899 0 0 0
+400 C 0.8899 0.8899 0.8899 0 0 0
+401 C 0.8899 0.8899 0.8899 0 0 0
+402 N 0.8899 0.8899 0.8899 0 0 0
+403 C 0.8899 0.8899 0.8899 0 0 0
+404 N 0.8899 0.8899 0.8899 0 0 0
+405 N 0.8899 0.8899 0.8899 0 0 0
+406 N 0.8899 0.8899 0.8899 0 0 0
+407 C 0.8899 0.8899 0.8899 0 0 0
+408 C 0.8899 0.8899 0.8899 0 0 0
+409 O 0.8899 0.8899 0.8899 0 0 0
+410 C 0.8899 0.8899 0.8899 0 0 0
+411 O 0.8899 0.8899 0.8899 0 0 0
+412 C 0.8899 0.8899 0.8899 0 0 0
+413 N 0.8899 0.8899 0.8899 0 0 0
+414 C 0.8899 0.8899 0.8899 0 0 0
+415 C 0.8899 0.8899 0.8899 0 0 0
+416 O 0.8899 0.8899 0.8899 0 0 0
+417 C 0.8899 0.8899 0.8899 0 0 0
+418 N 0.8899 0.8899 0.8899 0 0 0
+419 C 0.8899 0.8899 0.8899 0 0 0
+420 C 0.8899 0.8899 0.8899 0 0 0
+421 O 0.8899 0.8899 0.8899 0 0 0
+422 C 0.8899 0.8899 0.8899 0 0 0
+423 C 0.8899 0.8899 0.8899 0 0 0
+424 N 0.8899 0.8899 0.8899 0 0 0
+425 C 0.8899 0.8899 0.8899 0 0 0
+426 C 0.8899 0.8899 0.8899 0 0 0
+427 N 0.8899 0.8899 0.8899 0 0 0
+428 N 0.8899 0.8899 0.8899 0 0 0
+429 C 0.8899 0.8899 0.8899 0 0 0
+430 C 0.8899 0.8899 0.8899 0 0 0
+431 O 0.8899 0.8899 0.8899 0 0 0
+432 C 0.8899 0.8899 0.8899 0 0 0
+433 C 0.8899 0.8899 0.8899 0 0 0
+434 C 0.8899 0.8899 0.8899 0 0 0
+435 C 0.8899 0.8899 0.8899 0 0 0
+436 N 0.8899 0.8899 0.8899 0 0 0
+437 C 0.8899 0.8899 0.8899 0 0 0
+438 C 0.8899 0.8899 0.8899 0 0 0
+439 O 0.8899 0.8899 0.8899 0 0 0
+440 N 0.8899 0.8899 0.8899 0 0 0
+441 C 0.8899 0.8899 0.8899 0 0 0
+442 C 0.8899 0.8899 0.8899 0 0 0
+443 O 0.8899 0.8899 0.8899 0 0 0
+444 C 0.8899 0.8899 0.8899 0 0 0
+445 N 0.8899 0.8899 0.8899 0 0 0
+446 C 0.8899 0.8899 0.8899 0 0 0
+447 C 0.8899 0.8899 0.8899 0 0 0
+448 O 0.8899 0.8899 0.8899 0 0 0
+449 C 0.8899 0.8899 0.8899 0 0 0
+450 C 0.8899 0.8899 0.8899 0 0 0
+451 O 0.8899 0.8899 0.8899 0 0 0
+452 N 0.8899 0.8899 0.8899 0 0 0
+453 N 0.8899 0.8899 0.8899 0 0 0
+454 C 0.8899 0.8899 0.8899 0 0 0
+455 C 0.8899 0.8899 0.8899 0 0 0
+456 O 0.8899 0.8899 0.8899 0 0 0
+457 C 0.8899 0.8899 0.8899 0 0 0
+458 C 0.8899 0.8899 0.8899 0 0 0
+459 C 0.8899 0.8899 0.8899 0 0 0
+460 N 0.8899 0.8899 0.8899 0 0 0
+461 C 0.8899 0.8899 0.8899 0 0 0
+462 C 0.8899 0.8899 0.8899 0 0 0
+463 O 0.8899 0.8899 0.8899 0 0 0
+464 C 0.8899 0.8899 0.8899 0 0 0
+465 C 0.8899 0.8899 0.8899 0 0 0
+466 C 0.8899 0.8899 0.8899 0 0 0
+467 C 0.8899 0.8899 0.8899 0 0 0
+468 N 0.8899 0.8899 0.8899 0 0 0
+469 C 0.8899 0.8899 0.8899 0 0 0
+470 C 0.8899 0.8899 0.8899 0 0 0
+471 C 0.8899 0.8899 0.8899 0 0 0
+472 C 0.8899 0.8899 0.8899 0 0 0
+473 C 0.8899 0.8899 0.8899 0 0 0
+474 N 0.8899 0.8899 0.8899 0 0 0
+475 C 0.8899 0.8899 0.8899 0 0 0
+476 C 0.8899 0.8899 0.8899 0 0 0
+477 O 0.8899 0.8899 0.8899 0 0 0
+478 C 0.8899 0.8899 0.8899 0 0 0
+479 C 0.8899 0.8899 0.8899 0 0 0
+480 C 0.8899 0.8899 0.8899 0 0 0
+481 N 0.8899 0.8899 0.8899 0 0 0
+482 C 0.8899 0.8899 0.8899 0 0 0
+483 N 0.8899 0.8899 0.8899 0 0 0
+484 N 0.8899 0.8899 0.8899 0 0 0
+485 N 0.9128 0.9128 0.9128 0 0 0
+486 C 0.9128 0.9128 0.9128 0 0 0
+487 C 0.9128 0.9128 0.9128 0 0 0
+488 O 0.9128 0.9128 0.9128 0 0 0
+489 C 0.9128 0.9128 0.9128 0 0 0
+490 S 0.9128 0.9128 0.9128 0 0 0
+491 N 0.8899 0.8899 0.8899 0 0 0
+492 C 0.8899 0.8899 0.8899 0 0 0
+493 C 0.8899 0.8899 0.8899 0 0 0
+494 O 0.8899 0.8899 0.8899 0 0 0
+495 C 0.8899 0.8899 0.8899 0 0 0
+496 C 0.8899 0.8899 0.8899 0 0 0
+497 O 0.8899 0.8899 0.8899 0 0 0
+498 O 0.8899 0.8899 0.8899 0 0 0
+499 N 0.8899 0.8899 0.8899 0 0 0
+500 C 0.8899 0.8899 0.8899 0 0 0
+501 C 0.8899 0.8899 0.8899 0 0 0
+502 O 0.8899 0.8899 0.8899 0 0 0
+503 C 0.8899 0.8899 0.8899 0 0 0
+504 S 0.8899 0.8899 0.8899 0 0 0
+505 N 0.8899 0.8899 0.8899 0 0 0
+506 C 0.8899 0.8899 0.8899 0 0 0
+507 C 0.8899 0.8899 0.8899 0 0 0
+508 O 0.8899 0.8899 0.8899 0 0 0
+516 N 0.8899 0.8899 0.8899 0 0 0
+517 C 0.8899 0.8899 0.8899 0 0 0
+518 C 0.8899 0.8899 0.8899 0 0 0
+519 O 0.8899 0.8899 0.8899 0 0 0
+520 C 0.8899 0.8899 0.8899 0 0 0
+521 C 0.8899 0.8899 0.8899 0 0 0
+522 C 0.8899 0.8899 0.8899 0 0 0
+523 C 0.8899 0.8899 0.8899 0 0 0
+524 N 0.8899 0.8899 0.8899 0 0 0
+525 C 0.8899 0.8899 0.8899 0 0 0
+526 C 0.8899 0.8899 0.8899 0 0 0
+527 O 0.8899 0.8899 0.8899 0 0 0
+531 N 0.8899 0.8899 0.8899 0 0 0
+532 C 0.8899 0.8899 0.8899 0 0 0
+533 C 0.8899 0.8899 0.8899 0 0 0
+534 O 0.8899 0.8899 0.8899 0 0 0
+538 N 0.8899 0.8899 0.8899 0 0 0
+539 C 0.8899 0.8899 0.8899 0 0 0
+540 C 0.8899 0.8899 0.8899 0 0 0
+541 O 0.8899 0.8899 0.8899 0 0 0
+542 C 0.8899 0.8899 0.8899 0 0 0
+543 C 0.8899 0.8899 0.8899 0 0 0
+544 C 0.8899 0.8899 0.8899 0 0 0
+545 C 0.8899 0.8899 0.8899 0 0 0
+546 N 0.8899 0.8899 0.8899 0 0 0
+547 C 0.8899 0.8899 0.8899 0 0 0
+548 C 0.8899 0.8899 0.8899 0 0 0
+549 O 0.8899 0.8899 0.8899 0 0 0
+550 C 0.8899 0.8899 0.8899 0 0 0
+551 C 0.8899 0.8899 0.8899 0 0 0
+552 C 0.8899 0.8899 0.8899 0 0 0
+553 N 0.8899 0.8899 0.8899 0 0 0
+554 C 0.8899 0.8899 0.8899 0 0 0
+555 N 0.8899 0.8899 0.8899 0 0 0
+556 N 0.8899 0.8899 0.8899 0 0 0
+557 N 0.8899 0.8899 0.8899 0 0 0
+558 C 0.8899 0.8899 0.8899 0 0 0
+559 C 0.8899 0.8899 0.8899 0 0 0
+560 O 0.8899 0.8899 0.8899 0 0 0
+562 N 0.8899 0.8899 0.8899 0 0 0
+563 C 0.8899 0.8899 0.8899 0 0 0
+564 C 0.8899 0.8899 0.8899 0 0 0
+565 O 0.8899 0.8899 0.8899 0 0 0
+566 C 0.8899 0.8899 0.8899 0 0 0
+567 C 0.8899 0.8899 0.8899 0 0 0
+568 C 0.8899 0.8899 0.8899 0 0 0
+569 C 0.8899 0.8899 0.8899 0 0 0
+570 N 0.8899 0.8899 0.8899 0 0 0
+571 C 0.8899 0.8899 0.8899 0 0 0
+572 C 0.8899 0.8899 0.8899 0 0 0
+573 C 0.8899 0.8899 0.8899 0 0 0
+574 C 0.8899 0.8899 0.8899 0 0 0
+575 C 0.8899 0.8899 0.8899 0 0 0
+576 N 0.8899 0.8899 0.8899 0 0 0
+577 C 0.8899 0.8899 0.8899 0 0 0
+578 C 0.8899 0.8899 0.8899 0 0 0
+579 O 0.8899 0.8899 0.8899 0 0 0
+580 C 0.8899 0.8899 0.8899 0 0 0
+581 C 0.8899 0.8899 0.8899 0 0 0
+582 C 0.8899 0.8899 0.8899 0 0 0
+583 C 0.8899 0.8899 0.8899 0 0 0
+584 N 0.8899 0.8899 0.8899 0 0 0
+585 C 0.8899 0.8899 0.8899 0 0 0
+586 C 0.8899 0.8899 0.8899 0 0 0
+587 O 0.8899 0.8899 0.8899 0 0 0
+589 N 0.8899 0.8899 0.8899 0 0 0
+590 C 0.8899 0.8899 0.8899 0 0 0
+591 C 0.8899 0.8899 0.8899 0 0 0
+592 O 0.8899 0.8899 0.8899 0 0 0
+593 N 0.8899 0.8899 0.8899 0 0 0
+594 C 0.8899 0.8899 0.8899 0 0 0
+595 C 0.8899 0.8899 0.8899 0 0 0
+596 O 0.8899 0.8899 0.8899 0 0 0
+597 C 0.8899 0.8899 0.8899 0 0 0
+598 C 0.8899 0.8899 0.8899 0 0 0
+599 C 0.8899 0.8899 0.8899 0 0 0
+600 N 0.8899 0.8899 0.8899 0 0 0
+601 C 0.8899 0.8899 0.8899 0 0 0
+602 N 0.8899 0.8899 0.8899 0 0 0
+603 N 0.8899 0.8899 0.8899 0 0 0
+604 N 0.8899 0.8899 0.8899 0 0 0
+605 C 0.8899 0.8899 0.8899 0 0 0
+606 C 0.8899 0.8899 0.8899 0 0 0
+607 O 0.8899 0.8899 0.8899 0 0 0
+608 C 0.8899 0.8899 0.8899 0 0 0
+609 C 0.8899 0.8899 0.8899 0 0 0
+610 C 0.8899 0.8899 0.8899 0 0 0
+611 N 0.8899 0.8899 0.8899 0 0 0
+612 C 0.8899 0.8899 0.8899 0 0 0
+613 C 0.8899 0.8899 0.8899 0 0 0
+614 O 0.8899 0.8899 0.8899 0 0 0
+615 C 0.8899 0.8899 0.8899 0 0 0
+616 C 0.8899 0.8899 0.8899 0 0 0
+617 C 0.8899 0.8899 0.8899 0 0 0
+618 O 0.8899 0.8899 0.8899 0 0 0
+619 O 0.8899 0.8899 0.8899 0 0 0
+620 N 0.8899 0.8899 0.8899 0 0 0
+621 C 0.8899 0.8899 0.8899 0 0 0
+622 C 0.8899 0.8899 0.8899 0 0 0
+623 O 0.8899 0.8899 0.8899 0 0 0
+624 C 0.8899 0.8899 0.8899 0 0 0
+625 C 0.8899 0.8899 0.8899 0 0 0
+626 C 0.8899 0.8899 0.8899 0 0 0
+627 N 0.8899 0.8899 0.8899 0 0 0
+628 C 0.8899 0.8899 0.8899 0 0 0
+629 N 0.8899 0.8899 0.8899 0 0 0
+630 N 0.8899 0.8899 0.8899 0 0 0
+631 N 0.8899 0.8899 0.8899 0 0 0
+632 C 0.8899 0.8899 0.8899 0 0 0
+633 C 0.8899 0.8899 0.8899 0 0 0
+634 O 0.8899 0.8899 0.8899 0 0 0
+635 C 0.8899 0.8899 0.8899 0 0 0
+636 N 0.8899 0.8899 0.8899 0 0 0
+637 C 0.8899 0.8899 0.8899 0 0 0
+638 C 0.8899 0.8899 0.8899 0 0 0
+639 O 0.8899 0.8899 0.8899 0 0 0
+640 C 0.8899 0.8899 0.8899 0 0 0
+641 C 0.8899 0.8899 0.8899 0 0 0
+642 C 0.8899 0.8899 0.8899 0 0 0
+643 N 0.8899 0.8899 0.8899 0 0 0
+644 C 0.8899 0.8899 0.8899 0 0 0
+645 C 0.8899 0.8899 0.8899 0 0 0
+646 O 0.8899 0.8899 0.8899 0 0 0
+647 C 0.8899 0.8899 0.8899 0 0 0
+648 C 0.8899 0.8899 0.8899 0 0 0
+649 C 0.8899 0.8899 0.8899 0 0 0
+650 C 0.8899 0.8899 0.8899 0 0 0
+651 C 0.8899 0.8899 0.8899 0 0 0
+652 C 0.8899 0.8899 0.8899 0 0 0
+653 C 0.8899 0.8899 0.8899 0 0 0
+654 O 0.8899 0.8899 0.8899 0 0 0
+655 N 0.9817 0.9817 0.9817 0 0 0
+656 C 0.9817 0.9817 0.9817 0 0 0
+657 C 0.9817 0.9817 0.9817 0 0 0
+658 O 0.9817 0.9817 0.9817 0 0 0
+659 C 0.9817 0.9817 0.9817 0 0 0
+660 C 0.9817 0.9817 0.9817 0 0 0
+661 C 0.9817 0.9817 0.9817 0 0 0
+662 N 0.9817 0.9817 0.9817 0 0 0
+663 C 0.9817 0.9817 0.9817 0 0 0
+664 N 0.9817 0.9817 0.9817 0 0 0
+665 N 0.9817 0.9817 0.9817 0 0 0
+666 N 1.0897 1.0897 1.0897 0 0 0
+667 C 1.0897 1.0897 1.0897 0 0 0
+668 C 1.0897 1.0897 1.0897 0 0 0
+669 O 1.0897 1.0897 1.0897 0 0 0
+670 C 1.0897 1.0897 1.0897 0 0 0
+671 C 1.0897 1.0897 1.0897 0 0 0
+672 O 1.0897 1.0897 1.0897 0 0 0
+673 O 1.0897 1.0897 1.0897 0 0 0
+674 N 1.0318 1.0318 1.0318 0 0 0
+675 C 1.0318 1.0318 1.0318 0 0 0
+676 C 1.0318 1.0318 1.0318 0 0 0
+677 O 1.0318 1.0318 1.0318 0 0 0
+678 C 1.0318 1.0318 1.0318 0 0 0
+679 C 1.0318 1.0318 1.0318 0 0 0
+680 C 1.0318 1.0318 1.0318 0 0 0
+681 C 1.0318 1.0318 1.0318 0 0 0
+682 N 1.0069 1.0069 1.0069 0 0 0
+683 C 1.0069 1.0069 1.0069 0 0 0
+684 C 1.0069 1.0069 1.0069 0 0 0
+685 O 1.0069 1.0069 1.0069 0 0 0
+686 C 1.0069 1.0069 1.0069 0 0 0
+687 C 1.0069 1.0069 1.0069 0 0 0
+688 C 1.0069 1.0069 1.0069 0 0 0
+689 N 1.0069 1.0069 1.0069 0 0 0
+690 C 1.0069 1.0069 1.0069 0 0 0
+691 N 1.0069 1.0069 1.0069 0 0 0
+692 N 1.0069 1.0069 1.0069 0 0 0
+693 N 1.0057 1.0057 1.0057 0 0 0
+694 C 1.0057 1.0057 1.0057 0 0 0
+695 C 1.0057 1.0057 1.0057 0 0 0
+696 O 1.0057 1.0057 1.0057 0 0 0
+697 C 1.0057 1.0057 1.0057 0 0 0
+698 S 1.0057 1.0057 1.0057 0 0 0
+699 N 0.9362 0.9362 0.9362 0 0 0
+700 C 0.9362 0.9362 0.9362 0 0 0
+701 C 0.9362 0.9362 0.9362 0 0 0
+702 O 0.9362 0.9362 0.9362 0 0 0
+703 C 0.9362 0.9362 0.9362 0 0 0
+704 C 0.9362 0.9362 0.9362 0 0 0
+705 C 0.9362 0.9362 0.9362 0 0 0
+706 N 0.911 0.911 0.911 0 0 0
+707 C 0.911 0.911 0.911 0 0 0
+708 C 0.911 0.911 0.911 0 0 0
+709 O 0.911 0.911 0.911 0 0 0
+710 C 0.911 0.911 0.911 0 0 0
+711 N 0.9238 0.9238 0.9238 0 0 0
+712 C 0.9238 0.9238 0.9238 0 0 0
+713 C 0.9238 0.9238 0.9238 0 0 0
+714 O 0.9238 0.9238 0.9238 0 0 0
+715 C 0.9238 0.9238 0.9238 0 0 0
+716 C 0.9238 0.9238 0.9238 0 0 0
+717 C 0.9238 0.9238 0.9238 0 0 0
+718 N 0.905 0.905 0.905 0 0 0
+719 C 0.905 0.905 0.905 0 0 0
+720 C 0.905 0.905 0.905 0 0 0
+721 O 0.905 0.905 0.905 0 0 0
+722 C 0.905 0.905 0.905 0 0 0
+723 C 0.905 0.905 0.905 0 0 0
+724 C 0.905 0.905 0.905 0 0 0
+725 N 0.8899 0.8899 0.8899 0 0 0
+726 C 0.8899 0.8899 0.8899 0 0 0
+727 C 0.8899 0.8899 0.8899 0 0 0
+728 O 0.8899 0.8899 0.8899 0 0 0
+729 C 0.8899 0.8899 0.8899 0 0 0
+730 N 0.9376 0.9376 0.9376 0 0 0
+731 C 0.9376 0.9376 0.9376 0 0 0
+732 C 0.9376 0.9376 0.9376 0 0 0
+733 O 0.9376 0.9376 0.9376 0 0 0
+734 C 0.9376 0.9376 0.9376 0 0 0
+735 C 0.9376 0.9376 0.9376 0 0 0
+736 C 0.9376 0.9376 0.9376 0 0 0
+737 C 0.9376 0.9376 0.9376 0 0 0
+738 N 1.0027 1.0027 1.0027 0 0 0
+739 C 1.0027 1.0027 1.0027 0 0 0
+740 C 1.0027 1.0027 1.0027 0 0 0
+741 O 1.0027 1.0027 1.0027 0 0 0
+742 C 1.0027 1.0027 1.0027 0 0 0
+743 C 1.0027 1.0027 1.0027 0 0 0
+744 C 1.0027 1.0027 1.0027 0 0 0
+745 N 1.0027 1.0027 1.0027 0 0 0
+746 C 1.0027 1.0027 1.0027 0 0 0
+747 N 1.0027 1.0027 1.0027 0 0 0
+748 N 1.0027 1.0027 1.0027 0 0 0
+749 N 0.9792 0.9792 0.9792 0 0 0
+750 C 0.9792 0.9792 0.9792 0 0 0
+751 C 0.9792 0.9792 0.9792 0 0 0
+752 O 0.9792 0.9792 0.9792 0 0 0
+753 N 0.9523 0.9523 0.9523 0 0 0
+754 C 0.9523 0.9523 0.9523 0 0 0
+755 C 0.9523 0.9523 0.9523 0 0 0
+756 O 0.9523 0.9523 0.9523 0 0 0
+757 C 0.9523 0.9523 0.9523 0 0 0
+758 C 0.9523 0.9523 0.9523 0 0 0
+759 C 0.9523 0.9523 0.9523 0 0 0
+760 N 0.9523 0.9523 0.9523 0 0 0
+761 C 0.9523 0.9523 0.9523 0 0 0
+762 N 0.9523 0.9523 0.9523 0 0 0
+763 N 0.9523 0.9523 0.9523 0 0 0
+764 N 0.9627 0.9627 0.9627 0 0 0
+765 C 0.9627 0.9627 0.9627 0 0 0
+766 C 0.9627 0.9627 0.9627 0 0 0
+767 O 0.9627 0.9627 0.9627 0 0 0
+768 C 0.9627 0.9627 0.9627 0 0 0
+769 C 0.9627 0.9627 0.9627 0 0 0
+770 C 0.9627 0.9627 0.9627 0 0 0
+771 C 0.9627 0.9627 0.9627 0 0 0
+772 N 0.8938 0.8938 0.8938 0 0 0
+773 C 0.8938 0.8938 0.8938 0 0 0
+774 C 0.8938 0.8938 0.8938 0 0 0
+775 O 0.8938 0.8938 0.8938 0 0 0
+776 C 0.8938 0.8938 0.8938 0 0 0
+777 C 0.8938 0.8938 0.8938 0 0 0
+778 C 0.8938 0.8938 0.8938 0 0 0
+779 C 0.8938 0.8938 0.8938 0 0 0
+780 N 0.8899 0.8899 0.8899 0 0 0
+781 C 0.8899 0.8899 0.8899 0 0 0
+782 C 0.8899 0.8899 0.8899 0 0 0
+783 O 0.8899 0.8899 0.8899 0 0 0
+784 C 0.8899 0.8899 0.8899 0 0 0
+785 C 0.8899 0.8899 0.8899 0 0 0
+786 C 0.8899 0.8899 0.8899 0 0 0
+787 N 0.9188 0.9188 0.9188 0 0 0
+788 C 0.9188 0.9188 0.9188 0 0 0
+789 C 0.9188 0.9188 0.9188 0 0 0
+790 O 0.9188 0.9188 0.9188 0 0 0
+791 C 0.9188 0.9188 0.9188 0 0 0
+792 C 0.9188 0.9188 0.9188 0 0 0
+793 C 0.9188 0.9188 0.9188 0 0 0
+794 C 0.9188 0.9188 0.9188 0 0 0
+795 C 0.9188 0.9188 0.9188 0 0 0
+796 C 0.9188 0.9188 0.9188 0 0 0
+797 C 0.9188 0.9188 0.9188 0 0 0
+798 O 0.9188 0.9188 0.9188 0 0 0
+799 N 0.9143 0.9143 0.9143 0 0 0
+800 C 0.9143 0.9143 0.9143 0 0 0
+801 C 0.9143 0.9143 0.9143 0 0 0
+802 O 0.9143 0.9143 0.9143 0 0 0
+803 C 0.9143 0.9143 0.9143 0 0 0
+804 C 0.9143 0.9143 0.9143 0 0 0
+805 C 0.9143 0.9143 0.9143 0 0 0
+806 C 0.9143 0.9143 0.9143 0 0 0
+807 N 1.0215 1.0215 1.0215 0 0 0
+808 C 1.0215 1.0215 1.0215 0 0 0
+809 C 1.0215 1.0215 1.0215 0 0 0
+810 O 1.0215 1.0215 1.0215 0 0 0
+811 C 1.0215 1.0215 1.0215 0 0 0
+812 N 0.9732 0.9732 0.9732 0 0 0
+813 C 0.9732 0.9732 0.9732 0 0 0
+814 C 0.9732 0.9732 0.9732 0 0 0
+815 O 0.9732 0.9732 0.9732 0 0 0
+816 C 0.9732 0.9732 0.9732 0 0 0
+817 C 0.9732 0.9732 0.9732 0 0 0
+818 C 0.9732 0.9732 0.9732 0 0 0
+819 O 0.9732 0.9732 0.9732 0 0 0
+820 O 0.9732 0.9732 0.9732 0 0 0
+821 N 1.0844 1.0844 1.0844 0 0 0
+822 C 1.0844 1.0844 1.0844 0 0 0
+823 C 1.0844 1.0844 1.0844 0 0 0
+824 O 1.0844 1.0844 1.0844 0 0 0
+825 C 1.0844 1.0844 1.0844 0 0 0
+826 C 1.0844 1.0844 1.0844 0 0 0
+827 O 1.0844 1.0844 1.0844 0 0 0
+828 O 1.0844 1.0844 1.0844 0 0 0
+829 N 1.1138 1.1138 1.1138 0 0 0
+830 C 1.1138 1.1138 1.1138 0 0 0
+831 C 1.1138 1.1138 1.1138 0 0 0
+832 O 1.1138 1.1138 1.1138 0 0 0
+833 C 1.1138 1.1138 1.1138 0 0 0
+834 C 1.1138 1.1138 1.1138 0 0 0
+835 C 1.1138 1.1138 1.1138 0 0 0
+836 O 1.1138 1.1138 1.1138 0 0 0
+837 O 1.1138 1.1138 1.1138 0 0 0
+838 N 0.9261 0.9261 0.9261 0 0 0
+839 C 0.9261 0.9261 0.9261 0 0 0
+840 C 0.9261 0.9261 0.9261 0 0 0
+841 O 0.9261 0.9261 0.9261 0 0 0
+842 C 0.9261 0.9261 0.9261 0 0 0
+843 C 0.9261 0.9261 0.9261 0 0 0
+844 C 0.9261 0.9261 0.9261 0 0 0
+845 C 0.9261 0.9261 0.9261 0 0 0
+846 N 0.985 0.985 0.985 0 0 0
+847 C 0.985 0.985 0.985 0 0 0
+848 C 0.985 0.985 0.985 0 0 0
+849 O 0.985 0.985 0.985 0 0 0
+850 C 0.985 0.985 0.985 0 0 0
+851 C 0.985 0.985 0.985 0 0 0
+852 C 0.985 0.985 0.985 0 0 0
+853 N 0.985 0.985 0.985 0 0 0
+854 C 0.985 0.985 0.985 0 0 0
+855 N 0.985 0.985 0.985 0 0 0
+856 N 0.985 0.985 0.985 0 0 0

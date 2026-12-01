@@ -1,0 +1,15 @@
+# Large raw downloads (can be downloaded again)
+data/gene_essentiality/CRISPRGeneEffect.csv
+data/gene_essentiality/*.tab.gz
+
+# Foldseek working files
+data/lookup_tables/cp_v2/foldseek_work/
+
+# Per-split predictions (uncomment to leave them out)
+# **/predictions.csv
+
+# Python and OS clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
